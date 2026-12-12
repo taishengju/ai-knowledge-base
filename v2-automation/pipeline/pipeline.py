@@ -63,7 +63,7 @@ def collect_github(limit: int = 10) -> list[dict[str, Any]]:
         "q": query,
         "sort": "stars",
         "order": "desc",
-        "per_page": min(limit, 30),
+        "per_page": min(limit, 100),
     }
 
     results: list[dict[str, Any]] = []
@@ -201,7 +201,7 @@ def step_analyze(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
                         {"role": "user", "content": prompt},
                     ],
                     temperature=0.3,
-                    max_tokens=500,
+                    max_tokens=64000,
                 )
 
                 cost = estimate_cost(provider.model, response.usage)
