@@ -1,0 +1,22 @@
+{
+  "id": "github-20261213-069",
+  "title": "adongwanai/AgentGuide",
+  "source": "github",
+  "source_url": "https://github.com/adongwanai/AgentGuide",
+  "author": "adongwanai",
+  "published_at": "2026-12-13T09:50:05Z",
+  "collected_at": "2026-12-13T12:58:06.939566+00:00",
+  "summary": "该项目是面向 AI Agent 与大模型工程实践的系统化中文指南/知识库，覆盖 Agent Harness、上下文工程、高级 RAG、MCP、Agentic RL 与 LangGraph 实战等主题。它同时整理了 1.2 万+ 大模型面试题和算法/开发岗求职资料，适合用于技术栈梳理、项目实战、面试准备与大模型方向转型。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "rag",
+    "mcp",
+    "llm",
+    "prompt-engineering",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631982+00:00"
+}

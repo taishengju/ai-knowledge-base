@@ -1,0 +1,18 @@
+{
+  "id": "github-20261213-072",
+  "title": "cocoindex-io/cocoindex",
+  "source": "github",
+  "source_url": "https://github.com/cocoindex-io/cocoindex",
+  "author": "cocoindex-io",
+  "published_at": "2026-12-12T03:34:24Z",
+  "collected_at": "2026-12-13T12:58:06.939576+00:00",
+  "summary": "cocoindex 定位为面向长时程智能体的增量引擎，核心是让 agent 在持续运行、多步骤任务中增量维护状态、索引或上下文，而不是反复全量重建。它的价值在于降低长程任务中的上下文管理、数据同步与重复计算成本，为复杂 agent 工作流提供更稳定的基础设施。由于描述较简短，具体架构及与 RAG、工具调用等能力的结合方式仍需结合仓库文档判断。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631989+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-090",
+  "title": "0xPlaygrounds/rig",
+  "source": "github",
+  "source_url": "https://github.com/0xPlaygrounds/rig",
+  "author": "0xPlaygrounds",
+  "published_at": "2026-12-13T09:39:23Z",
+  "collected_at": "2026-12-13T12:58:06.939636+00:00",
+  "summary": "0xPlaygrounds/rig 是一个面向 Rust 生态的 LLM 应用开发框架，主打用模块化、可扩展的抽象组织模型调用、Agent、RAG 与工具集成等能力。其价值在于把 LLM 应用工程化到 Rust 的类型安全与性能优势中，降低多组件组合和后续扩展的复杂度，适合构建可维护的 AI 应用。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "rag",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632031+00:00"
+}

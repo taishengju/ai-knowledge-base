@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-052",
+  "title": "NVIDIA/auto-ontology",
+  "source": "github",
+  "source_url": "https://github.com/NVIDIA/auto-ontology",
+  "author": "NVIDIA",
+  "published_at": "2026-12-13T12:51:17Z",
+  "collected_at": "2026-12-13T12:58:06.939356+00:00",
+  "summary": "NVIDIA/auto-ontology 是一个 Python 框架，用于在数据之上构建语义化、图结构的推理层，将本体与图推理能力引入 LLM 和 agent 工作流。它通过确定性查询生成和更精准的上下文检索，提升 RAG/问答系统的可控性、可解释性与推理一致性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631939+00:00"
+}

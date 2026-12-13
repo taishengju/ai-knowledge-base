@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-022",
+  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/video-trainium3",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606821+00:00",
+  "collected_at": "2026-12-13T12:58:27.606821+00:00",
+  "summary": "该文章聚焦在 AWS Trainium3 加速器上运行 LTX-2.5 进行视频生成，展示生成式视频模型与专用 AI 硬件结合的工程路径。其价值在于为高算力视频生成任务提供部署与性能优化参考，帮助读者理解如何在非 GPU 加速平台上落地视觉生成模型。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632107+00:00"
+}

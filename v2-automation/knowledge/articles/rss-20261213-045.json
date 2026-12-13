@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261213-045",
+  "title": "CWE-bench v2: More coverage, quality, and transparency",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/cwe-bench",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606887+00:00",
+  "collected_at": "2026-12-13T12:58:27.606887+00:00",
+  "summary": "CWE-bench v2 介绍了一个面向 CWE 软件安全弱点的评测基准升级，重点提升覆盖范围、样本与标注质量以及评测透明度。它为评估 LLM 或代码模型在安全相关代码任务中的表现提供更可靠、可复现的依据，有助于更清晰地比较模型能力与局限。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "security",
+    "code-generation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632161+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-073",
+  "title": "EKKOLearnAI/ekko-studio",
+  "source": "github",
+  "source_url": "https://github.com/EKKOLearnAI/ekko-studio",
+  "author": "EKKOLearnAI",
+  "published_at": "2026-12-13T11:57:27Z",
+  "collected_at": "2026-12-13T12:58:06.939579+00:00",
+  "summary": "Ekko Studio 是一个 local-first 的 AI 工作空间，将多智能体对话、编码辅助与可视化工作流整合到桌面和 Web 端。其价值在于提供本地优先、统一的多代理协作与工具编排环境，便于开发者构建、调试和管理 AI 辅助开发与自动化流程。",
+  "score": 6,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "code-generation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631991+00:00"
+}

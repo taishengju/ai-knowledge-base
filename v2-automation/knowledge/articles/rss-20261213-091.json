@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-091",
+  "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/pwc-search",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607021+00:00",
+  "collected_at": "2026-12-13T12:58:27.607021+00:00",
+  "summary": "该文章介绍 Hugging Face 如何用 Inference Endpoints、Jobs 和 Buckets 支撑 Papers with Code 的搜索能力，覆盖模型推理服务、离线/批处理任务与数据存储之间的协作。其价值在于展示一套基于 Hugging Face 生态的生产级检索/搜索架构实践，帮助团队理解如何把模型服务、数据处理和应用搜索体验可扩展地组合起来。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632268+00:00"
+}

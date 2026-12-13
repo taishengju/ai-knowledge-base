@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-035",
+  "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/3d-lora-finetuning",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606858+00:00",
+  "collected_at": "2026-12-13T12:58:27.606858+00:00",
+  "summary": "该内容是一份面向 3D 生成模型微调的系统化指南，聚焦将通用生成能力适配到特定数据与应用场景。其价值在于为开发者梳理微调流程、实践要点和工程取舍，降低定制 3D 生成模型的门槛。",
+  "score": 8,
+  "tags": [
+    "fine-tuning",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632138+00:00"
+}

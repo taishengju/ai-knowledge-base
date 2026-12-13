@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-040",
+  "title": "Your Experts Have Partners. There&apos;s HOPE for Keeping Them Together",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606872+00:00",
+  "collected_at": "2026-12-13T12:58:27.606872+00:00",
+  "summary": "该文围绕混合专家（MoE）大模型中的专家协作与“伙伴”关系，讨论如何通过 HOPE 类方法保持相关专家组合，以改善稀疏模型的路由、通信或部署效率。其核心价值在于为大规模 LLM 的专家组织与推理优化提供实践思路，帮助在性能和工程成本之间取得更好平衡。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632150+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-029",
+  "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606841+00:00",
+  "collected_at": "2026-12-13T12:58:27.606841+00:00",
+  "summary": "该内容围绕 DaisyRose-27B 模型，重点讨论如何在后训练阶段以更高效率提升大语言模型能力，降低达到目标性能所需的计算、数据或迭代成本。其价值在于为开源 27B 级模型的训练流程优化、复现实验和工程落地提供实践参考，尤其适合关注 fine-tuning 与 post-training pipeline 的团队。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632124+00:00"
+}

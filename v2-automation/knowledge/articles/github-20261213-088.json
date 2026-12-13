@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-088",
+  "title": "beenuar/AiSOC",
+  "source": "github",
+  "source_url": "https://github.com/beenuar/AiSOC",
+  "author": "beenuar",
+  "published_at": "2026-12-11T23:33:44Z",
+  "collected_at": "2026-12-13T12:58:06.939630+00:00",
+  "summary": "AiSOC 是一个开源、自托管的 AI 安全运营中心，将告警融合、LLM agent 分诊、MITRE ATT&CK 调查与可重放的决策账本结合，用于自动化安全事件分析并保证每一步可审计。项目无需 API keys，采用 AGPL-3.0，并提供 MCP server 以接入 Claude、Cursor、Continue，适合构建可本地部署、可追溯的 SOC 辅助工作流。",
+  "score": 8,
+  "tags": [
+    "security",
+    "agent",
+    "llm",
+    "mcp",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632027+00:00"
+}

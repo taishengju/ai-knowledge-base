@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-075",
+  "title": "Jun Kim, oMLX creator and maintainer, joins Hugging Face to support the MLX community",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/omlx",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606974+00:00",
+  "collected_at": "2026-12-13T12:58:27.606974+00:00",
+  "summary": "Hugging Face 引入 oMLX 创建者和维护者 Jun Kim，意在加强对 MLX 社区及 Apple Silicon 上模型运行生态的支持。该动态有助于推动 Hugging Face 模型生态与 MLX/oMLX 工具链的整合，改善本地推理、部署和社区维护体验，但内容偏生态公告，技术细节有限。",
+  "score": 5,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632231+00:00"
+}

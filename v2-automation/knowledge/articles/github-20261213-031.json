@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-031",
+  "title": "hypit-ai/hypit",
+  "source": "github",
+  "source_url": "https://github.com/hypit-ai/hypit",
+  "author": "hypit-ai",
+  "published_at": "2026-12-13T03:19:37Z",
+  "collected_at": "2026-12-13T12:58:06.939283+00:00",
+  "summary": "该项目定位为基于 AI agents 的病毒视频复刻与批量变体生成工作流，覆盖文案/脚本改写、换脸、B-roll 替换以及一条命令批量交付。其价值在于把多模态内容生成、工具编排和短视频 A/B 测试式生产串成自动化 pipeline，但描述偏产品宣传，缺少架构、实现细节与评测。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "vision",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631894+00:00"
+}

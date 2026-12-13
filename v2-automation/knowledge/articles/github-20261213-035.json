@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-035",
+  "title": "openai/openai-agents-python",
+  "source": "github",
+  "source_url": "https://github.com/openai/openai-agents-python",
+  "author": "openai",
+  "published_at": "2026-12-13T06:21:18Z",
+  "collected_at": "2026-12-13T12:58:06.939298+00:00",
+  "summary": "openai/openai-agents-python 是 OpenAI 官方提供的 Python 轻量级多智能体工作流框架，面向基于 LLM 的 agent 编排与协作。它通过简洁的抽象帮助开发者构建、协调和扩展多个 agent 的任务流程，并通常结合工具调用等能力，降低复杂 agent 应用开发门槛。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "llm",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631901+00:00"
+}

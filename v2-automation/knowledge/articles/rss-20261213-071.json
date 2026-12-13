@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261213-071",
+  "title": "Holo4: powering generalist computer-use agents",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/Hcompany/holo4",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606963+00:00",
+  "collected_at": "2026-12-13T12:58:27.606963+00:00",
+  "summary": "该文章围绕 Holo4 对通用计算机使用智能体的支撑作用，核心是让模型/智能体理解图形界面、规划动作并执行跨应用的电脑操作。其技术价值在于提升 computer-use agent 的泛化能力和实际自动化能力，为桌面、浏览器及工作流自动化提供可复用的模型基础。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632222+00:00"
+}

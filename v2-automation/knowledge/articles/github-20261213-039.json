@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-039",
+  "title": "vercel/ai",
+  "source": "github",
+  "source_url": "https://github.com/vercel/ai",
+  "author": "vercel",
+  "published_at": "2026-12-12T18:51:16Z",
+  "collected_at": "2026-12-13T12:58:06.939311+00:00",
+  "summary": "vercel/ai 是 Vercel/Next.js 团队推出的 TypeScript AI SDK，提供开源工具链来接入 LLM 并构建 AI 驱动应用与 agents。其价值在于把模型调用、流式交互、工具使用和应用层集成抽象为统一开发体验，降低在 Web/全栈场景中落地 AI 功能的复杂度。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "agent",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631908+00:00"
+}

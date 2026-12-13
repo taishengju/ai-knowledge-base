@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-076",
+  "title": "BitterSecurity/Decepticon",
+  "source": "github",
+  "source_url": "https://github.com/BitterSecurity/Decepticon",
+  "author": "BitterSecurity",
+  "published_at": "2026-12-13T11:12:00Z",
+  "collected_at": "2026-12-13T12:58:06.939589+00:00",
+  "summary": "Decepticon 是一个面向红队场景的自主渗透/攻击代理项目，目标是将 AI Agent 用于自动化执行侦察、漏洞发现、攻击链编排等安全测试任务。其核心价值在于把 LLM 的规划推理与工具调用能力引入红队工作流，提升攻防评估自动化程度，但具体成熟度仍需结合仓库实现判断。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "llm",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631999+00:00"
+}

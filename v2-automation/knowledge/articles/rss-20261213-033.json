@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-033",
+  "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/openrouter",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606852+00:00",
+  "collected_at": "2026-12-13T12:58:27.606852+00:00",
+  "summary": "Hugging Face 与 OpenRouter 合作，目标是让开放权重模型更容易被发现、调用和运行，把 Hugging Face 的模型生态与 OpenRouter 的统一模型访问和路由能力连接起来。其核心价值是降低开发者使用开放模型的部署与推理接入成本，提升开放权重 LLM 在实际应用中的可用性和分发效率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632133+00:00"
+}

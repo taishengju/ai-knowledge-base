@@ -1,0 +1,22 @@
+{
+  "id": "github-20261213-040",
+  "title": "promptfoo/promptfoo",
+  "source": "github",
+  "source_url": "https://github.com/promptfoo/promptfoo",
+  "author": "promptfoo",
+  "published_at": "2026-12-13T10:52:52Z",
+  "collected_at": "2026-12-13T12:58:06.939315+00:00",
+  "summary": "promptfoo 是一个面向 LLM 应用的测试与评估框架，支持对 prompts、agents 和 RAG 流水线进行声明式测试、模型性能对比以及 CI/CD 集成。它还提供 AI 红队/渗透测试与漏洞扫描能力，帮助团队在上线前系统性验证 GPT、Claude、Gemini、DeepSeek 等模型应用的质量与安全性。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "evaluation",
+    "security",
+    "agent",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631911+00:00"
+}

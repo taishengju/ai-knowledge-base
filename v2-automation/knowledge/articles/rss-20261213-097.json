@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-097",
+  "title": "State of Open Models: Summer 2026 Observations",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/state-of-open-models-summer-2026",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607038+00:00",
+  "collected_at": "2026-12-13T12:58:27.607038+00:00",
+  "summary": "从标题与来源看，该文围绕 2026 年夏季开放模型生态的状态进行观察，重点应在开放权重/开源 LLM 的发布趋势、能力演进、评测表现与部署生态变化。其价值在于为研究者和工程团队提供模型选型、技术路线判断和开源生态趋势的参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632282+00:00"
+}

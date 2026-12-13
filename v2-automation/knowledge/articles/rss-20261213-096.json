@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-096",
+  "title": "Same Cluster, 33 Points More Utilization: What Changed Was the Order",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/Dharma-AI/gpu-management-pt2",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607036+00:00",
+  "collected_at": "2026-12-13T12:58:27.607036+00:00",
+  "summary": "文章围绕同一集群利用率提升 33 个百分点的现象，核心结论是改变任务或作业的执行、调度顺序即可显著改善资源利用。其价值在于说明无需新增硬件，通过排序与调度策略优化也能提升吞吐、减少空闲并降低成本，为 AI 训练/推理集群部署提供实践参考。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632280+00:00"
+}

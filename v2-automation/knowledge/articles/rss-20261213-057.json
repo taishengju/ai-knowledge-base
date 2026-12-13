@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-057",
+  "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/anylanguagemodel-1-0",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606922+00:00",
+  "collected_at": "2026-12-13T12:58:27.606922+00:00",
+  "summary": "该内容围绕 AnyLanguageModel 1.0，回顾了一年来在 Apple 平台上运行本地语言模型的实践与进展，重点可能涉及端侧推理、模型集成、性能优化和开发者体验。其价值在于为 Apple 生态开发者提供本地 LLM 部署与落地的工程经验，帮助构建更隐私、离线且低延迟的 AI 应用。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632189+00:00"
+}

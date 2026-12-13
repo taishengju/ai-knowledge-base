@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-052",
+  "title": "Does Your Model Run on AWS Trainium? Look It Up",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/torch-neuronx-model-support",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606907+00:00",
+  "collected_at": "2026-12-13T12:58:27.606907+00:00",
+  "summary": "该 Hugging Face 博客介绍如何查询某个模型是否支持在 AWS Trainium 上运行，围绕模型与 Trainium/Neuron 生态的兼容性提供可查找的入口。其核心价值是帮助开发者在选型、迁移或部署到 AWS 专用加速硬件前快速判断可行性，减少环境适配和试错成本。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632177+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-090",
+  "title": "Wire It, Run It, Deploy It: AI Workflows in Gradio",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/gradio-workflow-guide",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607019+00:00",
+  "collected_at": "2026-12-13T12:58:27.607019+00:00",
+  "summary": "该内容围绕在 Gradio 中构建、运行和部署 AI 工作流，核心是将模型、组件或工具通过可交互界面与事件逻辑串联起来，形成可复用的应用流程。其价值在于降低从 AI 原型到可演示、可分享、可部署服务的工程门槛，适合快速验证和交付工作流。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632266+00:00"
+}

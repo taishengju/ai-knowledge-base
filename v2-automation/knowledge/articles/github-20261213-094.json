@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-094",
+  "title": "iflytek/astron-agent",
+  "source": "github",
+  "source_url": "https://github.com/iflytek/astron-agent",
+  "author": "iflytek",
+  "published_at": "2026-12-11T06:19:16Z",
+  "collected_at": "2026-12-13T12:58:06.939652+00:00",
+  "summary": "iflytek/astron-agent 定位为企业级、商业友好的 agentic workflow 平台，用于构建和编排下一代 SuperAgents。其核心价值在于将 Agent 工作流编排、可扩展协作与企业级部署/商业化使用整合为平台能力，降低复杂智能体应用落地门槛；但当前描述偏概览，缺少架构、实现和评测细节。",
+  "score": 5,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "tool-use",
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632040+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-062",
+  "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/meta-muse-spark-open",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606936+00:00",
+  "collected_at": "2026-12-13T12:58:27.606936+00:00",
+  "summary": "该文章介绍来自 Meta 的开放权重前沿多模态混合专家模型 Muse Spark Open，核心是将多模态能力与 MoE 架构结合，并以开放权重形式提供给社区。其价值在于降低前沿多模态 LLM 的研究、部署和评测门槛，推动模型架构实验与开源生态发展。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632201+00:00"
+}

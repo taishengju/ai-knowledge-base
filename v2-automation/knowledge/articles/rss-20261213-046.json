@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-046",
+  "title": "Transformers Model Integration Contracts",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/transformers-mic",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606890+00:00",
+  "collected_at": "2026-12-13T12:58:27.606890+00:00",
+  "summary": "该内容聚焦 Hugging Face Transformers 中模型集成所需遵循的契约与接口约定，通常涉及模型配置、权重加载、前向行为、测试与兼容性要求。其价值在于为贡献者和维护者提供统一规范，降低新模型接入成本，并提升生态一致性、可维护性与可靠性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632163+00:00"
+}

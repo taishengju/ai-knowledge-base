@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261213-064",
+  "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606942+00:00",
+  "collected_at": "2026-12-13T12:58:27.606942+00:00",
+  "summary": "该内容介绍如何使用 LFM2.5-24B-A2B 在设备端运行快速、私有的 AI agents，重点在于通过高效模型设计降低本地推理成本并提升响应速度。其价值在于减少云端依赖、增强数据隐私，并为本地 agent 应用提供可部署的 LLM 方案。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "deployment",
+    "security",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632205+00:00"
+}

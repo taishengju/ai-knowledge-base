@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-044",
+  "title": "Palette: teaching a small model to build decks in your design language",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606884+00:00",
+  "collected_at": "2026-12-13T12:58:27.606884+00:00",
+  "summary": "内容围绕 Palette 展开，介绍如何教一个小模型学习特定设计语言并据此构建演示文稿 deck。其价值在于用轻量模型实现更符合品牌或视觉规范的可控生成，减少对通用大模型或手工模板适配的依赖，并具备更好的定制与部署潜力。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "llm",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632159+00:00"
+}

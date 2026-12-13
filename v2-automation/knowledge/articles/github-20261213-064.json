@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-064",
+  "title": "e2b-dev/E2B",
+  "source": "github",
+  "source_url": "https://github.com/e2b-dev/E2B",
+  "author": "e2b-dev",
+  "published_at": "2026-12-09T15:04:42Z",
+  "collected_at": "2026-12-13T12:58:06.939549+00:00",
+  "summary": "E2B 是一个面向企业级 AI agents 的开源安全执行环境，提供隔离沙箱和真实世界工具调用能力，使智能体能够运行代码、操作文件/工具并完成实际任务。其核心价值在于把 agent 从纯文本推理扩展到可控的生产级执行，通过安全隔离与部署友好设计降低工具使用风险、提升企业落地可行性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "security",
+    "deployment",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631968+00:00"
+}

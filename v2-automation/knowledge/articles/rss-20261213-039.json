@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261213-039",
+  "title": "Decision Models in Hugging Face",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/decision",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606869+00:00",
+  "collected_at": "2026-12-13T12:58:27.606869+00:00",
+  "summary": "该内容围绕 Hugging Face 生态中的决策模型展开，重点可能在模型选择、推理决策以及智能体任务中的应用方式。其价值在于为开发者提供将 LLM/决策模型与评估、工具调用等流程结合的实践参考，降低在 Hugging Face 平台上构建决策型 AI 应用的门槛。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632147+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261213-083",
+  "title": "Training a coding model to paint watercolours with TRL and OpenEnv",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/train-to-paint-with-code",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606998+00:00",
+  "collected_at": "2026-12-13T12:58:27.606998+00:00",
+  "summary": "该内容围绕使用 TRL 与 OpenEnv 对代码生成模型进行后训练，让模型通过生成可渲染的绘图代码或指令来创作水彩风格图像，并利用环境反馈优化结果。其价值在于展示如何把代码生成、视觉创作与可评估的交互式训练环境结合起来，为用强化学习/后训练方法提升开放式生成能力提供实践参考。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "code-generation",
+    "vision",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632249+00:00"
+}

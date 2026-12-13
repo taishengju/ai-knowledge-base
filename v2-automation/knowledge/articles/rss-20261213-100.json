@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-100",
+  "title": "Introducing OlmoEarth embeddings: Custom embedding exports from OlmoEarth Studio for downstream analysis",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/allenai/olmoearth-embeddings",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607048+00:00",
+  "collected_at": "2026-12-13T12:58:27.607048+00:00",
+  "summary": "该内容介绍 OlmoEarth Studio 的自定义嵌入导出能力，允许用户将 OlmoEarth 生成的地球观测/遥感表征导出为向量，用于下游分析。其价值在于把模型内部表示转化为可复用的数据接口，支持聚类、相似性检索、分类、可视化或与其他分析管线集成，提升地理空间 AI 工作流的灵活性。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632289+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-008",
+  "title": "JuliusBrussee/caveman",
+  "source": "github",
+  "source_url": "https://github.com/JuliusBrussee/caveman",
+  "author": "JuliusBrussee",
+  "published_at": "2026-12-08T21:35:11Z",
+  "collected_at": "2026-12-13T12:58:06.939192+00:00",
+  "summary": "该项目面向 coding agents，提供一套 Skill 与本地 proxy，通过精简模型回答和工具调用输出来减少 token 消耗，同时保留恢复原始内容的能力。其价值在于降低上下文占用和 API 成本、提升代理运行效率，并尽量避免因输出裁剪造成的信息丢失。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "prompt-engineering",
+    "llm",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631849+00:00"
+}

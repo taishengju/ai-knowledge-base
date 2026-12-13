@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261213-001",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/training-swarms-part-2",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606723+00:00",
+  "collected_at": "2026-12-13T12:58:27.606723+00:00",
+  "summary": "该文章围绕 Swarms、Solos、Messageboards 与 Artifactory 等设置，比较多智能体 swarm 与单体 agent，并重点探讨让多个 agent 通过消息板交流在何时真正有助于任务表现。其价值在于把 agent 间通信、协作开销与任务适配纳入评估视角，为设计 multi-agent 工作流、选择何时引入协作以及避免无效复杂化提供经验依据。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632057+00:00"
+}

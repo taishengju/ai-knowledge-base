@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-074",
+  "title": "Transformers now runs llama.cpp quants",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/transformers-llama-cpp-quants",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606971+00:00",
+  "collected_at": "2026-12-13T12:58:27.606971+00:00",
+  "summary": "Hugging Face Transformers 增加了对 llama.cpp 量化模型的支持，使用户可以在熟悉的 Transformers 工作流中加载和运行这类低精度 LLM。其核心价值在于降低推理的内存与硬件门槛，并复用 llama.cpp 生态中已有的量化模型，简化本地部署和实验。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632229+00:00"
+}

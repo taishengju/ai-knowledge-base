@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-063",
+  "title": "microsoft/RD-Agent",
+  "source": "github",
+  "source_url": "https://github.com/microsoft/RD-Agent",
+  "author": "microsoft",
+  "published_at": "2026-12-10T16:02:43Z",
+  "collected_at": "2026-12-13T12:58:06.939545+00:00",
+  "summary": "microsoft/RD-Agent 是微软面向数据与模型研发流程自动化的 Agent 项目，目标是让 AI 自主推动数据驱动型 AI 的研发闭环。它聚焦高价值、通用的 R&D 过程，通过自动化方案探索、实验执行与评估来提升研发效率，进而增强工业生产力。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631965+00:00"
+}

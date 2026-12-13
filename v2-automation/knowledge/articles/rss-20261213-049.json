@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-049",
+  "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/mistral-large4",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606898+00:00",
+  "collected_at": "2026-12-13T12:58:27.606898+00:00",
+  "summary": "该内容主要介绍 Mistral Large 4（Le Chonk）在 Hugging Face 上线，并围绕其作为大语言模型在 Hugging Face 生态中的接入与使用价值展开。核心价值在于降低开发者发现、加载、评估和部署该模型的门槛，便于在现有工具链中进行实验和应用集成。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632170+00:00"
+}

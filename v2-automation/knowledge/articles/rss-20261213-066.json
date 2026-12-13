@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261213-066",
+  "title": "Introducing Falcon ASR",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/tiiuae/falcon-asr",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606948+00:00",
+  "collected_at": "2026-12-13T12:58:27.606948+00:00",
+  "summary": "从标题与来源看，该文章应介绍 Falcon ASR 这一自动语音识别模型/方案，重点在语音转文本能力及其在 Hugging Face 生态中的使用方式。其价值是为开发者提供新的 ASR 模型选择，支持转写、字幕和语音交互等音频应用；但当前描述缺失，无法确认具体架构、基准表现和训练细节。",
+  "score": 7,
+  "tags": [
+    "audio"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632210+00:00"
+}

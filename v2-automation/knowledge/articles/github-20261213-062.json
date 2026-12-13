@@ -1,0 +1,22 @@
+{
+  "id": "github-20261213-062",
+  "title": "NanmiCoder/cc-haha",
+  "source": "github",
+  "source_url": "https://github.com/NanmiCoder/cc-haha",
+  "author": "NanmiCoder",
+  "published_at": "2026-12-12T11:43:29Z",
+  "collected_at": "2026-12-13T12:58:06.939542+00:00",
+  "summary": "该项目是一个本地优先、跨平台的 Claude Code / AI Agent 桌面工作台，围绕多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型接入和 Computer Use 组织开发流程。其价值在于把编码代理、工具调用、任务可视化与微信/飞书/钉钉/H5 等远程入口整合到统一工作台，提升 AI 辅助开发的协作与可操作性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "tool-use",
+    "code-generation",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631963+00:00"
+}

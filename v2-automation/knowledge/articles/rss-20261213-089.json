@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261213-089",
+  "title": "Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607016+00:00",
+  "collected_at": "2026-12-13T12:58:27.607016+00:00",
+  "summary": "文章介绍 Quantization-Aware Healing 方法，通过量化感知的修复或校准流程将模型压缩到 4-bit，同时恢复甚至提升量化后的性能。其核心价值在于显著降低推理与部署成本，并展示低精度模型在相应评估中超过全精度原始模型的可能性，为 LLM 压缩和高效部署提供实用参考。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632263+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-061",
+  "title": "googleapis/mcp-toolbox",
+  "source": "github",
+  "source_url": "https://github.com/googleapis/mcp-toolbox",
+  "author": "googleapis",
+  "published_at": "2026-12-12T03:01:20Z",
+  "collected_at": "2026-12-13T12:58:06.939539+00:00",
+  "summary": "googleapis/mcp-toolbox 是一个面向数据库的开源 MCP 服务器，将数据库能力以 Model Context Protocol 的标准接口暴露给 LLM/agent 工具链。它的价值在于降低 AI 应用接入数据库上下文和工具调用的集成成本，为构建可复用、标准化的数据库交互工作流提供基础设施。",
+  "score": 7,
+  "tags": [
+    "mcp",
+    "tool-use",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631960+00:00"
+}

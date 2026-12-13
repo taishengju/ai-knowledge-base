@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-087",
+  "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/train-multi-vector-encoder",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607010+00:00",
+  "collected_at": "2026-12-13T12:58:27.607010+00:00",
+  "summary": "该内容介绍如何使用 Sentence Transformers 训练和微调多向量嵌入模型，重点围绕多向量表示在语义检索与召回任务中的建模和优化流程。其价值在于为构建更细粒度、更高召回质量的检索系统及 RAG 管线提供可复用的实践路径。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632258+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-047",
+  "title": "Granite Switch 4.1.1 — Update models like you update software",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606893+00:00",
+  "collected_at": "2026-12-13T12:58:27.606893+00:00",
+  "summary": "从标题看，Granite Switch 4.1.1 介绍一种将模型更新类比为软件版本升级的工程化思路，围绕模型版本管理、替换与持续交付展开。其价值在于让 LLM 的迭代更接近标准软件发布流程，降低部署维护成本并提升升级过程的可控性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632166+00:00"
+}

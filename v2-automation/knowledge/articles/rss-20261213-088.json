@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-088",
+  "title": "Granite 4.2 LLMs: How They&apos;re Built",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-granite/granite-4-2",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607013+00:00",
+  "collected_at": "2026-12-13T12:58:27.607013+00:00",
+  "summary": "文章围绕 Granite 4.2 LLM 的构建方法，梳理其模型设计、训练/后训练流程、数据选择与评估取舍等关键工程环节。价值在于帮助开发者理解企业级开放模型的实现路径、能力来源以及在 Hugging Face 生态中的复用方式。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632261+00:00"
+}

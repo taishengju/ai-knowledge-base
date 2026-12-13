@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261213-068",
+  "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606953+00:00",
+  "collected_at": "2026-12-13T12:58:27.606953+00:00",
+  "summary": "该文围绕 AutoSynthData，介绍面向企业 Agent 的训练数据自动生成思路，重点缓解企业场景中真实交互数据稀缺、标注成本高和领域适配难的问题。其价值在于以合成任务、对话或工具调用轨迹等形式构建可复用的训练/评测数据，支持 Agent 微调与迭代，降低企业场景落地门槛。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632214+00:00"
+}

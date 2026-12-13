@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-093",
+  "title": "Up to 3.2x Faster Inference with LFM2.5-DSpark",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607027+00:00",
+  "collected_at": "2026-12-13T12:58:27.607027+00:00",
+  "summary": "该文围绕 LFM2.5-DSpark 的推理性能提升展开，宣称最高可带来 3.2 倍推理加速。其价值在于突出降低 LLM 服务延迟和部署成本的潜力，适合关注高效推理与生产部署的团队。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632273+00:00"
+}

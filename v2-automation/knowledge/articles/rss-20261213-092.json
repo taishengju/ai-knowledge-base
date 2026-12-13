@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-092",
+  "title": "Measuring benchmark optimization in speech recognition",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/asr-benchmark-optimization",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607024+00:00",
+  "collected_at": "2026-12-13T12:58:27.607024+00:00",
+  "summary": "该内容围绕语音识别模型在公开基准或排行榜上的“基准优化”现象，讨论如何量化模型是否针对特定测试集或评测指标被过度适配。其价值在于为 ASR 评测提供更可信的诊断视角，帮助区分真实泛化能力与榜单刷分，并推动更稳健的模型比较和部署决策。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "audio"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632270+00:00"
+}

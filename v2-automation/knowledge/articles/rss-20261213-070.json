@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261213-070",
+  "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606960+00:00",
+  "collected_at": "2026-12-13T12:58:27.606960+00:00",
+  "summary": "该文围绕 MCP Agents 的“来源感知验证”，强调代理不仅要判断事实是否正确，还要确认事实来自可信、合适的来源。其价值在于为工具调用和外部数据接入场景增加来源追溯与可信性校验，降低错误引用、误导性上下文或恶意数据源带来的风险，提升 agent 输出的可靠性与安全性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "mcp",
+    "tool-use",
+    "evaluation",
+    "security",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632219+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-041",
+  "title": "Fosowl/agenticSeek",
+  "source": "github",
+  "source_url": "https://github.com/Fosowl/agenticSeek",
+  "author": "Fosowl",
+  "published_at": "2026-12-09T19:42:15Z",
+  "collected_at": "2026-12-13T12:58:06.939319+00:00",
+  "summary": "Fosowl/agenticSeek 是一个主打完全本地运行的开源自主 AI Agent，定位为无需外部 API 和高额订阅费的 Manus 类替代方案。它围绕本地模型、网页浏览/工具调用与代码生成能力，尝试让代理完成规划、信息获取和执行类任务，主要价值在低成本、隐私可控和本地部署。该内容体现了 agent 工具链与本地化部署的实用方向，但描述偏宣传，缺少架构细节和评测证据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "code-generation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631913+00:00"
+}

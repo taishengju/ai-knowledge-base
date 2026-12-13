@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-043",
+  "title": "langbot-app/LangBot",
+  "source": "github",
+  "source_url": "https://github.com/langbot-app/LangBot",
+  "author": "langbot-app",
+  "published_at": "2026-12-13T12:02:00Z",
+  "collected_at": "2026-12-13T12:58:06.939326+00:00",
+  "summary": "LangBot 是一个面向聊天场景的开源 AI Agent/工作流编排框架，支持将 LLM、知识库、插件系统和工作流能力接入 Discord、Slack、微信生态、飞书、钉钉、QQ、WhatsApp、Matrix 等主流 IM 平台。它兼容 ChatGPT/GPT、DeepSeek、Claude、Gemini、GLM、Ollama、Dify、n8n、Langflow、Coze 等模型与编排生态，核心价值在于用统一的多平台 Bot 层把智能体能力落地到现有对话工作流中，降低跨平台部署和工具集成成本。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "rag",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631918+00:00"
+}

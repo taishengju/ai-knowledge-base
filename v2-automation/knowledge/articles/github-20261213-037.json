@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-037",
+  "title": "mastra-ai/mastra",
+  "source": "github",
+  "source_url": "https://github.com/mastra-ai/mastra",
+  "author": "mastra-ai",
+  "published_at": "2026-12-13T12:20:00Z",
+  "collected_at": "2026-12-13T12:58:06.939305+00:00",
+  "summary": "Mastra 是一个面向 AI 驱动应用与 agent 开发的现代 TypeScript 框架，核心价值在于为构建、组织和运行智能体应用提供统一的工程化基础。它适合希望用 TypeScript 将 LLM 能力、工具调用和 agent 工作流集成到应用中的开发者，但当前描述较概括，缺少架构与实现细节。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631904+00:00"
+}

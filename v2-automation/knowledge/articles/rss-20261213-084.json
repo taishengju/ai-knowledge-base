@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-084",
+  "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/allenai/benchmirt",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607001+00:00",
+  "collected_at": "2026-12-13T12:58:27.607001+00:00",
+  "summary": "BenchMIRT 将多维项目反应理论引入 LLM 基准分析，用潜在能力维度、题目难度和区分度等测量学参数解释模型在不同评测项上的表现，追问基准分数究竟反映哪些能力。其价值在于把排行榜分数转化为可解释的评测构造效度分析，帮助发现题目冗余、维度混杂和潜在排名偏差，并为更可靠的 LLM 评测设计提供依据。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632251+00:00"
+}

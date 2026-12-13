@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-069",
+  "title": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/open-tts-leaderboard",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606956+00:00",
+  "collected_at": "2026-12-13T12:58:27.606956+00:00",
+  "summary": "该内容介绍 Open TTS Leaderboard，一个面向多语言文本转语音与声音克隆的开放、可扩展评估排行榜，旨在统一模型比较流程并提升评测可复现性。其价值在于为社区提供可规模化的 TTS 质量与克隆能力基准，帮助研究者和开发者更系统地选择、迭代和对比语音生成模型。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "audio"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632217+00:00"
+}

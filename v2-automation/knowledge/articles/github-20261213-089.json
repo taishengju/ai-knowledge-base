@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-089",
+  "title": "strands-agents/harness-sdk",
+  "source": "github",
+  "source_url": "https://github.com/strands-agents/harness-sdk",
+  "author": "strands-agents",
+  "published_at": "2026-12-11T23:00:33Z",
+  "collected_at": "2026-12-13T12:58:06.939633+00:00",
+  "summary": "strands-agents/harness-sdk 是一个面向生产级 AI agents 的开源 SDK，支持构建 agent harness 并进行端到端控制。它提供 Python 与 TypeScript 支持，并强调可接入任意模型和任意云环境，核心价值在于降低 agent 系统编排、运行控制和跨平台部署的工程复杂度。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632029+00:00"
+}

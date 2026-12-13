@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-085",
+  "title": "MervinPraison/PraisonAI",
+  "source": "github",
+  "source_url": "https://github.com/MervinPraison/PraisonAI",
+  "author": "MervinPraison",
+  "published_at": "2026-12-13T10:50:49Z",
+  "collected_at": "2026-12-13T12:58:06.939620+00:00",
+  "summary": "PraisonAI 是一个开源 Python AI Agent 框架，主打在用户本地计算机上完全离线运行，面向高度受监管团队和对数据隐私有要求的个人。其核心价值是将 agent 能力与私有化、离线部署结合，降低敏感数据外泄和合规风险，同时便于在本地环境中构建自动化智能体应用。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632020+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-066",
+  "title": "OpenByteInc/QuantDinger",
+  "source": "github",
+  "source_url": "https://github.com/OpenByteInc/QuantDinger",
+  "author": "OpenByteInc",
+  "published_at": "2026-12-12T18:31:07Z",
+  "collected_at": "2026-12-13T12:58:06.939555+00:00",
+  "summary": "QuantDinger 是一个开源自托管的 Agentic Trading OS，将 AI 研究、Python 策略、因子发现、回测优化、模拟/实盘多资产执行、风控监控以及 MCP 和多租户 SaaS 能力整合到可审计技术栈中。其价值在于为量化交易团队提供端到端、可自部署且可审计的智能体化交易基础设施，覆盖从研究到生产执行和运维监控的完整链路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "mcp",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631973+00:00"
+}

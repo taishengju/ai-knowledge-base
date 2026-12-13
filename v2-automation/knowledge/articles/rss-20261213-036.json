@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-036",
+  "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/qvac/botpsy",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606861+00:00",
+  "collected_at": "2026-12-13T12:58:27.606861+00:00",
+  "summary": "BotPsy 介绍一种面向端侧个人助理的 sub-billion 参数 agentic 语言模型，目标是在设备本地支持具备一定自主决策与行动能力的助理交互。其核心价值在于将智能体能力压缩到小模型并部署到端侧，从而降低延迟和云依赖，同时提升隐私与可用性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632140+00:00"
+}

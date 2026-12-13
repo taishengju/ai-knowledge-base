@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-081",
+  "title": "FailproofAI/failproofai",
+  "source": "github",
+  "source_url": "https://github.com/FailproofAI/failproofai",
+  "author": "FailproofAI",
+  "published_at": "2026-12-12T20:45:58Z",
+  "collected_at": "2026-12-13T12:58:06.939606+00:00",
+  "summary": "FailproofAI/failproofai 面向 AI agent harness 提供可观测性与策略执行能力，记录每次运行并监控运行时可靠性。其价值在于将 agent 行为追踪、运行审计和 policy enforcement 结合起来，帮助团队在测试或生产环境中发现异常、约束 agent 行为并提升系统稳定性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632010+00:00"
+}

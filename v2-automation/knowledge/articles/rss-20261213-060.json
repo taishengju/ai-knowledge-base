@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-060",
+  "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/reflection-beam",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606930+00:00",
+  "collected_at": "2026-12-13T12:58:27.606930+00:00",
+  "summary": "该内容介绍 Hugging Face 上的 Beam：一个 501B 规模的开放模型，强调用户可以拥有、定制并按需扩展。核心价值在于为需要模型主权和规模化落地的团队提供开放权重下的定制、部署与扩展能力。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632196+00:00"
+}

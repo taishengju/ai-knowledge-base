@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-041",
+  "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606875+00:00",
+  "collected_at": "2026-12-13T12:58:27.606875+00:00",
+  "summary": "Hugging Face 的 Open ASR Leaderboard 新增埃及英语和尼日利亚英语评测，扩展了自动语音识别模型在地域口音和英语变体上的覆盖。该更新有助于更公平、系统地比较 ASR 模型在代表性不足英语变体上的鲁棒性，为模型选择和后续优化提供更贴近真实应用场景的评估依据。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632152+00:00"
+}

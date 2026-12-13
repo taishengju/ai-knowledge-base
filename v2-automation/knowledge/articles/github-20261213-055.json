@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-055",
+  "title": "Canner/WrenAI",
+  "source": "github",
+  "source_url": "https://github.com/Canner/WrenAI",
+  "author": "Canner",
+  "published_at": "2026-12-11T11:24:04Z",
+  "collected_at": "2026-12-13T12:58:06.939368+00:00",
+  "summary": "WrenAI 是面向 AI agents 的开源 GenBI/text-to-SQL 方案，通过开放上下文层与治理机制，将自然语言问题转换为可信的 SQL、图表和仪表盘。它支持 BigQuery、Snowflake、PostgreSQL 等 20+ 数据源，核心价值在于降低自然语言数据分析门槛，并提升 SQL 生成的可信度、治理能力和跨数据源复用性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "code-generation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631946+00:00"
+}

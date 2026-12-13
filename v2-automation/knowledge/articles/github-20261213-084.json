@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-084",
+  "title": "droidrun/mobilerun",
+  "source": "github",
+  "source_url": "https://github.com/droidrun/mobilerun",
+  "author": "droidrun",
+  "published_at": "2026-12-12T15:28:23Z",
+  "collected_at": "2026-12-13T12:58:06.939616+00:00",
+  "summary": "droidrun/mobilerun 是一个面向 Android/iOS 的开源移动自动化框架，支持通过 Python、CLI 和 MCP 控制本地设备、模拟器以及云手机集群。它可用于自动化应用流程、应用测试与基准评测，并为构建 LLM 驱动的 mobile-use AI agents 提供设备操作与工具调用基础设施。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "mcp",
+    "llm",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632017+00:00"
+}

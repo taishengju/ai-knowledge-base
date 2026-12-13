@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-086",
+  "title": "The Open ASR Leaderboard Adds Its First Global South Language",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/open-asr-leaderboard-global-south",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607007+00:00",
+  "collected_at": "2026-12-13T12:58:27.607007+00:00",
+  "summary": "Hugging Face 的 Open ASR Leaderboard 首次纳入一门 Global South 语言，扩展了开放 ASR 评测在低资源、代表性不足语言上的覆盖范围。其价值在于提升不同语言语音识别模型性能的可比性，推动评测体系从高资源语言主导走向更公平、多元的方向。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632256+00:00"
+}

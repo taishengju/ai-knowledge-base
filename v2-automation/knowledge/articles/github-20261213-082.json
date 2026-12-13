@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-082",
+  "title": "mdiri-ai/SoduWork",
+  "source": "github",
+  "source_url": "https://github.com/mdiri-ai/SoduWork",
+  "author": "mdiri-ai",
+  "published_at": "2026-12-13T12:24:36Z",
+  "collected_at": "2026-12-13T12:58:06.939609+00:00",
+  "summary": "SoduWork 是一个面向团队及其 AI agents 的 AI 原生引擎，强调多 harness、多智能体协作与自托管部署。其价值在于为组织内部构建、运行和编排 agent 工作流提供统一基础设施，同时保留私有化部署与扩展能力。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632013+00:00"
+}

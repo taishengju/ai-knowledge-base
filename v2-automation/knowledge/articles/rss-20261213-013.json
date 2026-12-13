@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-013",
+  "title": "Harness Adapters for All, Now!",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606794+00:00",
+  "collected_at": "2026-12-13T12:58:27.606794+00:00",
+  "summary": "该文介绍 Hugging Face 在评测 harness 中支持并开放 adapters 的能力，使参数高效微调得到的适配器能更方便地接入标准化评测流程。其价值在于降低 adapter 模型比较与验证的门槛，提升复现实验和社区共享微调成果的效率。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632086+00:00"
+}

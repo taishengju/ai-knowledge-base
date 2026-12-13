@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-070",
+  "title": "MemTensor/MemOS",
+  "source": "github",
+  "source_url": "https://github.com/MemTensor/MemOS",
+  "author": "MemTensor",
+  "published_at": "2026-12-11T03:42:52Z",
+  "collected_at": "2026-12-13T12:58:06.939569+00:00",
+  "summary": "MemTensor/MemOS 面向 LLM 与 AI Agent 提供自演化记忆操作系统，结合超持久记忆、混合检索和跨任务技能复用，试图将上下文管理从临时 prompt/RAG 提升为可持续演化的记忆层。其宣称可实现 35.24% token 节省并支持 DeepSeek Harness，核心价值在于提升长任务与多任务场景下的上下文复用效率和 Agent 能力沉淀。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "rag",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631984+00:00"
+}

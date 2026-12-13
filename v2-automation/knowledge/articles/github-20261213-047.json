@@ -1,0 +1,22 @@
+{
+  "id": "github-20261213-047",
+  "title": "google/adk-python",
+  "source": "github",
+  "source_url": "https://github.com/google/adk-python",
+  "author": "google",
+  "published_at": "2026-12-13T00:28:00Z",
+  "collected_at": "2026-12-13T12:58:06.939339+00:00",
+  "summary": "google/adk-python 是 Google 开源的 code-first Python Agent Development Kit，面向构建、评估和部署复杂 AI agents，强调通过代码方式获得对代理行为的灵活控制。其价值在于将 agent 开发从原型构建延伸到评测与生产部署，适合需要工程化落地 LLM 代理系统的团队。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "deployment",
+    "tool-use",
+    "multi-agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631927+00:00"
+}

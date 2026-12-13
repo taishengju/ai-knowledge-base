@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-072",
+  "title": "Welcome RL Environments to the hub",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/rl-environments",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606966+00:00",
+  "collected_at": "2026-12-13T12:58:27.606966+00:00",
+  "summary": "该内容介绍 Hugging Face Hub 对强化学习环境的支持，使用户能够像管理模型和数据集一样托管、发现、版本化和复用 RL 环境。其核心价值在于降低构建、共享和评测 agent 训练环境的门槛，提升强化学习实验与基准评估的可复现性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632224+00:00"
+}

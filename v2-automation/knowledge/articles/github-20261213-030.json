@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-030",
+  "title": "zeroclaw-labs/zeroclaw",
+  "source": "github",
+  "source_url": "https://github.com/zeroclaw-labs/zeroclaw",
+  "author": "zeroclaw-labs",
+  "published_at": "2026-12-13T10:03:07Z",
+  "collected_at": "2026-12-13T12:58:06.939279+00:00",
+  "summary": "zeroclaw 是一个面向 AI 个人助手的轻量级、自主化基础设施，强调快速、小型、跨 OS/平台部署以及组件可替换。其价值在于为开发者提供可移植、可组合的 agent 运行底座，便于在不同环境中部署并替换模型、工具或平台集成。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631892+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-014",
+  "title": "blader/humanizer",
+  "source": "github",
+  "source_url": "https://github.com/blader/humanizer",
+  "author": "blader",
+  "published_at": "2026-12-13T07:49:04Z",
+  "collected_at": "2026-12-13T12:58:06.939218+00:00",
+  "summary": "blader/humanizer 是一个面向 AI Agent 的可复用技能，用于去除文本中常见的 AI 生成写作痕迹，使输出更接近自然人类表达。它的价值在于将文本去模板化、风格润色和语气调整封装为 Agent 可调用能力，适合集成到写作、编辑和内容生产工作流中。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "llm",
+    "prompt-engineering",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631866+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-020",
+  "title": "Edge AI in wonderland",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606815+00:00",
+  "collected_at": "2026-12-13T12:58:27.606815+00:00",
+  "summary": "从标题和来源判断，该内容围绕 Edge AI，聚焦在边缘或端侧设备上部署和运行 AI 模型的工具链、优化思路或实践案例。核心价值在于帮助开发者理解低延迟、离线可用、隐私保护和资源受限条件下的部署取舍。由于描述为空，具体模型、硬件与实验结果需以原文为准。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632103+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "github-20261213-096",
+  "title": "plastic-labs/honcho",
+  "source": "github",
+  "source_url": "https://github.com/plastic-labs/honcho",
+  "author": "plastic-labs",
+  "published_at": "2026-12-13T06:30:22Z",
+  "collected_at": "2026-12-13T12:58:06.939658+00:00",
+  "summary": "plastic-labs/honcho 是一个面向构建有状态 AI agent 的记忆库，重点解决智能体在跨会话、长期交互中的状态保存与上下文管理问题。它为 LLM 应用提供持久化记忆基础设施，使 agent 能更一致地跟踪历史信息、任务进展和用户上下文，适合需要连续性与个性化体验的应用场景。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632045+00:00"
+}

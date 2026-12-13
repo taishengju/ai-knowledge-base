@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-083",
+  "title": "maximhq/bifrost",
+  "source": "github",
+  "source_url": "https://github.com/maximhq/bifrost",
+  "author": "maximhq",
+  "published_at": "2026-12-13T08:38:24Z",
+  "collected_at": "2026-12-13T12:58:06.939612+00:00",
+  "summary": "Bifrost 是一个开源高性能 AI 网关，统一以 OpenAI 兼容 API 接入 10,000+ 模型，并同时承担 LLM、MCP 和 agent 网关角色。它提供故障转移、负载均衡、语义缓存、虚拟密钥、预算控制和 MCP Code Mode 等生产级治理能力，强调与任意 SDK/agent 集成且仅引入极低延迟开销。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "mcp",
+    "agent",
+    "deployment",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632015+00:00"
+}

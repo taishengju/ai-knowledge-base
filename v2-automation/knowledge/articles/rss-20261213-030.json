@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-030",
+  "title": "Why your fine-tuning job takes longer than the FLOPs say",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606844+00:00",
+  "collected_at": "2026-12-13T12:58:27.606844+00:00",
+  "summary": "该文围绕微调任务实际耗时常高于 FLOPs 理论估算的问题，解释训练吞吐不仅由计算量决定，还受内存带宽、数据管线、内核效率、通信同步和 GPU 利用率等因素制约。其价值在于帮助从业者建立更贴近真实系统的性能诊断思路，并据此优化微调配置、减少无效等待和成本。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632126+00:00"
+}

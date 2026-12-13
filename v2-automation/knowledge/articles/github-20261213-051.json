@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-051",
+  "title": "kortix-ai/CompanyOS",
+  "source": "github",
+  "source_url": "https://github.com/kortix-ai/CompanyOS",
+  "author": "kortix-ai",
+  "published_at": "2026-12-13T12:53:37Z",
+  "collected_at": "2026-12-13T12:58:06.939353+00:00",
+  "summary": "CompanyOS 是一个面向 AI 原生公司的开源操作系统，统一连接企业数据源、编排 AI agents，并将 skills、memory 与 connectors 以 Git 仓库形式由用户自己管理。其价值在于提供模型无关、可云端或自托管的 agent 基础设施，降低企业构建可治理、可扩展的多代理工作流的门槛。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "tool-use",
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631936+00:00"
+}

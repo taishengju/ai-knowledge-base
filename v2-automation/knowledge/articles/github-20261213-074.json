@@ -1,0 +1,22 @@
+{
+  "id": "github-20261213-074",
+  "title": "cobusgreyling/loop-engineering",
+  "source": "github",
+  "source_url": "https://github.com/cobusgreyling/loop-engineering",
+  "author": "cobusgreyling",
+  "published_at": "2026-12-13T02:29:20Z",
+  "collected_at": "2026-12-13T12:58:06.939583+00:00",
+  "summary": "该项目围绕 AI 编码代理的 loop engineering，提供可复用的实践模式、启动模板和 CLI 工具，用于设计提示、编排代理以及管理迭代循环。其 loop-audit、loop-init、loop-cost 等工具把代理工作流的初始化、审计和成本控制工程化，帮助团队更稳定地构建与运维 agentic coding 系统。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "prompt-engineering",
+    "code-generation",
+    "tool-use",
+    "multi-agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631994+00:00"
+}

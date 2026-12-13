@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-049",
+  "title": "pydantic/pydantic-ai",
+  "source": "github",
+  "source_url": "https://github.com/pydantic/pydantic-ai",
+  "author": "pydantic",
+  "published_at": "2026-12-13T10:03:14Z",
+  "collected_at": "2026-12-13T12:58:06.939345+00:00",
+  "summary": "pydantic-ai 是 Pydantic 生态下面向 Python 的 AI 应用框架，围绕 Agent、实时语音、图像生成和 embeddings 等能力提供统一、类型安全的端到端开发体验。它强调对多种模型和接口的适配，核心价值在于把 LLM 与多模态能力以工程化、可组合的方式纳入 Python 类型体系，降低构建生产级 AI 应用的复杂度。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "vision",
+    "audio"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631932+00:00"
+}

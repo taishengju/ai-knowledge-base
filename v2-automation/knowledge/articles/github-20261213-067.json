@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-067",
+  "title": "EverMind-AI/EverOS",
+  "source": "github",
+  "source_url": "https://github.com/EverMind-AI/EverOS",
+  "author": "EverMind-AI",
+  "published_at": "2026-12-12T13:12:01Z",
+  "collected_at": "2026-12-13T12:58:06.939558+00:00",
+  "summary": "EverOS 是面向 AI Agent 的可移植记忆层，采用 local-first、Markdown-native 和 user-owned 设计，使代理的长期记忆可跨应用、工具与工作流迁移并由用户掌控。其 self-evolving 机制强调记忆随使用持续更新，价值在于降低 Agent 记忆被平台锁定的风险，提升上下文连续性、可审计性与个性化能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631975+00:00"
+}

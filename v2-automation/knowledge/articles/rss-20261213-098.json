@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261213-098",
+  "title": "Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607041+00:00",
+  "collected_at": "2026-12-13T12:58:27.607041+00:00",
+  "summary": "该内容介绍如何用 Strands Agents、LeRobot 与 Hugging Face Storage Buckets 将机器人学习工作流中的数据录制、模型训练和部署集中到同一平台完成。其价值在于通过 Agent 编排、统一存储与 LeRobot 训练/部署能力，减少数据搬运和工程拼接成本，形成更可复用的端到端流水线。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "deployment",
+    "tool-use",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632285+00:00"
+}

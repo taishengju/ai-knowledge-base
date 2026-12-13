@@ -1,0 +1,22 @@
+{
+  "id": "github-20261213-050",
+  "title": "SWE-agent/SWE-agent",
+  "source": "github",
+  "source_url": "https://github.com/SWE-agent/SWE-agent",
+  "author": "SWE-agent",
+  "published_at": "2026-12-08T00:01:24Z",
+  "collected_at": "2026-12-13T12:58:06.939348+00:00",
+  "summary": "SWE-agent 是一个面向软件工程自动化的 LLM Agent 开源项目，接收 GitHub issue 并调用用户选择的语言模型，通过工具交互、代码修改和反馈迭代尝试自动完成修复。其价值在于把代码生成、推理与工具使用组织成可复用的代理工作流，可用于真实 issue 修复、竞赛编程以及进攻性网络安全场景，并具备 NeurIPS 2024 研究背书。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "code-generation",
+    "reasoning",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631934+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-097",
+  "title": "PurpleDoubleD/locally-uncensored",
+  "source": "github",
+  "source_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+  "author": "PurpleDoubleD",
+  "published_at": "2026-12-13T11:50:29Z",
+  "collected_at": "2026-12-13T12:58:06.939661+00:00",
+  "summary": "该项目是一个面向 Windows/Linux 的开源本地桌面 AI Studio，将聊天、图像/视频生成和编码 agent 集成到单一应用中。其核心价值在于无需 Docker、终端或云服务即可使用多模态生成与代码辅助能力，降低本地 AI 部署门槛，适合希望避免云端依赖的桌面用户和开发者。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "code-generation",
+    "vision",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632047+00:00"
+}

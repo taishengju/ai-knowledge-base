@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-034",
+  "title": "QwenLM/qwen-code",
+  "source": "github",
+  "source_url": "https://github.com/QwenLM/qwen-code",
+  "author": "QwenLM",
+  "published_at": "2026-12-13T12:58:01Z",
+  "collected_at": "2026-12-13T12:58:06.939294+00:00",
+  "summary": "QwenLM/qwen-code 是一个开源的终端 AI 编码智能体，将大模型能力嵌入命令行工作流，帮助开发者在代码阅读、生成、修改和任务执行中直接协作。其价值在于以终端友好的方式提供 coding agent 能力，降低自动化编码与工具调用的使用门槛，并便于社区审查和二次开发。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "code-generation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631899+00:00"
+}

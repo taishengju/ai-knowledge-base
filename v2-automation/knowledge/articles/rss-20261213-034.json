@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-034",
+  "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606855+00:00",
+  "collected_at": "2026-12-13T12:58:27.606855+00:00",
+  "summary": "该内容介绍 LLMON 这一面向大语言模型原生设计的标记语言，并说明其已被纳入 Granite 4.1 3B 与 8B 模型。核心价值在于为模型输入输出提供更结构化、可解析的表示方式，有望提升应用集成、提示/响应约束和小模型落地时的可靠性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632136+00:00"
+}

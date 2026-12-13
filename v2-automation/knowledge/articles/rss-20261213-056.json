@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-056",
+  "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/hf-torchtpu",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606919+00:00",
+  "collected_at": "2026-12-13T12:58:27.606919+00:00",
+  "summary": "从标题看，文章围绕 Hugging Face 与 TorchTPU 的集成，介绍在 Hugging Face/PyTorch 工作流中更原生地使用 TPU 加速。其核心价值是降低 TPU 适配和迁移成本，让模型训练、微调或推理更便捷地利用 TPU 算力，并改善开源模型生态的硬件可用性。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "fine-tuning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632187+00:00"
+}

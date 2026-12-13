@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-002",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/hf-s3ream",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606755+00:00",
+  "collected_at": "2026-12-13T12:58:27.606755+00:00",
+  "summary": "文章介绍如何将 PB 级数据从 Amazon S3 以流式方式复制到 Hugging Face Buckets，重点解决超大规模数据集迁移中的吞吐、可靠性与无需本地落盘等问题。其价值在于为模型/数据集托管、训练数据分发和云端 MLOps 基础设施提供可复用的工程实践，降低大规模数据迁移成本与复杂度。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632059+00:00"
+}

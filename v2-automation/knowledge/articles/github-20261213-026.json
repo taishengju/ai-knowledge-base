@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-026",
+  "title": "Tencent/WeKnora",
+  "source": "github",
+  "source_url": "https://github.com/Tencent/WeKnora",
+  "author": "Tencent",
+  "published_at": "2026-12-13T11:55:01Z",
+  "collected_at": "2026-12-13T12:58:06.939264+00:00",
+  "summary": "WeKnora 是腾讯开源的 LLM 知识平台，面向原始文档构建可查询的 RAG 知识库，并结合自主推理 agent 与自维护 Wiki 能力。其价值在于把非结构化资料转化为可持续更新、可问答、可推理的知识系统，降低企业知识库与智能知识助手的搭建门槛。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631884+00:00"
+}

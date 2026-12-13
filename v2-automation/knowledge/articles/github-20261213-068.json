@@ -1,0 +1,17 @@
+{
+  "id": "github-20261213-068",
+  "title": "codexu/note-gen",
+  "source": "github",
+  "source_url": "https://github.com/codexu/note-gen",
+  "author": "codexu",
+  "published_at": "2026-12-13T12:29:09Z",
+  "collected_at": "2026-12-13T12:58:06.939563+00:00",
+  "summary": "codexu/note-gen 是一个 local-first 的 Markdown 笔记应用，主张先快速捕获零散记录，再借助 AI 进行整理和结构化。其价值在于把碎片化信息转化为清晰笔记，同时保留本地优先和数据可移植的 Markdown 工作流。",
+  "score": 6,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631978+00:00"
+}

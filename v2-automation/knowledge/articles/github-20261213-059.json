@@ -1,0 +1,22 @@
+{
+  "id": "github-20261213-059",
+  "title": "xbtlin/ai-berkshire",
+  "source": "github",
+  "source_url": "https://github.com/xbtlin/ai-berkshire",
+  "author": "xbtlin",
+  "published_at": "2026-12-12T18:49:34Z",
+  "collected_at": "2026-12-13T12:58:06.939381+00:00",
+  "summary": "该项目构建了一个面向价值投资研究的 AI Agent 框架，可在 Claude Code、Codex、WorkBuddy 等环境中运行，将巴菲特、芒格、段永平、李录的方法论转化为可复用的分析视角。其核心价值在于用多 Agent 并行与对抗式分析组织 LLM 推理和提示工程，帮助投资研究实现更系统化的跨视角验证。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "prompt-engineering",
+    "reasoning",
+    "llm",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631956+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-091",
+  "title": "WenyuChiou/awesome-agentic-ai-zh",
+  "source": "github",
+  "source_url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+  "author": "WenyuChiou",
+  "published_at": "2026-12-13T07:11:52Z",
+  "collected_at": "2026-12-13T12:58:06.939642+00:00",
+  "summary": "该项目是一个繁中 / English / 简中三语的 Agentic AI 学习路线，从 LLM 基础逐步延伸到多智能体系统，整理了 240+ 精选资源与实践示例。其价值在于为中文及多语学习者提供系统化、可上手的知识地图，降低 Agent 相关概念、框架和工程实践的学习门槛。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "multi-agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632033+00:00"
+}

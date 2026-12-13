@@ -1,0 +1,18 @@
+{
+  "id": "github-20261213-086",
+  "title": "AAswordman/Operit",
+  "source": "github",
+  "source_url": "https://github.com/AAswordman/Operit",
+  "author": "AAswordman",
+  "published_at": "2026-12-10T10:34:33Z",
+  "collected_at": "2026-12-13T12:58:06.939624+00:00",
+  "summary": "Operit 是一个面向 Android 的 AI Agent 与 AI 聊天软件项目，定位为移动端能力较强且持续迭代时间较长的智能体应用。其核心价值在于将 LLM 对话与 Agent 能力带到 Android 场景，为移动 AI 助手/代理类应用提供实践参考；但当前描述偏产品宣传，缺少架构、工具调用或实现细节。",
+  "score": 5,
+  "tags": [
+    "agent",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632022+00:00"
+}

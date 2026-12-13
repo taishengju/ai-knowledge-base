@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-098",
+  "title": "osaurus-ai/osaurus",
+  "source": "github",
+  "source_url": "https://github.com/osaurus-ai/osaurus",
+  "author": "osaurus-ai",
+  "published_at": "2026-12-13T12:40:25Z",
+  "collected_at": "2026-12-13T12:58:06.939664+00:00",
+  "summary": "osaurus 是面向 macOS 的开源 AI agent harness，使用 Swift 构建，可统一运行本地或云端 LLM，并提供持久记忆、技能、工具调用与自主执行能力。其价值在于把模型接入、状态管理和 agent 执行编排整合到用户可掌控的桌面环境中，便于构建和部署个人化、可扩展的自动化智能体。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632049+00:00"
+}

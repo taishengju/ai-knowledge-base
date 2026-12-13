@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-054",
+  "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606913+00:00",
+  "collected_at": "2026-12-13T12:58:27.606913+00:00",
+  "summary": "文章讨论如何为小语言模型（SLM）在真实业务场景中专门化词表或分词方式，把高频领域术语、模板或结构化输出片段表示为更高效的 token，从而缩短输入/输出序列并减少推理开销。其价值在于通过词表适配与相应模型参数调整，在不显著更换模型架构的情况下实现可达 77% 的推理成本下降，适合部署侧降本与延迟优化。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632181+00:00"
+}

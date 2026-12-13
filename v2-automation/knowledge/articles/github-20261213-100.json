@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-100",
+  "title": "steel-dev/steel-browser",
+  "source": "github",
+  "source_url": "https://github.com/steel-dev/steel-browser",
+  "author": "steel-dev",
+  "published_at": "2026-12-12T20:48:48Z",
+  "collected_at": "2026-12-13T12:58:06.939670+00:00",
+  "summary": "Steel Browser 是一个面向 AI Agents 与应用的开源 Browser API，提供开箱即用的浏览器沙箱和网页自动化能力。它把浏览器实例、隔离环境和基础设施运维封装起来，让开发者更专注于 agent 的 web tool-use 与业务流程。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632054+00:00"
+}

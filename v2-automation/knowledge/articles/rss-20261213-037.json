@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-037",
+  "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/token-pooling",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606864+00:00",
+  "collected_at": "2026-12-13T12:58:27.606864+00:00",
+  "summary": "该内容围绕多向量嵌入模型中的 token pooling 感知训练，讨论如何在训练阶段显式考虑 token 合并或压缩对表示与检索匹配的影响。其价值在于降低索引规模、存储与检索计算成本的同时，尽量保持多向量检索的细粒度匹配效果，对 RAG 和大规模向量检索部署有参考意义。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "fine-tuning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632143+00:00"
+}

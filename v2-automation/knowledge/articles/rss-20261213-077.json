@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261213-077",
+  "title": "Your Agent Aced the Task. Will It Do It Again?",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606980+00:00",
+  "collected_at": "2026-12-13T12:58:27.606980+00:00",
+  "summary": "该文围绕 AI agent 在单次任务中取得成功后能否稳定复现的问题，强调一次成功并不能证明智能体具备可靠能力，需要关注多次运行、任务变化和评估方差。其价值在于提醒开发者用更系统的 evaluation 方法衡量 agent 的一致性、泛化性和部署就绪度，从而避免被单次亮眼结果误导。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632236+00:00"
+}

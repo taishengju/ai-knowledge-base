@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261213-078",
+  "title": "Async GRPO with LoRA across HF Jobs: a bucket, a proxy, and no NCCL",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/asyncgrpo-lora-hfjobs",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606983+00:00",
+  "collected_at": "2026-12-13T12:58:27.606983+00:00",
+  "summary": "该内容围绕在 Hugging Face Jobs 上异步运行 GRPO + LoRA 后训练，使用 bucket 作为权重或数据交换介质、proxy 协调训练与推理作业，从而绕开 NCCL 集合通信依赖。其价值在于把 RL 后训练拆成可弹性扩展的云作业，降低对专用 GPU 集群和高速互联的要求，为资源受限团队提供可落地的分布式训练工程范式。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "deployment",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632238+00:00"
+}

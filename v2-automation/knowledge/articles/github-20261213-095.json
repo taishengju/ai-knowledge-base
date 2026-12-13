@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-095",
+  "title": "qybaihe/bla",
+  "source": "github",
+  "source_url": "https://github.com/qybaihe/bla",
+  "author": "qybaihe",
+  "published_at": "2026-12-13T10:03:43Z",
+  "collected_at": "2026-12-13T12:58:06.939655+00:00",
+  "summary": "该项目是一个开源的 Blue Defense MCP server 与 CLI，面向 AI 逆向工程代理（REA）提供蓝队防护能力。它覆盖 JS/TS、Electron ASAR、WASM、Python、原生二进制、SQLite、GGUF/Safetensors、Android DEX 等多类资产，价值在于把 MCP/agent 生态与软件资产防逆向、模型/数据保护结合起来，降低 LLM/agent 驱动的自动化逆向分析风险。",
+  "score": 7,
+  "tags": [
+    "security",
+    "mcp",
+    "agent",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632043+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261213-082",
+  "title": "Give Your Coding Agents a Memory You Own",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/funes",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606995+00:00",
+  "collected_at": "2026-12-13T12:58:27.606995+00:00",
+  "summary": "该内容围绕为编码 Agent 构建用户自有、可持久化且可控的记忆层，使其能够跨会话保留项目上下文、开发偏好、历史决策和工具使用经验。其核心价值在于提升代码生成与维护任务的连续性，减少重复提示，同时增强数据所有权、可移植性并降低对单一平台记忆能力的锁定。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "mcp",
+    "tool-use",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632247+00:00"
+}

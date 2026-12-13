@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261213-053",
+  "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606910+00:00",
+  "collected_at": "2026-12-13T12:58:27.606910+00:00",
+  "summary": "该内容介绍 ThinkingBox 如何将数据库任务或作业中的自动评分结果转化为可验证的强化学习奖励，用于 LLM Agent 的后训练。通过把数据库执行、评分信号和 Agent 轨迹接入训练闭环，模型可以在工具调用、数据库操作或查询生成、推理链上获得明确反馈，减少对人工偏好标注的依赖。其价值在于把评测基础设施转化为可扩展的训练环境，提升数据库类 Agent 的可靠性、可复现性和任务完成能力。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "fine-tuning",
+    "evaluation",
+    "tool-use",
+    "reasoning",
+    "code-generation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632179+00:00"
+}

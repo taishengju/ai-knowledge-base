@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-048",
+  "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/announcing-project-protostar",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606896+00:00",
+  "collected_at": "2026-12-13T12:58:27.606896+00:00",
+  "summary": "该公告宣布 Project ProtoStar，目标是让公共资助的科学研究成果、数据和元数据更易于被 AI 系统发现、理解与复用，推动开放科学资源向 AI-ready 基础设施转化。其核心价值在于降低将科研知识接入大模型与检索增强应用的数据工程门槛，提升公共科研成果在 AI 时代的可发现性、机器可理解性和再利用效率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632168+00:00"
+}

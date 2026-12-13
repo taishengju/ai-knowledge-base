@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-073",
+  "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/evaleval-aisi",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606969+00:00",
+  "collected_at": "2026-12-13T12:58:27.606969+00:00",
+  "summary": "该内容介绍 UK AISI 与 EvalEval 在基准评测可复现性方面的实践，重点解决同一 benchmark 在不同实现和运行条件下结果难以一致验证的问题。其价值在于提升 LLM/AI 模型评测结果的透明度、可审计性和跨团队可比性，为更可靠的模型能力与安全评估提供基础。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632226+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-087",
+  "title": "Gentleman-Programming/gentle-ai",
+  "source": "github",
+  "source_url": "https://github.com/Gentleman-Programming/gentle-ai",
+  "author": "Gentleman-Programming",
+  "published_at": "2026-12-13T12:23:27Z",
+  "collected_at": "2026-12-13T12:58:06.939627+00:00",
+  "summary": "Gentle-AI 是一个开源配置层，面向 Claude Code、Cursor、OpenCode、Codex、Pi 等现有 AI 编码代理，统一注入持久记忆、Organic-Driven Development 工作流、精选技能、MCP 服务器、personas 和可选的有界审查。其价值在于把代理能力、上下文与工具链配置标准化并跨代理复用，降低工作流迁移成本，避免被单一 agent 锁定。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "mcp",
+    "tool-use",
+    "code-generation",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632024+00:00"
+}

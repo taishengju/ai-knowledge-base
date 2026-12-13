@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-099",
+  "title": "Osmantic/ODS",
+  "source": "github",
+  "source_url": "https://github.com/Osmantic/ODS",
+  "author": "Osmantic",
+  "published_at": "2026-12-10T08:35:12Z",
+  "collected_at": "2026-12-13T12:58:06.939667+00:00",
+  "summary": "Osmantic/ODS 是一个面向本地硬件的 AI 运行与编排项目，覆盖模型、聊天、agents 与 workflows，并支持 Linux、Apple Silicon macOS 和 Windows。其核心价值在于将本地 LLM 应用栈与代理工作流整合为跨平台部署方案，降低离线使用、数据本地化和自有算力利用的门槛。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "llm",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632052+00:00"
+}

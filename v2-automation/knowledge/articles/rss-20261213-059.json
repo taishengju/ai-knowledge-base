@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-059",
+  "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/hf-torchneuron",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606927+00:00",
+  "collected_at": "2026-12-13T12:58:27.606927+00:00",
+  "summary": "该文章介绍 TorchNeuron 与 Hugging Face 生态的集成，使 PyTorch/HF 模型能更便捷地在 AWS Trainium 加速器上编译和运行。其核心价值是降低专用 AI 硬件适配、部署和性能优化门槛，帮助开发者以更少改动利用 Trainium 的吞吐与成本优势。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632194+00:00"
+}

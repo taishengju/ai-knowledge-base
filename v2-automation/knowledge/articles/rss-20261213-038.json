@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261213-038",
+  "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/hub-gcp-marketplace",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606867+00:00",
+  "collected_at": "2026-12-13T12:58:27.606867+00:00",
+  "summary": "该内容主要介绍 Hugging Face Hub 支持通过 Google Cloud 账户进行支付与结算，使用户可将 Hub 上的付费资源纳入既有 Google Cloud 账单和采购流程。其价值在于降低企业采购、预算管理和账户配置摩擦，方便团队在云预算体系内使用模型托管、推理服务或 Spaces 等能力；内容偏平台计费集成公告，技术深度有限但实用。",
+  "score": 6,
+  "tags": [
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632145+00:00"
+}

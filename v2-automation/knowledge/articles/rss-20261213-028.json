@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261213-028",
+  "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/harness-adapters-at-scale",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606838+00:00",
+  "collected_at": "2026-12-13T12:58:27.606838+00:00",
+  "summary": "该文介绍 harness adapters，用于将偏好的 LLM 适配到特定评测或代理运行框架中，统一提示格式、工具调用协议、输出解析等接口差异。其价值在于无需更换或重训模型，就能提升模型在具体 harness 下的任务表现、兼容性与推理成本效率，对模型评测和 agent 集成有较强工程参考意义。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "tool-use",
+    "evaluation",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632121+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-054",
+  "title": "microsoft/agent-lightning",
+  "source": "github",
+  "source_url": "https://github.com/microsoft/agent-lightning",
+  "author": "microsoft",
+  "published_at": "2026-12-09T03:24:02Z",
+  "collected_at": "2026-12-13T12:58:06.939364+00:00",
+  "summary": "microsoft/agent-lightning 是微软面向 AI agents 的训练器项目，核心目标是提供一套系统化框架来训练、优化并提升智能体能力。它面向基于 LLM 的智能体开发，价值在于降低 agent 训练与迭代优化的工程门槛，为构建更可靠、可复用的智能体应用提供基础设施。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631943+00:00"
+}

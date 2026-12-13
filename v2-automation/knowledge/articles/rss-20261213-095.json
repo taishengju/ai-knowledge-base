@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261213-095",
+  "title": "Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/multi-vector-encoder",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607033+00:00",
+  "collected_at": "2026-12-13T12:58:27.607033+00:00",
+  "summary": "该内容介绍如何在 Sentence Transformers 中使用多向量（后期交互）嵌入模型，核心是将查询与文档表示为 token 或片段级向量，并通过后期交互计算细粒度相似度，而非压缩成单一句向量。其价值在于提升语义检索、重排或 RAG 召回阶段对局部匹配和长文档的敏感性，同时借助 Sentence Transformers 降低实现与集成成本。",
+  "score": 8,
+  "tags": [
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632277+00:00"
+}

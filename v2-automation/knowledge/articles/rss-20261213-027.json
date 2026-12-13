@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-027",
+  "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/inkling2mini",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606835+00:00",
+  "collected_at": "2026-12-13T12:58:27.606835+00:00",
+  "summary": "该内容介绍 Hugging Face 博客发布的 Inkling 2 Mini，重点强调其面向本地环境的前沿性能与更高效的本地模型运行能力。其核心价值在于为希望在自有硬件上部署和使用模型的开发者提供一种更轻量、性能更强的选择，但当前信息未给出具体架构、基准或实现细节。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632119+00:00"
+}

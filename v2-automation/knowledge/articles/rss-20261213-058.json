@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261213-058",
+  "title": "MPS in PyTorch 2.15",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/mps-pytorch-2-15",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606924+00:00",
+  "collected_at": "2026-12-13T12:58:27.606924+00:00",
+  "summary": "该内容围绕 PyTorch 2.15 中的 MPS 后端，预计介绍 Apple Silicon/macOS GPU 加速在模型训练与推理中的支持、性能和兼容性改进。其价值在于帮助 Hugging Face/PyTorch 用户评估在 Mac 设备上运行 Transformer 等模型的可行性与优化路径；由于描述为空，具体技术细节无法确认。",
+  "score": 6,
+  "tags": [
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632192+00:00"
+}

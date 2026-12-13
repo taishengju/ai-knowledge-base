@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-058",
+  "title": "rowboatlabs/rowboat",
+  "source": "github",
+  "source_url": "https://github.com/rowboatlabs/rowboat",
+  "author": "rowboatlabs",
+  "published_at": "2026-12-12T20:16:08Z",
+  "collected_at": "2026-12-13T12:58:06.939378+00:00",
+  "summary": "rowboatlabs/rowboat 是一个将多个 AI agent 组织到同一个群聊中的项目，强调以团队聊天的方式呈现和协调 agent 协作。其价值在于把多智能体编排转化为更直观的群聊式交互界面，适合探索 agent team、任务协同和人机协作工作流。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631953+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261213-085",
+  "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/webgpu-kernels",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607004+00:00",
+  "collected_at": "2026-12-13T12:58:27.607004+00:00",
+  "summary": "Hugging Face 发布 @huggingface/kernels，提供 200+ 个 WebGPU 计算内核，用于在浏览器或本地设备上加速 AI 模型推理与算子执行。其核心价值在于降低本地 AI 部署门槛，利用 WebGPU 获得跨平台 GPU 加速，同时减少云端依赖并提升隐私与响应体验。",
+  "score": 8,
+  "tags": [
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632254+00:00"
+}

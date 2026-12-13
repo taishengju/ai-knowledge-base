@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-099",
+  "title": "What We Learned by Reproducing 2,200 papers from ICML",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/icml-2026-open-reproductions",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.607044+00:00",
+  "collected_at": "2026-12-13T12:58:27.607044+00:00",
+  "summary": "该文基于对 2,200 篇 ICML 论文的大规模复现实践，总结机器学习研究在代码实现、实验环境、依赖配置、数据/超参数透明度和评估流程中的可复现性挑战。其价值在于用大规模经验揭示论文到可运行实验之间的工程鸿沟，并为自动化复现、基准评估和更规范的研究发布提供实践参考。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "deployment",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632287+00:00"
+}

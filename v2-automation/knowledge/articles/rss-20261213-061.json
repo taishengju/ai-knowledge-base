@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-061",
+  "title": "Apertus 1.5 Release Notes",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606933+00:00",
+  "collected_at": "2026-12-13T12:58:27.606933+00:00",
+  "summary": "该条目来自 Hugging Face Blog，标题指向 Apertus 1.5 的发布说明，核心内容应是该模型/项目版本更新、能力变化及使用或部署注意事项。其价值在于帮助开发者快速了解升级影响并判断是否采用新版本，但当前描述为空、缺少具体技术细节，需结合原文确认实际改进。",
+  "score": 5,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632199+00:00"
+}

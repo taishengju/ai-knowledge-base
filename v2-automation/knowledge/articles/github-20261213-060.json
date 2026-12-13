@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-060",
+  "title": "Arindam200/awesome-ai-apps",
+  "source": "github",
+  "source_url": "https://github.com/Arindam200/awesome-ai-apps",
+  "author": "Arindam200",
+  "published_at": "2026-12-11T14:00:27Z",
+  "collected_at": "2026-12-13T12:58:06.939384+00:00",
+  "summary": "该 GitHub 仓库汇总了多个 AI 应用示例项目，重点覆盖 RAG、Agent、工作流以及其他 LLM 应用场景。其价值在于为开发者提供可参考的项目结构、实现思路和应用灵感，便于快速了解并复用常见 AI 应用模式。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "agent",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631958+00:00"
+}

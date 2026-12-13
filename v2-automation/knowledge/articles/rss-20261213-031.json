@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-031",
+  "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/moe-expert-streaming",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606847+00:00",
+  "collected_at": "2026-12-13T12:58:27.606847+00:00",
+  "summary": "该文介绍如何在 Hugging Face Transformers 中通过 MoE 专家卸载、按需加载与内存调度等工程优化，将 180B 参数级稀疏模型推理压到 32GB RAM 环境中运行。核心价值在于显著降低超大规模 LLM 推理的硬件门槛，并展示 Transformers 在极限内存约束下的实现细节、性能权衡和部署实践。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632129+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "github-20261213-079",
+  "title": "makecindy/cindy",
+  "source": "github",
+  "source_url": "https://github.com/makecindy/cindy",
+  "author": "makecindy",
+  "published_at": "2026-12-13T12:46:57Z",
+  "collected_at": "2026-12-13T12:58:06.939598+00:00",
+  "summary": "该项目定位为一个开源、开箱即用的 AI Agent，强调从想法到任务完成的自动化执行能力，降低开发者搭建和试用智能体的门槛。其价值在于提供可直接运行的 Agent 基础形态，适合用于探索任务编排、工具调用和代理式应用落地；但当前描述偏产品定位，缺少架构、评测和实现细节。",
+  "score": 5,
+  "tags": [
+    "agent",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632006+00:00"
+}

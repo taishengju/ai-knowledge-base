@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-093",
+  "title": "google/adk-go",
+  "source": "github",
+  "source_url": "https://github.com/google/adk-go",
+  "author": "google",
+  "published_at": "2026-12-12T19:07:29Z",
+  "collected_at": "2026-12-13T12:58:06.939649+00:00",
+  "summary": "google/adk-go 是 Google 开源的 code-first Go Agent Development Kit，面向用 Go 构建、评估和部署复杂 AI agents，强调工程侧的可控性与灵活性。其价值在于把 agent 开发生命周期工具化并带入 Go 生态，适合需要生产级部署、评测和定制控制的 AI 工程团队。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632038+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-053",
+  "title": "rocketride-org/rocketride-server",
+  "source": "github",
+  "source_url": "https://github.com/rocketride-org/rocketride-server",
+  "author": "rocketride-org",
+  "published_at": "2026-12-13T12:39:50Z",
+  "collected_at": "2026-12-13T12:58:06.939361+00:00",
+  "summary": "RocketRide Server 是一个开源 AI agent meta-harness，提供基于 C++ 的企业级运行时，用于构建、测试和发布具备持久化/可恢复能力、可在生产环境扩展的 agents。其核心价值是把 agent 编排与执行纳入更可靠的工程化生命周期，降低从原型到规模化部署的门槛。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631941+00:00"
+}

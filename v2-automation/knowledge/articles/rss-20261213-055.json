@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-055",
+  "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606916+00:00",
+  "collected_at": "2026-12-13T12:58:27.606916+00:00",
+  "summary": "该内容围绕在 AWS Trainium 上使用 TorchNeuron 进行系统级 profiling，介绍如何观察 PyTorch 模型在 Neuron 硬件上的执行、资源利用和性能瓶颈。其价值在于为训练/推理性能调优与部署扩展提供可操作的诊断方法，帮助工程师更高效地利用专用 AI 加速器。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632184+00:00"
+}

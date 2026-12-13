@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261213-026",
+  "title": "How to build and maintain an agentic evaluation",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/agentic-evals",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606832+00:00",
+  "collected_at": "2026-12-13T12:58:27.606832+00:00",
+  "summary": "该内容围绕 agentic evaluation 的构建与长期维护，讨论如何为基于 LLM 的智能体建立可复用的评估集、指标和回归流程，以衡量任务完成、工具使用与行为轨迹。其价值在于帮助团队在模型、提示和工具链持续变化时稳定追踪 agent 表现，提升迭代可靠性并降低部署风险。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632116+00:00"
+}

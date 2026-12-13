@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-065",
+  "title": "The model that didn&apos;t exist, so you made it yourself",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/building-with-ml-intern",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606945+00:00",
+  "collected_at": "2026-12-13T12:58:27.606945+00:00",
+  "summary": "文章围绕现有模型无法满足特定需求时，作者自行构建或微调一个 LLM 的过程，展示从需求识别、模型训练到在 Hugging Face 生态中验证与分享的实践路径。其价值在于为开源社区提供定制化模型开发的经验参考，但由于描述信息缺失，具体方法、实验结果和工程细节无法进一步确认。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632208+00:00"
+}

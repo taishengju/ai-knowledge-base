@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-042",
+  "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/phonon-tts",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606878+00:00",
+  "collected_at": "2026-12-13T12:58:27.606878+00:00",
+  "summary": "该内容聚焦 Phonon TTS 的技术实现与发布，介绍其如何在设备端实现高质量语音生成，并在相关基准评测中取得领先表现。核心价值在于将高保真 TTS 的低延迟、隐私与离线可用性带入端侧部署场景，同时为音频生成模型的性能评估和工程落地提供参考。",
+  "score": 8,
+  "tags": [
+    "audio",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632154+00:00"
+}

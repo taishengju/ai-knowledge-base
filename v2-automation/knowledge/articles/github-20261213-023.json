@@ -1,0 +1,25 @@
+{
+  "id": "github-20261213-023",
+  "title": "LibreChat-AI/LibreChat",
+  "source": "github",
+  "source_url": "https://github.com/LibreChat-AI/LibreChat",
+  "author": "LibreChat-AI",
+  "published_at": "2026-12-13T12:43:51Z",
+  "collected_at": "2026-12-13T12:58:06.939252+00:00",
+  "summary": "LibreChat 是一个开源自托管的多模型 AI 平台，统一接入 OpenAI、Claude、Gemini、DeepSeek 及本地模型，并提供 Agents/Subagents、MCP、工具调用、代码解释器、Web Search、Memory、Projects 等能力。其价值在于把多模态聊天、语音/图像生成、定时任务、多用户安全访问和代理编排整合到可私有部署的统一入口，降低组织构建和管理多种 AI 能力的平台化成本。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "multi-agent",
+    "mcp",
+    "tool-use",
+    "deployment",
+    "security",
+    "vision",
+    "audio"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631879+00:00"
+}

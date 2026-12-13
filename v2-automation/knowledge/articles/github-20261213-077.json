@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-077",
+  "title": "wangzan101/Mika",
+  "source": "github",
+  "source_url": "https://github.com/wangzan101/Mika",
+  "author": "wangzan101",
+  "published_at": "2026-12-13T12:42:18Z",
+  "collected_at": "2026-12-13T12:58:06.939592+00:00",
+  "summary": "Mika 是一个运行在 Android 设备端的 AI agent，能够直接操作手机应用和网页来替用户完成任务。其核心价值在于将智能体的任务执行与工具/界面操作能力下沉到端侧，带来更低的延迟、更好的隐私控制和移动端自动化体验。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632001+00:00"
+}

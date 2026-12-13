@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261213-067",
+  "title": "The Agent Said It Was Done. The Database Disagreed.",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/microsoft/thinkingbox",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606951+00:00",
+  "collected_at": "2026-12-13T12:58:27.606951+00:00",
+  "summary": "这篇内容围绕 AI Agent 的“完成声明”与真实系统状态不一致的问题，强调不能把模型自报成功当作任务完成依据，而应以数据库等外部状态作为可验证的 ground truth。其价值在于把 agent 的评估、工具调用和部署可靠性从语言层面拉回到可观测、可复现的状态校验，帮助发现失败轨迹并提升生产环境可信度。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632212+00:00"
+}

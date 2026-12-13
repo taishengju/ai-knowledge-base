@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-080",
+  "title": "VoltAgent/voltagent",
+  "source": "github",
+  "source_url": "https://github.com/VoltAgent/voltagent",
+  "author": "VoltAgent",
+  "published_at": "2026-12-07T18:32:17Z",
+  "collected_at": "2026-12-13T12:58:06.939601+00:00",
+  "summary": "VoltAgent/voltagent 是一个基于开源 TypeScript AI Agent Framework 构建的 AI Agent 工程平台，面向 TypeScript/JavaScript 开发者提供构建 LLM 驱动代理应用的可复用基座。其核心价值在于将 Agent 开发从零散实验脚本提升到工程化框架层面，降低工具集成、应用组织与后续维护扩展的复杂度。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632008+00:00"
+}

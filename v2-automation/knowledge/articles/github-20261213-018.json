@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-018",
+  "title": "bojieli/ai-agent-book",
+  "source": "github",
+  "source_url": "https://github.com/bojieli/ai-agent-book",
+  "author": "bojieli",
+  "published_at": "2026-12-10T03:52:43Z",
+  "collected_at": "2026-12-13T12:58:06.939234+00:00",
+  "summary": "该仓库开源了《深入理解 AI Agent：设计原理与工程实践》全书正文、编译版 PDF 及按章配套代码，系统梳理 AI Agent 的设计原理、关键能力与工程实现路径。其价值在于将概念讲解与代码示例结合，帮助开发者从 LLM 基础能力出发理解工具调用、推理编排和 Agent 系统构建。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631874+00:00"
+}

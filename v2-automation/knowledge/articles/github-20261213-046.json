@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-046",
+  "title": "screenpipe/screenpipe",
+  "source": "github",
+  "source_url": "https://github.com/screenpipe/screenpipe",
+  "author": "screenpipe",
+  "published_at": "2026-12-12T07:37:42Z",
+  "collected_at": "2026-12-13T12:58:06.939336+00:00",
+  "summary": "Screenpipe 是一个在本地持续记录电脑工作与屏幕活动的项目，用于从真实操作流程中发现重复工作流并识别值得自动化的任务。它的核心价值是把桌面行为转化为可被现有 agent 消费的上下文或自动化线索，降低流程挖掘与 agent 接入成本，同时本地记录有助于隐私控制。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631925+00:00"
+}

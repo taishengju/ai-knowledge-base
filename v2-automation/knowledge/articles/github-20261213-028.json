@@ -1,0 +1,21 @@
+{
+  "id": "github-20261213-028",
+  "title": "langfuse/langfuse",
+  "source": "github",
+  "source_url": "https://github.com/langfuse/langfuse",
+  "author": "langfuse",
+  "published_at": "2026-12-13T06:09:02Z",
+  "collected_at": "2026-12-13T12:58:06.939272+00:00",
+  "summary": "Langfuse 是一个开源 AI 工程平台，围绕 AI Gateway、agent 可观测性、评估以及 prompt/skill 管理，将每一次 AI 调用和 agent 行为统一纳入基于 OpenTelemetry 的追踪与治理。其价值在于为 LLM/agent 应用提供从调用路由、观测、评测到提示词迭代和部署选择（自托管或云）的一体化工程基础设施。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "evaluation",
+    "prompt-engineering",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631887+00:00"
+}

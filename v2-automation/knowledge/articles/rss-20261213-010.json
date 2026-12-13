@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261213-010",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606783+00:00",
+  "collected_at": "2026-12-13T12:58:27.606783+00:00",
+  "summary": "文章介绍 CUGA 如何让智能体从被动问答转向事件驱动的“唤醒”模式，通过监听触发信号、调用工具执行动作，并将状态与结果回报给用户或系统。其核心价值在于给出一套可运行、可观测、可闭环的 agent 工程实践，帮助把 LLM 能力接入真实自动化流程。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632078+00:00"
+}

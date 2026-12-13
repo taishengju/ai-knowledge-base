@@ -1,0 +1,22 @@
+{
+  "id": "github-20261213-057",
+  "title": "arc53/DocsGPT",
+  "source": "github",
+  "source_url": "https://github.com/arc53/DocsGPT",
+  "author": "arc53",
+  "published_at": "2026-12-13T12:22:15Z",
+  "collected_at": "2026-12-13T12:58:06.939374+00:00",
+  "summary": "DocsGPT 是一个面向私有化场景的 AI 平台，围绕企业搜索、文档分析和智能助手/代理构建，提供 Agent Builder、Deep research、多模型接入与 API 连接能力。其价值在于把偏 RAG 的知识检索、Agent 编排和工具调用整合到统一平台中，帮助企业更快搭建可控、可扩展的 LLM 应用。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "tool-use",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631950+00:00"
+}

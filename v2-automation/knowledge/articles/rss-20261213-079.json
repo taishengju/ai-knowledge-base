@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-079",
+  "title": "Rebuilding AUTOMATIC1111 with Gradio Workflow",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/gradio-workflow-1111",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606986+00:00",
+  "collected_at": "2026-12-13T12:58:27.606986+00:00",
+  "summary": "该内容围绕用 Gradio Workflow 重建 AUTOMATIC1111 风格的 Stable Diffusion WebUI，展示如何把图像生成界面、参数控制、模型调用与工作流编排组织成可复用的 Gradio 应用。其价值在于提供一条在 Hugging Face/Gradio 生态中定制和交付扩散模型交互界面的工程实践路径，帮助开发者降低复现复杂视觉生成工作流的门槛。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632240+00:00"
+}

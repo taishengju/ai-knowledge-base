@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-025",
+  "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606829+00:00",
+  "collected_at": "2026-12-13T12:58:27.606829+00:00",
+  "summary": "该文围绕在单张 RTX PRO 6000 上运行 Inkling 2 Mini 的推理优化，采用类似 hill-climbing 的迭代调参或配置搜索方式探索吞吐、延迟和显存利用的工程边界。其价值在于给出面向具体 GPU 的单卡部署与性能评估经验，帮助开发者理解小模型推理落地时的优化路径和硬件成本。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632114+00:00"
+}

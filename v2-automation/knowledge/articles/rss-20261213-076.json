@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-076",
+  "title": "tokenizers v1: encode, decode and scaling, measured",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/tokenizers-v1",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606977+00:00",
+  "collected_at": "2026-12-13T12:58:27.606977+00:00",
+  "summary": "文章围绕 Hugging Face tokenizers v1 的 encode/decode 流程与规模化表现展开，强调通过实测数据衡量分词器在不同负载下的性能与正确性。其价值在于为 LLM 输入预处理、推理链路优化和部署容量评估提供可复现的工程参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632233+00:00"
+}

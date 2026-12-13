@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-023",
+  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606823+00:00",
+  "collected_at": "2026-12-13T12:58:27.606823+00:00",
+  "summary": "该文章介绍面向 AMD Ryzen 与 Radeon 硬件的 llama.cpp benchmark dashboard，汇总本地 LLM 推理在不同 CPU/GPU 配置下的性能基准。其价值在于为开发者评估 llama.cpp 部署效率、比较硬件表现和选择优化配置提供直观参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632109+00:00"
+}

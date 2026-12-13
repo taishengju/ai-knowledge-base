@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-045",
+  "title": "thesysdev/openui",
+  "source": "github",
+  "source_url": "https://github.com/thesysdev/openui",
+  "author": "thesysdev",
+  "published_at": "2026-12-12T21:20:55Z",
+  "collected_at": "2026-12-13T12:58:06.939333+00:00",
+  "summary": "thesysdev/openui 定位为生成式 UI 的开放标准，旨在为 LLM/agent 动态生成界面、组件描述或交互协议提供统一规范。其价值在于降低模型输出与前端渲染、工具调用之间的集成成本，提升生成式界面在不同应用和框架间的可复用性与互操作性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "tool-use",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631922+00:00"
+}

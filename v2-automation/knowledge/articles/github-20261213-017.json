@@ -1,0 +1,22 @@
+{
+  "id": "github-20261213-017",
+  "title": "upstash/context7",
+  "source": "github",
+  "source_url": "https://github.com/upstash/context7",
+  "author": "upstash",
+  "published_at": "2026-12-12T21:45:52Z",
+  "collected_at": "2026-12-13T12:58:06.939230+00:00",
+  "summary": "Context7 是 Upstash 面向 AI agents 的文档上下文平台，提供库、框架和 API 的最新文档检索与注入能力，常与 MCP、编码助手等工具链结合。它主要解决 LLM 训练知识滞后和 API 幻觉问题，让代理在代码生成、工具调用和开发辅助时基于当前官方文档作答。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "mcp",
+    "llm",
+    "tool-use",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631869+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-003",
+  "title": "The Open Data Behind Nemotron Models",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T12:58:27.606760+00:00",
+  "collected_at": "2026-12-13T12:58:27.606760+00:00",
+  "summary": "该内容聚焦 Nemotron 模型背后的开放数据，梳理用于训练或后训练的数据来源、开放方式与数据配方对模型能力和可复现性的影响。其价值在于提高开放 LLM 的数据透明度，为社区进行微调、评估和复现提供基础。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632061+00:00"
+}

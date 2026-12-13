@@ -1,0 +1,22 @@
+{
+  "id": "github-20261213-075",
+  "title": "omnigent-ai/omnigent",
+  "source": "github",
+  "source_url": "https://github.com/omnigent-ai/omnigent",
+  "author": "omnigent-ai",
+  "published_at": "2026-12-13T12:55:41Z",
+  "collected_at": "2026-12-13T12:58:06.939586+00:00",
+  "summary": "Omnigent 是一个开源 AI agent 框架与 meta-harness，用于统一编排 Claude Code、Codex、Cursor、Pi 及自定义代理，并在不同 harness 之间切换而无需重写集成逻辑。其核心价值在于把工具调用、策略执行、沙箱隔离和实时协作抽象成可复用基础设施，降低多代理编码工作流的迁移、治理和部署成本。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "tool-use",
+    "security",
+    "deployment",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631996+00:00"
+}

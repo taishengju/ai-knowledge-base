@@ -1,0 +1,20 @@
+{
+  "id": "github-20261213-025",
+  "title": "virgiliojr94/book-to-skill",
+  "source": "github",
+  "source_url": "https://github.com/virgiliojr94/book-to-skill",
+  "author": "virgiliojr94",
+  "published_at": "2026-12-09T14:41:07Z",
+  "collected_at": "2026-12-13T12:58:06.939260+00:00",
+  "summary": "该项目将书籍和文档转化为结构化、按需加载的 Agent Skills，让 AI agents 能够学习、引用并应用其中的知识。其核心价值是把静态资料沉淀为可复用、可组合的智能体能力包，降低知识接入与跨 agent 复用成本。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "prompt-engineering",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.631881+00:00"
+}

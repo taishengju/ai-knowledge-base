@@ -1,0 +1,19 @@
+{
+  "id": "github-20261213-078",
+  "title": "langchain-ai/open-swe",
+  "source": "github",
+  "source_url": "https://github.com/langchain-ai/open-swe",
+  "author": "langchain-ai",
+  "published_at": "2026-12-13T12:22:16Z",
+  "collected_at": "2026-12-13T12:58:06.939595+00:00",
+  "summary": "langchain-ai/open-swe 是一个开源的异步编码代理，面向自动化软件工程任务，强调以异步方式驱动 LLM/agent 完成代码理解、修改与工具调用。其价值在于为构建可扩展的 coding agent、复现软件工程自动化流程和探索 agentic 开发范式提供开放参考实现。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "code-generation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632003+00:00"
+}

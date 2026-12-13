@@ -1,0 +1,25 @@
+{
+  "id": "github-20261213-092",
+  "title": "WangRongsheng/awesome-LLM-resources",
+  "source": "github",
+  "source_url": "https://github.com/WangRongsheng/awesome-LLM-resources",
+  "author": "WangRongsheng",
+  "published_at": "2026-12-12T10:35:42Z",
+  "collected_at": "2026-12-13T12:58:06.939645+00:00",
+  "summary": "该仓库是一个面向大语言模型生态的 awesome 资源索引，系统汇总多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练/推理、o1 推理模型、MCP、小语言模型与视觉语言模型等方向的资料和工具。其价值在于为开发者和研究者提供跨主题的学习与选型入口，便于快速追踪 LLM 前沿应用、工程实践和模型能力演进。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "mcp",
+    "code-generation",
+    "reasoning",
+    "vision",
+    "fine-tuning",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T14:36:47.632035+00:00"
+}
