@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-045",
+  "title": "RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18054",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377992+00:00",
+  "collected_at": "2026-12-15T04:46:30.377992+00:00",
+  "summary": "RefCompiler 面向工具增强的 LLM Agent，提出将围绕不透明数据引用的声明式规范编译为可执行的工具调用与数据处理流程，使代理无需在上下文中直接暴露或手工推理大型/外部数据对象。其核心价值是把工具编排、约束检查和引用数据操作从自由形式的 LLM 规划转化为可编译、可验证的执行计划，从而提升复杂代理任务的可靠性与可控性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "reasoning",
+    "code-generation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164905+00:00"
+}

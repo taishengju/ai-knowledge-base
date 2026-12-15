@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-080",
+  "title": "ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18450",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378119+00:00",
+  "collected_at": "2026-12-15T04:46:30.378119+00:00",
+  "summary": "ReachabilityBench 提出一个受控基准，用于诊断 LLM 在方法可达性判断任务上的表现，即根据代码结构与调用关系判断某个方法是否能从给定入口到达。通过控制任务复杂度与干扰因素，该基准可系统评估模型的代码理解、结构化推理和长程依赖追踪能力，揭示现有 LLM 在程序分析类推理上的局限，并为后续评测与模型改进提供可复现依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning",
+    "code-generation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165049+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-089",
+  "title": "REGENUI-BENCH: Evaluating Elicitation and Revision in Generative Interfaces",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18589",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378148+00:00",
+  "collected_at": "2026-12-15T04:46:30.378148+00:00",
+  "summary": "REGENUI-BENCH 提出面向生成式界面的评测基准，重点衡量系统在需求启发/澄清（elicitation）与基于反馈修订（revision）两类交互能力上的表现。其价值在于把界面生成从一次性输出质量评估扩展到多轮人机协作流程，帮助比较 LLM 或代理系统是否真正理解用户意图并能迭代改进生成结果。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm",
+    "agent",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165082+00:00"
+}

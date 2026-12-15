@@ -1,0 +1,20 @@
+{
+  "id": "github-20261215-010",
+  "title": "unclecode/crawl4ai",
+  "source": "github",
+  "source_url": "https://github.com/unclecode/crawl4ai",
+  "author": "unclecode",
+  "published_at": "2026-12-14T10:23:20Z",
+  "collected_at": "2026-12-15T04:46:26.556916+00:00",
+  "summary": "Crawl4AI 提供面向 AI agents 的托管网页抓取、结构化抽取与搜索 API，并配套 Apache-2.0 开源 crawler，可自托管部署。其价值在于把网页数据接入、检索和工具调用能力封装成可直接消费的服务/组件，适合 RAG、Agent 工具链和数据采集场景，免费额度也降低了试用门槛。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164754+00:00"
+}

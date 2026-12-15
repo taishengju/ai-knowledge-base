@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-050",
+  "title": "CardKS: Residual Key-Structure Modeling for Long-Horizon Decisions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18124",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378010+00:00",
+  "collected_at": "2026-12-15T04:46:30.378010+00:00",
+  "summary": "从标题看，CardKS 似乎提出一种残差关键结构建模方法，面向长时域决策中关键状态或结构难以稳定捕捉的问题，通过残差方式强化对关键结构的表示与利用。其价值在于可能提升智能体在长序列规划、推理和决策中的稳定性与效率，但具体效果仍需依赖论文实验验证。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164918+00:00"
+}

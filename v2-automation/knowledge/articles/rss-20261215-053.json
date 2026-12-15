@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-053",
+  "title": "PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18148",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378020+00:00",
+  "collected_at": "2026-12-15T04:46:30.378020+00:00",
+  "summary": "PolySplat 面向 3D Gaussian Splatting 的光栅化阶段，核心是根据不同工作负载区间自适应选择或调整光栅化策略，以缓解渲染管线中的性能瓶颈。其价值在于把 3DGS 的实时渲染优化从单一算法改进推进到负载感知的系统级调度，有望提升不同场景规模下的吞吐、资源利用率和可扩展性。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164925+00:00"
+}

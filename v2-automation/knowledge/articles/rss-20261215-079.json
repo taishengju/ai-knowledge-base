@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-079",
+  "title": "LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18432",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378116+00:00",
+  "collected_at": "2026-12-15T04:46:30.378116+00:00",
+  "summary": "LedgerSVG 提出一种以‘需求账本’为核心的评估框架，将 SVG 生成与多轮状态化编辑中的用户要求拆解为可追踪、可逐项核验的约束，用于衡量模型在广覆盖 SVG 元素、属性和编辑状态上的需求满足程度。其价值在于弥补传统图像或代码相似度指标难以检查细粒度需求、增量编辑一致性和状态保持的问题，为 LLM/视觉代码生成系统提供更可靠、可解释的评测与诊断信号。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "code-generation",
+    "vision",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165033+00:00"
+}

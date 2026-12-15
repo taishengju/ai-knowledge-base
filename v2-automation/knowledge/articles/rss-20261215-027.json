@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-027",
+  "title": "Artificial Intelligence and Machine Learning in Emergency Evacuation Systems: State-of-Art, Challenges and Opportunities",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17814",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377932+00:00",
+  "collected_at": "2026-12-15T04:46:30.377932+00:00",
+  "summary": "该内容围绕 AI/ML 在应急疏散系统中的应用，梳理现有先进方法、关键挑战与未来研究机会，重点关联动态环境建模、实时决策和人群行为分析等方向。其价值在于为智能疏散路径规划、决策支持系统及实际部署评估提供技术脉络和问题清单，帮助研究者识别可落地的改进空间。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "reasoning",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164858+00:00"
+}

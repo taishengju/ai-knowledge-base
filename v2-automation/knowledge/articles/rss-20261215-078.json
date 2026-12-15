@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261215-078",
+  "title": "An Epistemic First-Order Modal Logic for Actual Causality",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18425",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378112+00:00",
+  "collected_at": "2026-12-15T04:46:30.378112+00:00",
+  "summary": "该论文提出一种面向实际因果性的认知一阶模态逻辑，将知识/认知状态、一阶对象关系与模态语义结合，用于形式化刻画因果关系和反事实依赖。其价值在于为因果推理、可解释决策和智能体责任归因提供更严格的逻辑基础，支持在复杂关系场景中精确表达和验证“什么导致了结果”。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165030+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-061",
+  "title": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18215",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378055+00:00",
+  "collected_at": "2026-12-15T04:46:30.378055+00:00",
+  "summary": "该工作提出 RedRSI-RL，面向模型后训练/RL 后训练基础设施的递归自我改进框架，利用记忆驱动的演化工作流记录并复用历史执行经验，同时将工作流优化与运行时系统协同设计结合起来。核心价值是把后训练管线从依赖人工调参的静态基础设施转变为可持续演化的闭环系统，以提升训练效率、稳定性和资源利用率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "agent",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164946+00:00"
+}

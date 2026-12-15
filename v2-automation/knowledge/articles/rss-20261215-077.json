@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261215-077",
+  "title": "Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18423",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378109+00:00",
+  "collected_at": "2026-12-15T04:46:30.378109+00:00",
+  "summary": "该研究揭示，在固定基准上即使只暴露一比特的反馈信号，也可能被自适应方法反复利用，造成对测试集的过拟合和“性能进步”的假象。其核心价值在于指出静态评测协议、重复查询和反馈泄漏会削弱基准可信度，并强调需要隐藏测试集、动态基准或更严格的统计防护来评估真实泛化能力。",
+  "score": 7,
+  "tags": [
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165027+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-016",
+  "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17689",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377893+00:00",
+  "collected_at": "2026-12-15T04:46:30.377893+00:00",
+  "summary": "该研究提出一种由 LLM 自主引导的搜索框架，将二维化学探测约束转化为 RNA 三级结构集合的采样与优化问题。其价值在于利用 LLM 的规划与推理能力协调构象搜索，提高从稀疏实验信号重建准确 3D RNA ensembles 的效率与精度，展示了 agentic LLM 在科学结构推断中的应用潜力。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164827+00:00"
+}

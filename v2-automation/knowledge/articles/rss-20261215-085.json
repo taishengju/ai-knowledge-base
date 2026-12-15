@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-085",
+  "title": "Agentic Artificial Intelligence for Distributed Large Multimodal Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18534",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378135+00:00",
+  "collected_at": "2026-12-15T04:46:30.378135+00:00",
+  "summary": "从标题判断，该内容聚焦将 Agentic AI 引入分布式大型多模态模型，可理解为围绕跨模型/跨节点的任务分解、协同编排与推理调度展开。其价值在于提升大规模多模态系统在复杂任务中的自治性、资源利用效率和可扩展部署能力；由于描述为空，具体方法与实验贡献尚无法确认。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "multi-agent",
+    "deployment",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165072+00:00"
+}

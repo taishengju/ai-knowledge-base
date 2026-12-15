@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261215-065",
+  "title": "The Space of Fitting Queries for Temporal Data Examples",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18254",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378069+00:00",
+  "collected_at": "2026-12-15T04:46:30.378069+00:00",
+  "summary": "该研究围绕时序数据示例的“拟合查询”空间展开，关注哪些查询能够解释或匹配给定的时序样例，并刻画这一查询集合的结构、表达边界或可学习性。其价值在于为时序查询归纳、示例驱动查询发现以及逻辑/关系数据上的推理提供理论基础，帮助理解从样例到可泛化查询的搜索空间。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164980+00:00"
+}

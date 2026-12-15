@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-015",
+  "title": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17669",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377890+00:00",
+  "collected_at": "2026-12-15T04:46:30.377890+00:00",
+  "summary": "该内容围绕将分布外检测引入临床场景，用于保护 ADFICE_IT 跌倒风险预测模型在代表性不足患者上的可靠性。核心价值在于识别模型不熟悉或训练分布覆盖不足的样本，从而降低误判风险，提升医疗 AI 部署中的安全性、稳健性与公平性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164822+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-033",
+  "title": "SPIFFY-MCMC: Speed-Partitioned InFerence with Fidelity laYers for MCMC",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17898",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377952+00:00",
+  "collected_at": "2026-12-15T04:46:30.377952+00:00",
+  "summary": "SPIFFY-MCMC 从标题看是一种面向 MCMC 的概率推断加速框架，通过 Speed-Partitioned Inference 将采样/推断过程按速度分区，并用 Fidelity Layers 在不同保真度层级间权衡计算成本与结果可靠性。其潜在价值是提供可调的效率—准确性折中来降低复杂后验采样开销；由于描述为空，具体算法细节、实验效果和适用任务仍需论文正文确认。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164875+00:00"
+}

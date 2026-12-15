@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-043",
+  "title": "Context-Guided Churn Prediction: Explainable Farmer Engagement in Agricultural Chatbots",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18038",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377986+00:00",
+  "collected_at": "2026-12-15T04:46:30.377986+00:00",
+  "summary": "该研究面向农业聊天机器人中的农户流失预测，利用交互上下文和参与行为特征构建 context-guided 的预测与解释框架，以识别可能停止使用的用户及其原因。其价值在于将流失预测与可解释的参与分析结合，为农业数字服务提供更有针对性的干预、留存策略和服务优化依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164900+00:00"
+}

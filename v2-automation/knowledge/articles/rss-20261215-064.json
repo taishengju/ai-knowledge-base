@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-064",
+  "title": "DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18252",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378066+00:00",
+  "collected_at": "2026-12-15T04:46:30.378066+00:00",
+  "summary": "DartMoQP 提出面向 Mixture-of-Experts 模型的统一压缩框架，将混合精度量化与剪枝结合起来，以适配不同专家和路由结构带来的异构计算与存储特征。其核心价值是在尽量保持模型精度的同时降低 MoE 大模型的显存占用、推理成本和部署门槛，对 LLM 高效部署具有实用意义。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164976+00:00"
+}

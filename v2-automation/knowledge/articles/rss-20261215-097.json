@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-097",
+  "title": "Artificial Intelligence for Decision Support in Command and Control Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18688",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378174+00:00",
+  "collected_at": "2026-12-15T04:46:30.378174+00:00",
+  "summary": "该内容围绕将人工智能用于指挥控制系统中的决策支持，核心关注在复杂、动态环境下通过推理与智能辅助提升态势判断和行动方案选择能力。其价值在于为安全关键场景中的人机协同决策、系统部署与效果评估提供技术参考。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "agent",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165104+00:00"
+}

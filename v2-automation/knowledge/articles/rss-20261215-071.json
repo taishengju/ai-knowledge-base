@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-071",
+  "title": "Beyond Outcome: Trajectory-Driven Prompt Optimization via Multi-Dimensional Rewards",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18356",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378089+00:00",
+  "collected_at": "2026-12-15T04:46:30.378089+00:00",
+  "summary": "该研究提出一种轨迹驱动的提示优化方法，不再只以最终任务结果作为反馈，而是从模型执行或推理轨迹中抽取多维奖励信号来指导 prompt 迭代。多维奖励可同时刻画过程质量、效率或一致性等因素，有助于缓解结果奖励稀疏和过程不可控问题，提升 LLM 在复杂推理或 agent 任务中的优化效果与过程可控性。",
+  "score": 7,
+  "tags": [
+    "prompt-engineering",
+    "evaluation",
+    "reasoning",
+    "agent",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165002+00:00"
+}

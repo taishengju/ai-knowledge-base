@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-076",
+  "title": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18411",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378106+00:00",
+  "collected_at": "2026-12-15T04:46:30.378106+00:00",
+  "summary": "AuscultSafe 围绕医疗音频-语言模型的选择性回答与拒答能力展开，目标是让模型在听诊音频证据不足、问题超出范围或回答存在临床风险时避免给出误导性结论。其技术价值在于将安全校准、不确定性估计与可靠性评估引入医疗音频理解，为高风险临床辅助系统的可信部署提供依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "audio",
+    "security",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165023+00:00"
+}

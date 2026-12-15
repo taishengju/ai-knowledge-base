@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261215-063",
+  "title": "Management-Driven AI Agent Teams for Accelerating Computational Engineering Research",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18238",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378062+00:00",
+  "collected_at": "2026-12-15T04:46:30.378062+00:00",
+  "summary": "该工作围绕“管理驱动”的 AI 智能体团队，将计算工程研究中的任务分解、方案设计、仿真/代码执行、结果评估与迭代优化组织成可协调的多智能体流程。其价值在于用管理层式的规划与监督机制提升复杂工程研究任务的并行度、可追踪性和自动化程度，从而加速科研迭代并降低人工协调成本。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "llm",
+    "tool-use",
+    "reasoning",
+    "code-generation",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164950+00:00"
+}

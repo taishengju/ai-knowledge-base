@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-025",
+  "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17804",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377925+00:00",
+  "collected_at": "2026-12-15T04:46:30.377925+00:00",
+  "summary": "该内容提出面向企业 LLM 系统的部署模式分类法，梳理从单一 chatbot 到多代理 agent fleet 架构的演进路径与典型模式。其价值在于为架构师提供系统选型、扩展治理和代理编排的参考框架，帮助将 LLM 应用从对话界面升级为可运维的智能体系统。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164852+00:00"
+}

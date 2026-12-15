@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-073",
+  "title": "Language Models Monitor but Avoid Epistemic Uncertainty Mediated by Instruction",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18362",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378096+00:00",
+  "collected_at": "2026-12-15T04:46:30.378096+00:00",
+  "summary": "该研究探讨语言模型能够监控由指令中介的认识不确定性，但在生成回答时倾向于回避这种不确定状态。其核心价值在于揭示指令对模型不确定性处理、推理可靠性和对齐评估的影响，为设计更稳健的 LLM 评测与指令策略提供依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165011+00:00"
+}

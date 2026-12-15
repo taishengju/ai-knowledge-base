@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-034",
+  "title": "QuantEL: Quantization-Informed Activation Editing Localization for Hallucination Mitigation in Quantized LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17917",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377956+00:00",
+  "collected_at": "2026-12-15T04:46:30.377956+00:00",
+  "summary": "QuantEL 面向量化大语言模型的幻觉问题，提出量化感知的激活编辑定位方法，利用量化误差或激活分布变化来识别应干预的层、模块或激活维度。通过对这些关键位置进行编辑，目标是在不牺牲量化部署效率的前提下降低错误生成和幻觉。该工作把模型压缩、内部激活干预与可靠性提升连接起来，对资源受限场景中的量化 LLM 落地有价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164878+00:00"
+}

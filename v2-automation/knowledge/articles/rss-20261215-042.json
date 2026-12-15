@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-042",
+  "title": "MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18013",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377982+00:00",
+  "collected_at": "2026-12-15T04:46:30.377982+00:00",
+  "summary": "该工作提出 MERGE，面向情感支持对话学习多维生成式奖励，用更细粒度的维度刻画回复在共情、支持性、相关性和帮助性等方面的质量，而非依赖单一标量偏好分数。其价值在于为对话系统的评价、对齐和训练提供更可解释、更贴近情感支持场景的反馈信号，有望提升生成回复的情感适配与支持效果。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164898+00:00"
+}

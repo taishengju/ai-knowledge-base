@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-093",
+  "title": "musicspace: Interactive Visualization of Music Recommendation Embedding Spaces",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18630",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378161+00:00",
+  "collected_at": "2026-12-15T04:46:30.378161+00:00",
+  "summary": "musicspace 介绍了一个面向音乐推荐嵌入空间的交互式可视化工具，将高维音乐对象或推荐表示转化为可探索的结构视图，帮助观察聚类、近邻关系和潜在语义分布。其核心价值在于提升推荐嵌入的可解释性与诊断能力，支持模型评估、推荐结果分析和数据洞察。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165094+00:00"
+}

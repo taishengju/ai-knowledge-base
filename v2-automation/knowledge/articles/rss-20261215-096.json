@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-096",
+  "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18668",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378171+00:00",
+  "collected_at": "2026-12-15T04:46:30.378171+00:00",
+  "summary": "该工作提出 Thinker-RSI，一种面向人形机器人的自我改进型智能体框架，围绕任务执行、反馈评估和迭代优化来提升机器人在复杂环境中的自主决策与行动能力。其价值在于将 agentic harness 与机器人部署场景结合，为构建可持续学习、可评估和可改进的具身智能体提供系统化路径。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165102+00:00"
+}

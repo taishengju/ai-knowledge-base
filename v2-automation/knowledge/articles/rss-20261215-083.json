@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-083",
+  "title": "Learning Monitorable Specifications for Early Failure Detection via Robustness-Guided Memetic Search",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18518",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378129+00:00",
+  "collected_at": "2026-12-15T04:46:30.378129+00:00",
+  "summary": "该研究关注从系统运行轨迹中自动学习可在线监控的形式化规范，用于尽早识别潜在失败。方法以鲁棒性度量引导 memetic search，在规范结构或参数空间中搜索既能区分正常与失败行为、又能提前触发告警的规范。其价值在于降低人工编写监控规则的成本，并为安全关键或自主系统提供可解释、可部署的运行时预警机制。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165065+00:00"
+}

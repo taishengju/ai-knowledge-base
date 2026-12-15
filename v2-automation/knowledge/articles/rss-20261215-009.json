@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-009",
+  "title": "When Should Agents Build Reusable Tools?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17463",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377869+00:00",
+  "collected_at": "2026-12-15T04:46:30.377869+00:00",
+  "summary": "该内容围绕智能体何时应将一次性任务解法沉淀为可复用工具展开，核心是权衡工具构建成本、当前任务收益与未来复用带来的长期效率提升。其价值在于为 LLM/agent 系统的工具生成、技能库维护和规划决策提供评估框架，帮助减少重复推理与临时工具调用，并提升跨任务泛化和部署效率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164806+00:00"
+}

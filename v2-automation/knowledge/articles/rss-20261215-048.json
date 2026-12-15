@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-048",
+  "title": "FATES: Training-Free Multi-Scale Evidence Aggregation for Time-Series Anomaly Detection",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18093",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378003+00:00",
+  "collected_at": "2026-12-15T04:46:30.378003+00:00",
+  "summary": "FATES 提出一种免训练的时间序列异常检测方法，通过多尺度证据聚合整合不同时间尺度下的异常线索，以捕捉复杂或跨尺度的异常模式。其价值在于无需额外训练即可适配和部署，降低计算与标注成本，并增强异常检测的鲁棒性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164913+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-082",
+  "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18501",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378126+00:00",
+  "collected_at": "2026-12-15T04:46:30.378126+00:00",
+  "summary": "OpenPhysics-Bench 是一个面向前沿物理研究的评测基准，旨在衡量自主 AI 系统在复杂科学发现任务中的研究能力。其价值在于将 LLM/agent 的评估从静态问答扩展到开放式研究流程，可用于考察科学推理、问题分解、工具使用与结果验证，为 autonomous AI scientist 类系统提供可比较的测试床。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "agent",
+    "reasoning",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165057+00:00"
+}

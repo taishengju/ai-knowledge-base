@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-090",
+  "title": "ELDA: Repair-Free Autoregressive Generation of Gate-Level Circuit Graphs via Endpoint-Level Demand Assignment",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18592",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378151+00:00",
+  "collected_at": "2026-12-15T04:46:30.378151+00:00",
+  "summary": "ELDA 提出一种面向门级电路图的自回归生成方法，通过端点级需求分配在生成过程中显式管理连接与端口需求，从而避免传统图生成后常见的修复或纠错步骤。其核心价值在于将电路结构合法性约束前移到解码阶段，有望提升 AI for EDA 中结构化硬件设计生成的效率、可扩展性和约束一致性。",
+  "score": 8,
+  "tags": [
+    "code-generation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165085+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "github-20261215-100",
+  "title": "Tencent/AI-Infra-Guard",
+  "source": "github",
+  "source_url": "https://github.com/Tencent/AI-Infra-Guard",
+  "author": "Tencent",
+  "published_at": "2026-12-11T06:32:03Z",
+  "collected_at": "2026-12-15T04:46:26.557408+00:00",
+  "summary": "Tencent/AI-Infra-Guard 是一个面向 AI 生态的全栈红队安全平台，集成 Agent Scan、Skills Scan、MCP Scan、AI Infra Scan 与 LLM 越狱评估等能力。其价值在于将智能体、工具/协议、基础设施和大模型层面的安全风险纳入统一检测与评估流程，帮助团队系统化发现并加固 AI 应用攻击面。",
+  "score": 8,
+  "tags": [
+    "security",
+    "agent",
+    "mcp",
+    "llm",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164776+00:00"
+}

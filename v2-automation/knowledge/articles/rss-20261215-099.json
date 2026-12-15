@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-099",
+  "title": "Token-Level Evidential Support Is Linearly Decodable from the Residual Stream",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18702",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378181+00:00",
+  "collected_at": "2026-12-15T04:46:30.378181+00:00",
+  "summary": "该研究探讨大语言模型残差流中是否线性编码了 token 级别的证据支持信息，即每个 token 对答案或结论的支撑程度，并表明这类信息可通过线性探针解码。其价值在于为模型内部证据归因、事实一致性和推理过程可解释性提供低成本观测手段，有助于理解模型如何使用证据以及幻觉产生的机制。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165109+00:00"
+}

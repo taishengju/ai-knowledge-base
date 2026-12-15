@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-070",
+  "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18323",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378086+00:00",
+  "collected_at": "2026-12-15T04:46:30.378086+00:00",
+  "summary": "该报告介绍 ColorGUI，一个面向真实移动设备的鲁棒 GUI Agent，重点通过模型与执行 harness 的协同演化来提升界面理解、操作决策和端侧执行稳定性。其价值在于把 GUI 智能体从离线或模拟评测推进到真实设备场景，强调视觉感知、工具调用、评测与部署闭环，对移动端自动化和多模态智能体工程化有参考意义。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "vision",
+    "tool-use",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164998+00:00"
+}

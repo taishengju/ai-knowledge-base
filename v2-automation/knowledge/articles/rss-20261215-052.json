@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261215-052",
+  "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18142",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378017+00:00",
+  "collected_at": "2026-12-15T04:46:30.378017+00:00",
+  "summary": "该论文围绕 GenByCode 探讨编码智能体能否通过生成和执行代码来承担传统图像生成模型的视觉内容生成任务，本质上把 LLM/agent 的代码生成、推理与工具使用能力转化为一种程序化图像生成路径。其价值在于为代码驱动生成与专用图像生成模型的能力边界、可控性和可解释性提供评测视角。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "code-generation",
+    "vision",
+    "evaluation",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164923+00:00"
+}

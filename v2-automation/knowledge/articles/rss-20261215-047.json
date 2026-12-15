@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-047",
+  "title": "ViRAN: Coordinating Task-Aware Video Delivery and RAN Capacity Control",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18067",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377999+00:00",
+  "collected_at": "2026-12-15T04:46:30.377999+00:00",
+  "summary": "ViRAN 关注面向下游任务的视频传输与无线接入网容量控制之间的协同优化，核心思想是根据视频任务需求动态调整视频交付策略和 RAN 资源分配。其价值在于把应用层视频/视觉任务质量与网络层容量控制联合考虑，以提升带宽和无线资源利用率并保障任务性能，适用于边缘视频分析、智能监控等场景。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164911+00:00"
+}

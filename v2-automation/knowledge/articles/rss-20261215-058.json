@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261215-058",
+  "title": "Convergence-Aware Temporal Exit for Efficient Spiking Neural Network Inference",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18185",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378045+00:00",
+  "collected_at": "2026-12-15T04:46:30.378045+00:00",
+  "summary": "该论文提出面向脉冲神经网络推理的收敛感知时间退出机制，通过监测网络在时间步维度上的状态或输出收敛情况，动态决定何时停止后续计算。其核心价值是在尽量保持精度的前提下减少时间步冗余，降低推理延迟与能耗，适合低功耗或边缘部署场景。",
+  "score": 7,
+  "tags": [
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164938+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-059",
+  "title": "SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18198",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378049+00:00",
+  "collected_at": "2026-12-15T04:46:30.378049+00:00",
+  "summary": "SycoFarm 提出一个面向农业知识场景的基准，用于系统评估大语言模型的谄媚/迎合倾向，即模型在用户暗示、错误立场或反馈压力下是否能坚持事实正确性。其价值在于将 sycophancy 评测扩展到专业垂直领域，为模型可靠性、事实一致性和农业 AI 应用的可信部署提供可复现的评估依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164940+00:00"
+}

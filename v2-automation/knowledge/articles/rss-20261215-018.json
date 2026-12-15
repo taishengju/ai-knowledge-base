@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-018",
+  "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17741",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377901+00:00",
+  "collected_at": "2026-12-15T04:46:30.377901+00:00",
+  "summary": "SwingState 提出面向 AI 预测系统的基准，重点衡量模型在预测任务中如何搜索信息、根据新证据修订判断，以及何时对最终决策作出承诺。其价值在于把预测能力从静态准确率评估扩展到动态推理与决策过程评估，有助于诊断 LLM/agent 在证据获取、信念更新和承诺时机上的不足。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "agent",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164832+00:00"
+}

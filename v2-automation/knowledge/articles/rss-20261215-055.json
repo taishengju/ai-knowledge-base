@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261215-055",
+  "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18163",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378026+00:00",
+  "collected_at": "2026-12-15T04:46:30.378026+00:00",
+  "summary": "从标题看，该工作提出 RedRSI-Serve，一个面向生产级 LLM 服务的可信、高效且可自演进的多智能体 RSI 系统，目标是在实际服务场景中协调多个智能体完成持续优化与运行保障。其核心价值在于把多智能体协作、可信性约束、效率优化和自演进机制结合到 LLM serving 部署链路中，为构建更可靠、可扩展的生产 LLM 服务提供系统级方案。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "deployment",
+    "agent",
+    "security",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164930+00:00"
+}

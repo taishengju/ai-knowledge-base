@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-074",
+  "title": "How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18401",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378099+00:00",
+  "collected_at": "2026-12-15T04:46:30.378099+00:00",
+  "summary": "该内容探讨语言模型代理在 CLI 与 MCP 等工具调用链中需要保留和传递多少委托状态，聚焦任务上下文、权限/授权边界与跨调用一致性之间的权衡。其价值在于为 agent 工具使用协议、状态最小化和安全可控的委托机制提供设计依据，有助于降低上下文膨胀与越权风险。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "mcp",
+    "tool-use",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165015+00:00"
+}

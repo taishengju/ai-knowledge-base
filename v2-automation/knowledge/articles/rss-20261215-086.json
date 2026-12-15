@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-086",
+  "title": "SROT: Semi-Relaxed Optimal Transport for Targeted Instruction Data Selection",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18543",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378138+00:00",
+  "collected_at": "2026-12-15T04:46:30.378138+00:00",
+  "summary": "该工作提出 SROT（Semi-Relaxed Optimal Transport），用半松弛最优传输建模目标指令数据分布与候选训练数据之间的匹配，以选择更有针对性的指令微调样本。其价值在于减少无关或冗余训练数据、提升特定任务或能力上的微调效率与效果，为 LLM 指令数据策展提供更理论化的方法。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165075+00:00"
+}

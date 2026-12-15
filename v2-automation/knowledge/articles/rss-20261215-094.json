@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-094",
+  "title": "Flag or Proceed -- Investigating When AI Agents Reach Out to Humans",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18640",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378165+00:00",
+  "collected_at": "2026-12-15T04:46:30.378165+00:00",
+  "summary": "该研究围绕 AI Agent 在任务执行过程中何时应向人类标记问题或请求介入、何时应自主继续推进展开，重点分析人类介入触发条件与自治决策边界。其价值在于为更可控、可靠的人机协作智能体设计提供依据，有助于降低过度自治风险并提升任务完成效果。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165096+00:00"
+}

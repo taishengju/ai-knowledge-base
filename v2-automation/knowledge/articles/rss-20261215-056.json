@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-056",
+  "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18167",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378029+00:00",
+  "collected_at": "2026-12-15T04:46:30.378029+00:00",
+  "summary": "MolParser-2-Evolving 面向光学化学结构识别（OCSR），提出一种无需人工标注的自进化系统，旨在通过自动生成/筛选训练信号并迭代改进模型，将分子结构图像解析为可计算的化学结构表示。其核心价值在于缓解化学结构式标注昂贵、数据分布复杂的问题，提升分子图像识别的可扩展性与泛化能力，对化学文献挖掘和化学信息学自动化有实际意义。",
+  "score": 8,
+  "tags": [
+    "vision",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164933+00:00"
+}

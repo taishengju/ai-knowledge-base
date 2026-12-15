@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-039",
+  "title": "SplitFT: Device-Server Pipeline Parallelism for Heterogeneity-Aware Split Federated Fine-Tuning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17989",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377973+00:00",
+  "collected_at": "2026-12-15T04:46:30.377973+00:00",
+  "summary": "SplitFT 提出一种面向异构设备环境的拆分联邦微调框架，将模型训练在设备端与服务器端切分，并通过流水线并行协调多设备计算与通信。其异构感知机制旨在适配不同设备的算力、内存和网络条件，降低端侧负担并提升联邦微调的资源利用率与吞吐。该工作对隐私敏感、资源受限场景下的大模型或基础模型协同适配具有较高系统价值。",
+  "score": 8,
+  "tags": [
+    "fine-tuning",
+    "deployment",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164890+00:00"
+}

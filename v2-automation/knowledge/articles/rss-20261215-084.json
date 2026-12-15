@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-084",
+  "title": "Edge-Authored, Cloud-Advised: Sparse Candidate Guidance for Collaborative LLM Decoding",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18531",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378132+00:00",
+  "collected_at": "2026-12-15T04:46:30.378132+00:00",
+  "summary": "该工作提出一种端侧主导、云端建议的协同 LLM 解码框架：边缘模型负责主要生成，云端仅以稀疏候选或指导信号在关键时刻提供辅助。其价值在于降低端云通信与云端计算开销，同时利用云端更强能力改善解码质量与效率，面向低延迟、资源受限的 LLM 部署场景。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165069+00:00"
+}

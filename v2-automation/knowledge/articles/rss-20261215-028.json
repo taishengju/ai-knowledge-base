@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-028",
+  "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17823",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377935+00:00",
+  "collected_at": "2026-12-15T04:46:30.377935+00:00",
+  "summary": "该研究围绕 LLM-Agent 在安全补丁分类器中的应用，重点探索如何通过直接编辑模型权重为未见 token 建立表征，以缓解新漏洞标识、代码符号或补丁术语带来的词表外/分布外问题。其价值在于把模型编辑、LLM agent 与安全补丁识别结合，为低成本适配新安全词汇、提升分类器泛化与鲁棒性提供实验性思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning",
+    "security",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164860+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-010",
+  "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17495",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377873+00:00",
+  "collected_at": "2026-12-15T04:46:30.377873+00:00",
+  "summary": "该工作围绕工具环境合成，旨在通过 MetaEnv 扩展合成世界的状态空间、工具依赖与任务复杂度，生成更接近真实应用的交互式工具场景。其价值在于为 LLM/agent 的工具调用、规划与推理提供可控且可扩展的训练/评测环境，缓解手工构造环境覆盖有限、复杂度不足的问题。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164809+00:00"
+}

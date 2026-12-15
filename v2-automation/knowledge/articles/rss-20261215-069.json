@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-069",
+  "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18321",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378083+00:00",
+  "collected_at": "2026-12-15T04:46:30.378083+00:00",
+  "summary": "该内容提出面向 LLM Agent 的治理框架，通过显式契约定义权限、义务与行为边界，并用本体论 grounding 将代理行为、工具和环境语义统一到可检查的规范中。其价值在于把 agent 约束从提示词层面的软约束推进到可验证、可审计的治理机制，有助于提升自主代理在安全关键或复杂部署场景中的可控性与可信度。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "security",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164995+00:00"
+}

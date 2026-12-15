@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261215-001",
+  "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17398",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377791+00:00",
+  "collected_at": "2026-12-15T04:46:30.377791+00:00",
+  "summary": "该工作围绕自主形式化中的语义保真度审计，分析 AI 将数学命题或证明转化为 Lean 形式化代码时是否忠实保留原始数学含义，并以 Anthropic 对费马大定理的 Lean 机械化作为证据案例。其价值在于为 LLM/agent 驱动的定理证明与形式化代码生成提供可靠性评估视角，揭示证明检查通过之外的语义偏差风险，对高可信数学形式化和自动推理系统具有参考意义。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "code-generation",
+    "tool-use",
+    "llm",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164779+00:00"
+}

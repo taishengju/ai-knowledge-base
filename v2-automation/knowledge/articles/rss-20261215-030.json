@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-030",
+  "title": "CaliDoc: Calibrated Field-Level Risk and Annotation Auditing for Document Information Extraction",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17853",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377942+00:00",
+  "collected_at": "2026-12-15T04:46:30.377942+00:00",
+  "summary": "CaliDoc 面向文档信息抽取，核心是做校准的字段级风险评估，即为每个抽取字段提供更可信的错误或不确定性信号，并据此支持选择性复核。它还将风险估计用于标注审计，帮助定位标注噪声或不一致，从而提升数据集质量与结构化抽取系统的可靠性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164867+00:00"
+}

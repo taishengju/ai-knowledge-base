@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-081",
+  "title": "AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18456",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378122+00:00",
+  "collected_at": "2026-12-15T04:46:30.378122+00:00",
+  "summary": "该内容回顾 IEA Wind Tasks 51 与 63 联合研讨会，聚焦 AI 在能源系统尤其是风能相关场景中的应用、数据/建模需求与工程落地挑战。其价值在于梳理跨任务组的研究议程、实践问题和协作方向，为能源领域 AI 部署与后续研究提供路线图，但描述为空且更偏研讨会综述，技术细节有限。",
+  "score": 6,
+  "tags": [
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165053+00:00"
+}

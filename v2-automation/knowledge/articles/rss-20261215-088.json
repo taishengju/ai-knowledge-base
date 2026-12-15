@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-088",
+  "title": "MDO: A File Format for Teaching LLMs to Define a Design Space",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18582",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378145+00:00",
+  "collected_at": "2026-12-15T04:46:30.378145+00:00",
+  "summary": "该内容提出 MDO 文件格式，用结构化方式引导 LLM 定义设计空间，将需求、变量、约束、目标与候选方案等设计要素显式化。其价值在于把模糊的自然语言设计任务转化为可解析、可复用、可评估的规范，提升 LLM 在设计探索、推理和工具链协作中的一致性与可控性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165080+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-066",
+  "title": "Micro-Level Inductive Bias Enables Macro-Level Learning of Neural Agent-Based Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18257",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378072+00:00",
+  "collected_at": "2026-12-15T04:46:30.378072+00:00",
+  "summary": "该论文关注神经代理基础模型（Neural Agent-Based Models）中，如何通过在微观代理规则或交互机制上引入归纳偏置，使模型能够学习并泛化到宏观层面的群体或系统行为。其价值在于缓解从微观交互到宏观涌现之间的可学习性、样本效率与可解释性难题，为复杂系统建模和基于代理的 AI 模拟提供方法基础。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164983+00:00"
+}

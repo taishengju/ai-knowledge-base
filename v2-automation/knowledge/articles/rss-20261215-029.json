@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-029",
+  "title": "Policy-Governed Progressive Autonomy for Vision Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17843",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377939+00:00",
+  "collected_at": "2026-12-15T04:46:30.377939+00:00",
+  "summary": "该内容围绕视觉智能体的“策略治理下渐进自主”展开，核心是以策略约束、权限分级和阶段式授权控制视觉 agent 从受监督执行逐步获得更高自主决策能力。其价值在于将能力释放与安全合规、风险评估和验证绑定，为视觉智能体在真实环境中的可靠部署提供治理框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "security",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164863+00:00"
+}

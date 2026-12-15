@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-021",
+  "title": "CALM: Construct Alignment in Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17769",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377912+00:00",
+  "collected_at": "2026-12-15T04:46:30.377912+00:00",
+  "summary": "该 arXiv cs.AI 论文围绕语言模型中的构念对齐（Construct Alignment）问题，推测提出 CALM 框架来刻画、评估或改进模型表示与输出同人类定义概念/评价维度的一致性。其技术价值在于为 LLM 对齐、可解释性和评测提供更结构化的测量视角，帮助识别模型行为是否真正对应目标构念。由于描述为空，具体方法、实验与结论无法从现有信息确认。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164839+00:00"
+}

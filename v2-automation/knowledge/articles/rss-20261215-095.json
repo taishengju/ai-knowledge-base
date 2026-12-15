@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-095",
+  "title": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18644",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378168+00:00",
+  "collected_at": "2026-12-15T04:46:30.378168+00:00",
+  "summary": "该研究面向机制可解释性中的稀疏自编码器（SAE），提出一个两轴评估指标来衡量其特征表示与解释结果的可信度，避免仅依赖重构误差或主观可解释性判断。其价值在于为比较不同 SAE、筛选可靠特征以及分析 LLM 内部机制提供更系统的评价框架。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165099+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-023",
+  "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17799",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377918+00:00",
+  "collected_at": "2026-12-15T04:46:30.377918+00:00",
+  "summary": "该论文提出 PMI-OE，用于在多步 LLM 系统中将各中间决策的不确定性传播到最终结果，估计局部选择如何影响最终输出的可信度。其价值在于为链式推理、agent 工作流等复杂系统提供更细粒度的误差归因与结果级置信度评估，从而支持可靠性诊断和风险控制。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164845+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-068",
+  "title": "Identifiability Limits and Native Signal Preservation inPhysics-Based Pre-Contrast MRI Synthesis",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18309",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378079+00:00",
+  "collected_at": "2026-12-15T04:46:30.378079+00:00",
+  "summary": "该内容围绕基于物理的增强前 MRI 合成，重点讨论从可用成像观测反推增强前信号时的可辨识性边界，以及合成过程中如何保留原生 MRI 信号。其价值在于将医学图像生成问题从单纯感知质量提升到理论可恢复性与信号保真约束，提醒评估和应用时关注不可辨识误差与临床信号可靠性。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164991+00:00"
+}

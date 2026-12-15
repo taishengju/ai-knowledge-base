@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-026",
+  "title": "Planeswalkers: Grassmannian Learning for Parameter-Efficient Fine-Tuning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17813",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377928+00:00",
+  "collected_at": "2026-12-15T04:46:30.377928+00:00",
+  "summary": "该论文提出 Planeswalkers，一种将参数高效微调建模为 Grassmannian 流形上子空间学习的方法，通过优化低维子空间而非全量权重来适配模型。其价值在于为大模型微调提供更具几何约束和解释性的低秩适配框架，可能以更少可训练参数提升微调稳定性、泛化或迁移效率。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164855+00:00"
+}

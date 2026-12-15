@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261215-067",
+  "title": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18259",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378076+00:00",
+  "collected_at": "2026-12-15T04:46:30.378076+00:00",
+  "summary": "ProtWorld 提出一种动作条件的世界模型，用于学习蛋白质分子动力学中的构象演化规律，在给定当前状态与干预/控制动作时预测未来分子状态。其价值在于把可控世界模型引入蛋白质模拟，有望降低传统分子动力学模拟的计算成本，并为构象采样、蛋白设计或基于模型的控制与规划提供可交互的预测环境。",
+  "score": 8,
+  "tags": [
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164987+00:00"
+}

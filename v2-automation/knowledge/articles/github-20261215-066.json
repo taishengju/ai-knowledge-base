@@ -1,0 +1,17 @@
+{
+  "id": "github-20261215-066",
+  "title": "fathah/hermes-desktop",
+  "source": "github",
+  "source_url": "https://github.com/fathah/hermes-desktop",
+  "author": "fathah",
+  "published_at": "2026-12-14T10:18:11Z",
+  "collected_at": "2026-12-15T04:46:26.557288+00:00",
+  "summary": "fathah/hermes-desktop 是 Hermes Agent 的桌面端配套应用，核心定位是为智能体提供本地桌面交互入口和更便捷的使用体验。其价值主要在于提升 Agent 的可访问性与桌面集成度，但现有描述未披露架构、模型、工具调用或部署实现等技术细节。",
+  "score": 5,
+  "tags": [
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164771+00:00"
+}

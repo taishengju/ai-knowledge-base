@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-037",
+  "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17965",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377966+00:00",
+  "collected_at": "2026-12-15T04:46:30.377966+00:00",
+  "summary": "该内容介绍 Owl-AuraID 2.0，一个面向科学理解与闭环仪器控制的智能系统，核心是将 AI 推理、智能体决策与实验仪器工具链结合，形成从理解、决策到执行反馈的闭环。其价值在于提升科研自动化、实验迭代效率和复杂仪器使用中的智能辅助能力，适合自主实验室与 AI for Science 场景。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164885+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-035",
+  "title": "FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17924",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377959+00:00",
+  "collected_at": "2026-12-15T04:46:30.377959+00:00",
+  "summary": "FABLoc 面向多智能体系统提出在线审计框架，通过 Forward Alarm Triggering 在运行过程中及时触发异常告警，并结合 Backward Error Localization 反向追踪错误传播链路、定位故障 agent 或关键步骤。其价值在于把多智能体协作从单纯结果评估扩展到实时监控、可解释归因和可靠性/安全治理，适合需要排查复杂 agent 协作失败的场景。",
+  "score": 8,
+  "tags": [
+    "multi-agent",
+    "agent",
+    "evaluation",
+    "security",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164880+00:00"
+}

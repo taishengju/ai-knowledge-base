@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-046",
+  "title": "Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18066",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377996+00:00",
+  "collected_at": "2026-12-15T04:46:30.377996+00:00",
+  "summary": "该工作提出 Gleaner，围绕大型 AI 生成证明所遗留的中间引理、证明片段或可复用痕迹构建可搜索目录。其价值在于把这些通常分散或被丢弃的副产物结构化索引，支持后续检索、复用与推理分析，从而提升 AI 证明的可解释性和迭代效率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164908+00:00"
+}

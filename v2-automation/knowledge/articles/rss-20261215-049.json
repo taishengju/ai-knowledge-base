@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261215-049",
+  "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18117",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378006+00:00",
+  "collected_at": "2026-12-15T04:46:30.378006+00:00",
+  "summary": "该工作提出一个细粒度多模态基准，用于评估智能体在图像、视频和文档中的记忆能力，强调超越简单召回，考察跨模态信息定位、关联与长期记忆使用。其价值在于为 LLM/多模态 agent 的记忆、检索与推理系统提供统一评测框架，帮助识别现有 RAG 或记忆机制在复杂真实资料上的不足。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "vision",
+    "rag",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164916+00:00"
+}

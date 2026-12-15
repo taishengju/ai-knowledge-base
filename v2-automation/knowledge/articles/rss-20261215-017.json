@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-017",
+  "title": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17732",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377898+00:00",
+  "collected_at": "2026-12-15T04:46:30.377898+00:00",
+  "summary": "该工作提出 ReWARD，面向基于强化学习的关卡生成，研究如何在源域与目标域之间迁移奖励估计。其核心是通过对齐表示方向来构造跨域一致的奖励信号，从而降低对目标域人工奖励设计或大量标注的依赖，并提升生成策略的泛化能力。价值在于为跨域内容生成中的奖励建模与 RL 训练提供了一种可复用的表示对齐思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164829+00:00"
+}

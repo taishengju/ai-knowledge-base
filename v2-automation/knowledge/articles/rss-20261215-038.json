@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-038",
+  "title": "RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17986",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377969+00:00",
+  "collected_at": "2026-12-15T04:46:30.377969+00:00",
+  "summary": "RetroGraft 面向基于 LLM 的逆合成规划，引入验证器引导的多尺度修复机制，对模型生成的合成路线在不同粒度上进行校验与纠错。其价值在于降低 LLM 在化学规划中的不合理反应和路径幻觉，提高生成路线的可行性、一致性与可执行性，为科学发现中的可靠 LLM 规划提供方法参考。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164888+00:00"
+}

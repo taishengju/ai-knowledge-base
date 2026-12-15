@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-087",
+  "title": "Who Gets the Better Model? Opportunity-Aware LLM Routing Under a Shared Premium Budget",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18560",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378142+00:00",
+  "collected_at": "2026-12-15T04:46:30.378142+00:00",
+  "summary": "该论文研究在共享的高级模型调用预算下，如何把更强、更昂贵的 LLM 分配给不同请求或用户，并重点考虑路由决策中的机会成本与边际收益。其价值在于将 LLM 路由从简单的成本/难度分流扩展为预算约束下的机会感知优化，有助于提升整体效用、资源分配公平性和实际部署成本效率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165077+00:00"
+}

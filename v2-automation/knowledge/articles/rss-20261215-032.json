@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-032",
+  "title": "When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17897",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377949+00:00",
+  "collected_at": "2026-12-15T04:46:30.377949+00:00",
+  "summary": "该内容聚焦工具调用语言模型在任务执行中因局部进展而产生的可达性误判与过早完成问题，分析模型如何把中间成功误当作目标已达成或路径仍然可行。其价值在于揭示 agent/tool-use 可靠性中的一类关键推理与评估失败模式，为改进任务规划、停止条件和完成判定提供诊断视角。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164873+00:00"
+}

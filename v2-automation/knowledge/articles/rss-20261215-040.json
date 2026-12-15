@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261215-040",
+  "title": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17996",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377976+00:00",
+  "collected_at": "2026-12-15T04:46:30.377976+00:00",
+  "summary": "该内容聚焦多智能体电子健康记录（EHR）工作流中的策略放置与证据访问问题，分析将合规/安全策略放在不同代理、工具或流程节点，以及控制证据可见性如何影响决策一致性和可审计性。其价值在于为医疗 AI 代理系统的架构设计与评估提供框架，帮助降低越权访问、证据缺失和策略执行不一致带来的风险。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "agent",
+    "security",
+    "evaluation",
+    "tool-use",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164893+00:00"
+}

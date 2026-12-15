@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-031",
+  "title": "HiPA: History-Aware Policy Adaptation for the NeurIPS 2026 RoboSynChallenge",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17883",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377946+00:00",
+  "collected_at": "2026-12-15T04:46:30.377946+00:00",
+  "summary": "该论文提出 HiPA（History-Aware Policy Adaptation），面向 NeurIPS 2026 RoboSynChallenge，通过引入历史交互或任务轨迹信息来动态调整智能体策略，以提升机器人在合成/仿真任务中的适应能力。其价值在于把历史上下文纳入策略自适应流程，可能改善分布变化、长程决策或非平稳任务下的泛化与鲁棒性；但当前仅有标题信息，方法细节和实验结果尚不明确。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164870+00:00"
+}

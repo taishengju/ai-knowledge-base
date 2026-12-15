@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-091",
+  "title": "How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18604",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378155+00:00",
+  "collected_at": "2026-12-15T04:46:30.378155+00:00",
+  "summary": "论文围绕 speculative decoding 中的 draft tree 机制，建立吞吐量的理论 oracle/上界，用于衡量不同 draft tree 构造与验证策略距离最优加速还有多远。作者进一步给出逼近该 oracle 的算法设计，在候选生成、树结构选择与目标模型验证成本之间做更优权衡，从而提升 LLM 解码吞吐。其价值在于为推理加速提供可比较的理论边界和实践路径，帮助降低大模型服务延迟与成本。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165088+00:00"
+}

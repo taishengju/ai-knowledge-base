@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-098",
+  "title": "Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18699",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378178+00:00",
+  "collected_at": "2026-12-15T04:46:30.378178+00:00",
+  "summary": "该研究分析预训练损失景观特征如何预测大语言模型在指令微调和量化之后的下游任务表现，建立预训练阶段信号与后训练能力之间的关联。其价值在于为模型选择、训练诊断和量化部署提供低成本的性能预测依据，减少完全依赖昂贵下游评测的需求。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "evaluation",
+    "fine-tuning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165107+00:00"
+}

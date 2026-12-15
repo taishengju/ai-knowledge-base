@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-036",
+  "title": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17946",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377963+00:00",
+  "collected_at": "2026-12-15T04:46:30.377963+00:00",
+  "summary": "该研究围绕 Semantic Lenia 的时间动力学，分析大语言模型自回归生成中可能出现的语义衰老、漂移或长期稳定性退化，并进一步构造可认证的正熵不变子系统。其价值在于把人工生命与动力系统视角引入 LLM 语义演化，为理解和约束长程生成行为提供形式化工具。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164883+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "rss-20261215-004",
+  "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17425",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377843+00:00",
+  "collected_at": "2026-12-15T04:46:30.377843+00:00",
+  "summary": "从标题看，该工作提出面向正松弛端口的无寄生三频定律，可能在频域上给出端口响应或可实现性必须满足的约束，并避免引入寄生元件或非物理伪影。其价值在于为网络综合、系统辨识或物理启发建模提供更可验证的理论条件；但描述为空且主题偏电路/系统理论，与常见 LLM/agent/RAG 等 AI 工程主题关联较弱。",
+  "score": 5,
+  "tags": [],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164788+00:00"
+}

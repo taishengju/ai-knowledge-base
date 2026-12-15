@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261215-020",
+  "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17756",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377908+00:00",
+  "collected_at": "2026-12-15T04:46:30.377908+00:00",
+  "summary": "SpectraNet 提出一个面向材料识别的实验性多模态光谱基准，旨在整合多种光谱信号并标准化相关 AI 模型的评测流程。其核心价值在于为多模态融合、光谱表征学习和材料分类/识别提供可比较、可复现的测试平台，推动材料信息学与机器学习方法的系统评估。",
+  "score": 7,
+  "tags": [
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164837+00:00"
+}

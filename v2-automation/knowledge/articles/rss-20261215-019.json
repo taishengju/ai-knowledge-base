@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-019",
+  "title": "IIT Patna at \"ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures\"",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17751",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377905+00:00",
+  "collected_at": "2026-12-15T04:46:30.377905+00:00",
+  "summary": "该论文介绍 IIT Patna 参加 ICDAR 2026 ALD/E 科学图表信息抽取竞赛的系统或方法，聚焦从原子层沉积/刻蚀相关科学图像与图表中自动提取结构化信息。其价值在于推动视觉文档分析、科学图表理解与材料/半导体工艺文献的信息抽取，并为竞赛场景下的评测提供参考。",
+  "score": 6,
+  "tags": [
+    "vision",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164834+00:00"
+}

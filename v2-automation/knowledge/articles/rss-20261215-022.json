@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-022",
+  "title": "IIT Patna at \"ICMI 2026 Grand Challenge on Cross-Cultural Misogynistic Meme Detection (CC-MMD)\"",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17797",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377915+00:00",
+  "collected_at": "2026-12-15T04:46:30.377915+00:00",
+  "summary": "该工作围绕 ICMI 2026 CC-MMD 挑战，研究跨文化场景下厌女表情包的自动检测，核心难点在于融合图像与文本信息并适应不同文化语境中的有害表达。其价值在于为多模态内容审核、跨文化泛化能力和相关评测基准提供系统实践参考。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164842+00:00"
+}

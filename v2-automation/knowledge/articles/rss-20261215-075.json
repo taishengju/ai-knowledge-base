@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-075",
+  "title": "Translating Research to Slides: Audience-Grounded Presentation Generation via Verifiable Transduction Graphs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18405",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378102+00:00",
+  "collected_at": "2026-12-15T04:46:30.378102+00:00",
+  "summary": "该研究提出一种将论文或研究成果自动转化为演示幻灯片的方法，利用可验证的转导图把源内容、受众需求和幻灯片元素之间的转换过程结构化并可追溯。其价值在于提升生成内容的忠实度、受众适配性与可验证性，降低学术和技术汇报材料制作成本。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165019+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261215-072",
+  "title": "MeTeoR++: Parallel Materialisation of DatalogMTL Programs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18357",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378093+00:00",
+  "collected_at": "2026-12-15T04:46:30.378093+00:00",
+  "summary": "该工作围绕 MeTeoR++，研究 DatalogMTL 程序的并行物化，即把带度量时序约束的规则推理所蕴含的事实高效预计算出来，以支撑后续查询。其价值在于提升时序逻辑规则推理的可扩展性与计算效率，使大规模时序知识库或知识图谱中的复杂推理更实用。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165005+00:00"
+}

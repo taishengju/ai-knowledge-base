@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261215-100",
+  "title": "Tractable Probabilistic Datalog Using Low-Rank Tensor Factorizations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18704",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378184+00:00",
+  "collected_at": "2026-12-15T04:46:30.378184+00:00",
+  "summary": "该研究面向概率 Datalog 的推理可处理性问题，利用低秩张量分解来压缩和表示概率关系或规则参数，以缓解概率逻辑查询中的组合爆炸。其价值在于为符号规则推理与低秩数值表示之间建立可扩展路径，使知识库和规则系统上的不确定推理更高效，并为概率知识表示提供新的理论与工程工具。",
+  "score": 8,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.165112+00:00"
+}

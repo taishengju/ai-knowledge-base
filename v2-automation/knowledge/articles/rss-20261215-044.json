@@ -1,0 +1,15 @@
+{
+  "id": "rss-20261215-044",
+  "title": "GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18044",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377989+00:00",
+  "collected_at": "2026-12-15T04:46:30.377989+00:00",
+  "summary": "该工作提出 GOAT，利用最优传输学习几何引导的映射，以快速识别原子或分子在材料表面的吸附构型。其核心价值在于将几何结构匹配与可学习映射结合，降低传统构型搜索或模拟识别的计算成本，为催化、表面科学和高通量材料筛选提供高效的 AI 辅助方法。",
+  "score": 7,
+  "tags": [],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164903+00:00"
+}

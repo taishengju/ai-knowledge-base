@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-062",
+  "title": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18227",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378059+00:00",
+  "collected_at": "2026-12-15T04:46:30.378059+00:00",
+  "summary": "该研究分析 Transformer 相邻层 KV 缓存之间的依赖关系，将其拆分为可由权重推导的结构性成分和依赖输入激活的动态成分，并据此设计更精细的 KV Cache 压缩方法。其价值在于减少长上下文推理中的显存与带宽开销，同时尽量保留激活相关信息以维持生成质量，对 LLM 推理部署和长上下文服务有实际意义。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164948+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-024",
+  "title": "How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17801",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.377921+00:00",
+  "collected_at": "2026-12-15T04:46:30.377921+00:00",
+  "summary": "该研究分析人类科研人员在科学知识空间中的搜索与探索模式，考察不同探索策略如何影响研究影响力，并提炼对自主 AI 科学家设计的启示。其价值在于将人类科学发现中的探索—利用、跨领域导航和影响力机制转化为可评估的 agent 设计原则，为自动化文献调研、假设生成和科研规划提供依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164848+00:00"
+}

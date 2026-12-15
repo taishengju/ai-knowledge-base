@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-054",
+  "title": "ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18158",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378023+00:00",
+  "collected_at": "2026-12-15T04:46:30.378023+00:00",
+  "summary": "该工作围绕长时程智能体中的视觉历史管理，探索将连续视觉观测压缩为紧凑表征，并进一步构建可主动更新、检索和利用的记忆机制。其核心价值在于降低长期任务中的上下文与存储负担，同时增强智能体对关键状态、环境变化和任务相关线索的持续推理与决策能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164928+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-060",
+  "title": "Quantitative Competency Referential Alignment for Curriculum-Labor Market Analysis",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18201",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378052+00:00",
+  "collected_at": "2026-12-15T04:46:30.378052+00:00",
+  "summary": "该内容聚焦于课程能力体系与劳动力市场需求之间的量化能力参照对齐，旨在用可计算框架衡量课程目标、岗位能力要求与就业市场技能需求之间的匹配度。其核心价值在于将非结构化的能力描述转化为可比较、可评估的对齐结果，为课程优化、技能缺口识别和人才培养决策提供数据驱动依据。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164943+00:00"
+}

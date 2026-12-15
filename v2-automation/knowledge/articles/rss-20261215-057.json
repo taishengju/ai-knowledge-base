@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-057",
+  "title": "DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.18168",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:46:30.378033+00:00",
+  "collected_at": "2026-12-15T04:46:30.378033+00:00",
+  "summary": "DRPAD 面向时间序列异常检测，提出一种动态感知且鲁棒的新范式，旨在捕捉时序数据中的动态模式变化，并降低噪声或非平稳变化对异常判定的影响。其价值在于为真实场景中复杂、漂移的时间序列提供更稳定的异常识别思路，并可作为相关模型设计与评估的参考。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T06:07:06.164935+00:00"
+}
