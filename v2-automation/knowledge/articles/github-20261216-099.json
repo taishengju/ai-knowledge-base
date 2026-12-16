@@ -1,0 +1,17 @@
+{
+  "id": "github-20261216-099",
+  "title": "apache/hertzbeat",
+  "source": "github",
+  "source_url": "https://github.com/apache/hertzbeat",
+  "author": "apache",
+  "published_at": "2026-12-16T02:27:52Z",
+  "collected_at": "2026-12-16T03:35:57.120401+00:00",
+  "summary": "apache/hertzbeat 是一个面向实时可观测性的开源系统，定位为下一代 AI 驱动监控平台，用于统一观测基础设施与应用运行状态。其核心价值在于将实时监控、告警和智能分析结合，帮助运维与平台团队更快发现异常、定位问题并降低观测系统建设成本。",
+  "score": 7,
+  "tags": [
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.200958+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-071",
+  "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20086",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855410+00:00",
+  "collected_at": "2026-12-16T03:35:57.855410+00:00",
+  "summary": "HighSchoolBench 提出面向多模态大语言模型的高中水平能力评测基准，用类似高中生学习与考试场景的任务检验模型在图文理解、学科知识和推理上的综合表现。其价值在于为比较 MLLM 是否达到人类基础教育阶段能力提供标准化测试，并暴露现有模型在复杂多模态推理上的短板。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201197+00:00"
+}

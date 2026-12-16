@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-046",
+  "title": "Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19725",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855286+00:00",
+  "collected_at": "2026-12-16T03:35:57.855286+00:00",
+  "summary": "该研究围绕边缘 LLM 推理中的动态模型放置，分析如何根据设备算力、内存、网络与负载变化在边缘/云侧或不同节点间调整模型部署，以降低延迟并提升资源利用率。其价值在于量化动态放置带来的性能收益，同时界定模型规模、带宽、迁移开销和服务质量约束下的适用边界，为边缘 LLM 部署与调度提供工程依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201124+00:00"
+}

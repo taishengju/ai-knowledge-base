@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-065",
+  "title": "From One Lesson to Every Child: Constraint-Grounded LLM Adaptation of Special-Education Materials",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20010",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855382+00:00",
+  "collected_at": "2026-12-16T03:35:57.855382+00:00",
+  "summary": "该工作围绕使用约束驱动的 LLM 将一份特殊教育课程材料适配到不同儿童的个性化需求，重点解决生成内容需同时满足学生能力、教学目标和材料规范的问题。其价值在于把约束建模/校验引入 LLM 适配流程，降低教师为每位学生手工改写材料的成本，并提升输出的可控性、一致性和可评估性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201180+00:00"
+}

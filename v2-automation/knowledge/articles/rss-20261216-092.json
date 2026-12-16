@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-092",
+  "title": "SSGM: A Framework and Evaluation Protocol for Governed Memory in Agentic AI Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20681",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855506+00:00",
+  "collected_at": "2026-12-16T03:35:57.855506+00:00",
+  "summary": "该论文提出 SSGM 框架与配套评估协议，面向 Agentic AI 系统中的记忆治理问题，旨在规范记忆的写入、访问、保留与使用，并评估其安全性、可控性与一致性。其价值在于为长期运行智能体的记忆管理提供可复现的评测方法，帮助研究者和工程团队在部署具备持久记忆的代理系统时降低泄露、污染和失控风险。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "security",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201258+00:00"
+}

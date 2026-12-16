@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261216-069",
+  "title": "Agentic Continual Pre-training for Data Science Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20062",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855400+00:00",
+  "collected_at": "2026-12-16T03:35:57.855400+00:00",
+  "summary": "该工作围绕面向数据科学智能体的智能体式持续预训练，目标是让基础模型在持续预训练阶段学习数据分析、代码执行、工具调用和迭代求解等 agent 工作流能力。其价值在于将能力适配从提示工程或小规模后训练前移到预训练范式，提升数据科学 agent 处理复杂任务时的泛化性、推理与工具协同表现。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning",
+    "tool-use",
+    "code-generation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201191+00:00"
+}

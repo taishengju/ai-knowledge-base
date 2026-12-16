@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261216-014",
+  "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19276",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855139+00:00",
+  "collected_at": "2026-12-16T03:35:57.855139+00:00",
+  "summary": "该研究提出一种多智能体虚拟干-湿实验闭环，用于 TCR-pMHC 结合预测的持续演化：代理系统在计算预测、候选设计、反馈评估与迭代优化之间形成自动化循环。其价值在于把多智能体协作、工具调用和闭环评估引入免疫学预测任务，减少对线性人工试错流程的依赖，并提升模型随新数据/反馈自适应的潜力。",
+  "score": 8,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "tool-use",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201030+00:00"
+}

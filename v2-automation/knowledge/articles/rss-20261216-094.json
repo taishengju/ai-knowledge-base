@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-094",
+  "title": "Treating Reasoning as a Cost in Open-World Agentic Planning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20708",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855515+00:00",
+  "collected_at": "2026-12-16T03:35:57.855515+00:00",
+  "summary": "该内容围绕开放世界智能体规划中的推理成本展开，核心思想是把推理/审议过程本身视为可优化的资源开销，而不是默认免费的内部步骤。其价值在于推动 agent 在行动收益、环境不确定性与推理开销之间做成本敏感权衡，从而提升开放环境下规划的效率、可扩展性和实际可部署性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201264+00:00"
+}

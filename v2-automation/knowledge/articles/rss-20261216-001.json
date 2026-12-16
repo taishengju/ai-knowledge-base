@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-001",
+  "title": "Go Contributions in the LLM Era",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://go.dev/blog/llm-era",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-16T03:35:57.671218+00:00",
+  "collected_at": "2026-12-16T03:35:57.671218+00:00",
+  "summary": "该内容聚焦 LLM 时代下 Go 语言开源贡献生态的变化，讨论 AI 辅助编码、自动生成补丁或贡献建议对提交流程、代码审查和维护者负担的影响。其价值在于从工程实践与社区治理角度，思考如何保持贡献质量、提升协作效率，并建立适配代码生成工具的开源工作流。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.200976+00:00"
+}

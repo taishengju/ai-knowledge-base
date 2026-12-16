@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261216-086",
+  "title": "Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20439",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855477+00:00",
+  "collected_at": "2026-12-16T03:35:57.855477+00:00",
+  "summary": "该工作介绍一个已部署的多智能体 LLM 规则编写系统，用于在整个机队/大规模网络范围内自动审查配置。其核心价值在于用多代理协作把专家审查逻辑转化为可生成、可迭代的规则，从而提升配置合规与安全检查的覆盖率、一致性和扩展性，并提供真实部署经验。",
+  "score": 8,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "deployment",
+    "security",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201241+00:00"
+}

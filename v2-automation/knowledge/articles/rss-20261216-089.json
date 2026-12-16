@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-089",
+  "title": "Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20577",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855489+00:00",
+  "collected_at": "2026-12-16T03:35:57.855489+00:00",
+  "summary": "该研究聚焦多智能体辩论与多数投票在缺乏外部验证时的表现差异，分析“无验证共识”何时以及为何能超过简单投票聚合。其价值在于为 LLM 多智能体推理系统选择辩论、投票和验证机制提供依据，并揭示共识机制的适用边界与潜在失效风险。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "reasoning",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201250+00:00"
+}

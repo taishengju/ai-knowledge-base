@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-023",
+  "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19412",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855180+00:00",
+  "collected_at": "2026-12-16T03:35:57.855180+00:00",
+  "summary": "该论文研究多领域推测解码中多个专用 drafter 的整合问题，目标是在不同任务域上保持较高的草稿接受率和解码加速，同时减少维护与部署多个草稿模型的开销。其核心价值在于将领域适配的草稿能力 consolidating 到更统一的推理加速框架中，为 LLM 高效部署提供可扩展方案。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "deployment",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201056+00:00"
+}

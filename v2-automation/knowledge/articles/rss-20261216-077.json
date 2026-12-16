@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-077",
+  "title": "Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20160",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855437+00:00",
+  "collected_at": "2026-12-16T03:35:57.855437+00:00",
+  "summary": "该工作质疑动物行为识别中过度依赖姿态估计的范式，提出按任务动态路由不同感知线索或模型，并结合 conformal distillation 将不确定性校准与蒸馏迁移到行为识别模型中。其价值在于在遮挡、姿态噪声和任务差异下提升鲁棒性与置信度可靠性，同时兼顾部署效率，为动物行为分析提供更灵活的多感知建模思路。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201214+00:00"
+}

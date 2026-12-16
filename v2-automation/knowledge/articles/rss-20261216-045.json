@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-045",
+  "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19722",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855281+00:00",
+  "collected_at": "2026-12-16T03:35:57.855281+00:00",
+  "summary": "该工作将 LLM 生成代码的评测从单纯功能正确性扩展到 API 级效率，构建基准来衡量 API 选择、调用开销、冗余调用与资源使用等维度，并探索提升生成代码效率的改进方法。其价值在于揭示“正确但低效”代码在生产环境中的性能和成本问题，为代码生成模型评测、优化以及工具/API 使用研究提供更贴近部署需求的指标。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "code-generation",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201121+00:00"
+}

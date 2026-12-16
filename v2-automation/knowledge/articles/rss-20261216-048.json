@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-048",
+  "title": "Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19729",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855295+00:00",
+  "collected_at": "2026-12-16T03:35:57.855295+00:00",
+  "summary": "该研究面向欺诈检测中的概念漂移、类别不平衡与标签延迟问题，关注在资源预算约束下进行流行率感知的模型重训练与自适应更新。其价值在于将真实生产环境中的正例率变化、监督滞后和计算/标注成本纳入决策，以提升检测鲁棒性并减少不必要的重训练开销。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "evaluation",
+    "security",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201130+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-080",
+  "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20208",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855450+00:00",
+  "collected_at": "2026-12-16T03:35:57.855450+00:00",
+  "summary": "该 arXiv 论文围绕 OpenAI 针对前沿 AI 训练提出的 safety case 进行批判性评估，审视其安全论证、风险假设与证据链是否足以支撑继续扩展训练，并关注安全目标是否停留在愿景层面。其价值在于为前沿模型训练的安全治理、风险评价和外部审查提供系统化视角，帮助研究者和政策制定者识别论证中的缺口。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "security",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201223+00:00"
+}

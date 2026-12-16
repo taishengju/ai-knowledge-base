@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-070",
+  "title": "Online Habit Compilation with Sublinear Epistemic Wakeups under Non-Stationary Dynamics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20085",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855405+00:00",
+  "collected_at": "2026-12-16T03:35:57.855405+00:00",
+  "summary": "该研究关注非平稳动态环境中的在线习惯编译，目标是把重复决策或行为固化为可复用习惯，从而减少智能体为更新信念或重新推理而触发的认识性唤醒次数。核心价值在于以次线性级别的认知唤醒开销应对环境变化，为在线 agent 的推理效率、适应性和资源约束提供理论依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201194+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-049",
+  "title": "Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19732",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855300+00:00",
+  "collected_at": "2026-12-16T03:35:57.855300+00:00",
+  "summary": "该工作围绕 Yimao 这一面向开放环境长时程任务的目标中心智能体展开，核心是将高层目标持续分解、跟踪并转化为可执行计划，以减少长链路执行中的目标漂移与环境变化带来的失败。其价值在于为构建更稳定、自主的通用智能体提供系统化思路，并对长程规划、工具使用与智能体评测研究具有参考价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201133+00:00"
+}

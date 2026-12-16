@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261216-027",
+  "title": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19445",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855199+00:00",
+  "collected_at": "2026-12-16T03:35:57.855199+00:00",
+  "summary": "该内容围绕 AI 辅助数学发现展开，系统梳理在不同任务与工作流中哪些方法有效、哪些会失败，并分析背后的推理、工具调用与验证机制原因。其价值在于为构建数学推理型 LLM/agent 系统提供实践经验和失败模式参考，帮助改进评估、工具集成与研究流程设计。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "reasoning",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201068+00:00"
+}

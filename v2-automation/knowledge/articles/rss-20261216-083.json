@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261216-083",
+  "title": "QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20375",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855463+00:00",
+  "collected_at": "2026-12-16T03:35:57.855463+00:00",
+  "summary": "QwenPaw-Data 2.0 介绍一种面向企业分析的智能体数据系统，围绕可靠执行、自适应分析流程和数据工具协同来支撑复杂分析任务。其价值在于将智能体能力引入企业数据工作流，提升分析自动化、结果可信度以及对动态业务需求的适配能力。该方向适合关注企业级智能体系统、分析管线部署与评估的技术人员。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201232+00:00"
+}

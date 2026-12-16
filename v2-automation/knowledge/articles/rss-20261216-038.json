@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-038",
+  "title": "A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19580",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855250+00:00",
+  "collected_at": "2026-12-16T03:35:57.855250+00:00",
+  "summary": "该工作提出一种约束感知的决策框架，用于在算力、内存、时延或能耗等资源限制下选择和优化小语言模型（SLM）的微调策略。其价值在于把微调配置从经验试错转化为可依据约束进行权衡的决策过程，有助于降低微调成本并提升在受限环境中的可部署性。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201101+00:00"
+}

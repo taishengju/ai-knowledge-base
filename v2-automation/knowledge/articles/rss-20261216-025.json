@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-025",
+  "title": "When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19424",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855190+00:00",
+  "collected_at": "2026-12-16T03:35:57.855190+00:00",
+  "summary": "该研究围绕显式验证器判定在 LLM Agent 自我纠错中的有效性条件展开，重点考察证据质量以及错误修复过程如何影响最终表现。其价值在于把“是否使用 verifier”细化为“何时、基于何种证据、如何修复才有效”，为 agent 的验证、评估和推理流程设计提供依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201062+00:00"
+}

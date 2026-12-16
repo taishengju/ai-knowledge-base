@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-036",
+  "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19557",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855241+00:00",
+  "collected_at": "2026-12-16T03:35:57.855241+00:00",
+  "summary": "AIMS-Matter 是一个面向材料科学第一性原理计算的 AI Agent，旨在通过任务规划与工具调用驱动计算工作流，自动完成输入生成、参数配置、作业执行和结果解读等环节。其核心价值在于将 LLM/代理推理与 DFT 等专业科学计算工具链结合，降低复杂材料计算的使用门槛，并提升材料筛选与性质预测流程的自动化程度。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201095+00:00"
+}

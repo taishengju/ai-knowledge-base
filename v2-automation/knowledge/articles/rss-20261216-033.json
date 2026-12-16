@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-033",
+  "title": "Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19545",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855227+00:00",
+  "collected_at": "2026-12-16T03:35:57.855227+00:00",
+  "summary": "该工作提出 Symbolic Harness，一个面向模拟电路设计的拓扑无关“推导-推理”框架，将符号化建模/推导与 AI 推理结合，用于在不同电路拓扑上形成设计方程、约束或设计洞察。其价值在于降低对固定拓扑模板和手工推导的依赖，提升模拟设计自动化的泛化性与可解释性。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201086+00:00"
+}

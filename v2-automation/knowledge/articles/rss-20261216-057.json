@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261216-057",
+  "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19947",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855347+00:00",
+  "collected_at": "2026-12-16T03:35:57.855347+00:00",
+  "summary": "该工作围绕视觉-语言-动作（VLA）策略中的“何时停止”问题，提出风险受控的内部停止机制，使策略能在执行或推理过程中依据风险信号自主终止，而非依赖固定外部规则。其价值在于为具身智能和机器人策略提供可调的安全边界，减少过度执行、不安全动作和无效计算，提升实际部署可靠性。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "vision",
+    "reasoning",
+    "security",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201157+00:00"
+}

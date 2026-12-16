@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-063",
+  "title": "Which User Preferences Survive an Agent Migration? A Small Calibration Controller Between the Harness and a Frozen Foundation Model",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19988",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855373+00:00",
+  "collected_at": "2026-12-16T03:35:57.855373+00:00",
+  "summary": "这篇 arXiv cs.AI 工作研究当 agent 在不同 harness/模型环境间迁移时，哪些用户偏好能够被保留、哪些会丢失，并提出在 harness 与冻结基础模型之间插入一个小型校准控制器来稳定偏好行为。其价值在于把个性化与偏好对齐从微调基础模型转向轻量、可部署的控制层，同时提供评估 agent 迁移鲁棒性的视角。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201174+00:00"
+}

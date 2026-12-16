@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-047",
+  "title": "The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19727",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855291+00:00",
+  "collected_at": "2026-12-16T03:35:57.855291+00:00",
+  "summary": "该内容围绕“认识论阶梯”框架，分析 AI 赋能生物医学研究中“为规模而下降”与“为理解而上升”两种认识路径：前者强调大规模数据、自动化和预测效率，后者强调解释、推理与科学理解。其价值在于为评估 AI 在科研中的知识生产角色提供方法论视角，提醒研究者区分规模化能力与真正的机制性理解。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201127+00:00"
+}

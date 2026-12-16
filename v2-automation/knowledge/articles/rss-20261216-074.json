@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261216-074",
+  "title": "PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20095",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855423+00:00",
+  "collected_at": "2026-12-16T03:35:57.855423+00:00",
+  "summary": "PrefGUI 关注移动 GUI 智能体在给定用户偏好时，能否从可用界面与上下文信息中有选择地利用相关内容完成任务。该工作将评测重点从单纯任务成功率扩展到偏好遵循、信息筛选与抗干扰推理，有助于衡量 GUI agent 在真实手机交互场景中的可靠性和可控性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "vision",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201205+00:00"
+}

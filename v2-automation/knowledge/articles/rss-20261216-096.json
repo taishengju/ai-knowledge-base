@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-096",
+  "title": "SVI-Bench: Evaluating Human-Perceived Interaction Trajectories in Streaming Video Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20777",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855523+00:00",
+  "collected_at": "2026-12-16T03:35:57.855523+00:00",
+  "summary": "该工作提出 SVI-Bench，用于评估流式视频系统中人类可感知的交互轨迹质量，关注连续视频流下的响应时机、状态变化和交互一致性，而非仅离线视频理解或单轮问答。其价值在于为 streaming video 场景中的多模态模型与交互系统提供可复现的评测框架，帮助衡量真实交互体验与人类判断的一致性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "vision",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201270+00:00"
+}

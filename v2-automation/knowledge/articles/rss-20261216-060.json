@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261216-060",
+  "title": "ChiVI: Plug-and-Play Chirality Injection via Signed-Volume Features for Molecular Foundation Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19982",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855360+00:00",
+  "collected_at": "2026-12-16T03:35:57.855360+00:00",
+  "summary": "ChiVI 提出一种即插即用的手性注入方法，利用有符号体积特征将三维立体化学/手性信息编码进分子基础模型，弥补常见不变表征难以区分对映异构体的问题。其价值在于以较低改造成本增强现有模型对立体构型的敏感性，有望改善分子性质预测、药物发现等下游任务。",
+  "score": 8,
+  "tags": [
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201166+00:00"
+}

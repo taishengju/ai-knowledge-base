@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-098",
+  "title": "CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20859",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855532+00:00",
+  "collected_at": "2026-12-16T03:35:57.855532+00:00",
+  "summary": "该论文提出 CogSpace，一种通过解耦认知智能体增强多模态大语言模型（MLLM）空间智能的框架，将空间感知、关系推理与认知决策流程拆分，以缓解端到端模型在复杂空间理解上的瓶颈。其价值在于把 agent 化认知架构引入视觉-语言空间推理，为场景理解、具身任务和 MLLM 推理能力增强提供可复用思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201276+00:00"
+}

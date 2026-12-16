@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-011",
+  "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19228",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855126+00:00",
+  "collected_at": "2026-12-16T03:35:57.855126+00:00",
+  "summary": "该报告介绍 Sphota-240M，一个 240M 参数规模的亚十亿级语言模型，核心是采用“意义优先”的语言建模思路，将建模重心从表层 token 预测转向语义/意义层面的表达。其价值在于探索小参数模型在语义理解与生成上的效率边界，为低算力训练、成本敏感部署以及不依赖单纯扩大模型规模的技术路线提供参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201016+00:00"
+}

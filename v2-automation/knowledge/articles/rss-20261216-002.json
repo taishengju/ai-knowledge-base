@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-002",
+  "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://twitter.com/paulg/status/2132515722815316160",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-16T03:35:57.671249+00:00",
+  "collected_at": "2026-12-16T03:35:57.671249+00:00",
+  "summary": "该条目围绕 AI 将能力应用到人文与社会科学论文的场景展开，核心关注大规模阅读、综述生成、论证分析、文本生成以及学术评价自动化等可能变化。其价值在于提示 LLM 与学术工具从代码和 STEM 任务扩展到语境依赖更强、解释性更高的知识材料，同时引出引用可靠性、偏见、推理质量和评价标准等挑战。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.200979+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-034",
+  "title": "Physics-Informed Learning for Quadrotor Dynamics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19549",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855232+00:00",
+  "collected_at": "2026-12-16T03:35:57.855232+00:00",
+  "summary": "该内容聚焦将物理先验或动力学约束融入学习模型，以建模四旋翼飞行器的非线性动力学。其价值在于提升数据效率、泛化能力和模型可解释性，并为基于模型的控制、轨迹预测或仿真提供更可靠的动力学表示。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201089+00:00"
+}

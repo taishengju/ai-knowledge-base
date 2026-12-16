@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-072",
+  "title": "Prediction, Symmetry, and Causal Interventions in a Tic-Tac-Toe Transformer",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20090",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855414+00:00",
+  "collected_at": "2026-12-16T03:35:57.855414+00:00",
+  "summary": "该研究以井字棋 Transformer 为受控实验平台，分析模型的预测行为、对棋盘对称性的利用与泛化，以及通过因果干预定位影响决策的内部表征和机制。其价值在于用可穷举、结构清晰的小游戏环境，为理解 Transformer 的推理能力、对称性归纳偏置和机制可解释性提供可验证的方法。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201200+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261216-032",
+  "title": "Auditable vision language model consensus for citywide property condition monitoring",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19513",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855223+00:00",
+  "collected_at": "2026-12-16T03:35:57.855223+00:00",
+  "summary": "该工作围绕可审计的视觉语言模型共识机制，面向城市范围物业/建筑状况监测，利用视觉-语言推理对图像证据中的损坏、维护需求或环境状态形成一致性判断。其价值在于通过共识与审计轨迹降低单模型误判和主观性，为大规模城市巡检、资产管理和公共部门决策提供更可追溯的自动化评估。",
+  "score": 8,
+  "tags": [
+    "vision",
+    "llm",
+    "multi-agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201083+00:00"
+}

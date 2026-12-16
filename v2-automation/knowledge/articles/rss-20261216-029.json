@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-029",
+  "title": "A Workforce Agent for Labor Market Question and Answering",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19497",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855208+00:00",
+  "collected_at": "2026-12-16T03:35:57.855208+00:00",
+  "summary": "该工作提出面向劳动力市场问答的 Workforce Agent，围绕就业、职业、技能与劳动统计等专业信息，构建将自然语言问题转化为智能体检索、推理与回答流程的问答框架。其核心价值是把分散的劳动力市场知识与数据封装为可交互问答能力，降低政策研究、人才市场分析和职业决策中的信息获取与分析门槛。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201074+00:00"
+}

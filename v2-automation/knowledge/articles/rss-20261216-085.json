@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261216-085",
+  "title": "InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20437",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855472+00:00",
+  "collected_at": "2026-12-16T03:35:57.855472+00:00",
+  "summary": "InfraMaint 围绕编码代理能否维护低资源 AI 基础设施这一问题展开，重点考察代理在代码修改、配置与依赖管理、部署运维等真实维护场景中的能力。其价值在于将 coding agent 的评估从单纯代码生成扩展到资源受限环境下的基础设施可靠性与自动化维护，为相关基准和工程实践提供参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "code-generation",
+    "deployment",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201238+00:00"
+}

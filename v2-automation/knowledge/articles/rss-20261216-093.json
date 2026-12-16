@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-093",
+  "title": "A hybrid approach for expressive numeric and temporal planning with control parameters",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20700",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855510+00:00",
+  "collected_at": "2026-12-16T03:35:57.855510+00:00",
+  "summary": "该研究提出一种混合式规划方法，面向带有数值状态、时间约束和控制参数的高表达性规划问题，通过统一求解框架处理更复杂的连续资源、时序依赖与动作参数控制。其价值在于增强智能体或自动化系统在现实复杂决策场景中的建模与规划能力，为数值-时间规划提供更通用的技术路径。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201261+00:00"
+}

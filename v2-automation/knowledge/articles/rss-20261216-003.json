@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-003",
+  "title": "Gemini Agent",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://gemini.google/overview/agent/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-16T03:35:57.671262+00:00",
+  "collected_at": "2026-12-16T03:35:57.671262+00:00",
+  "summary": "该条目围绕 Gemini Agent 展开，推测关注基于 Gemini 模型的智能体能力，即将 LLM 用于任务规划、工具调用与自主执行等场景。其价值在于反映大模型从对话生成向可执行工作流和代理系统演进的趋势；但描述为空，无法确认具体实现、评测或部署细节。",
+  "score": 5,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.200983+00:00"
+}

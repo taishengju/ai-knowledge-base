@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-088",
+  "title": "WorkMem: Evolving Workspace Memory for Long-Horizon Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20547",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855485+00:00",
+  "collected_at": "2026-12-16T03:35:57.855485+00:00",
+  "summary": "WorkMem 面向长时程智能体提出一种可演化的工作区记忆机制，用于在任务推进过程中持续组织、更新和检索环境状态、历史决策与中间产物。其价值在于缓解长任务中的上下文遗忘和状态漂移，提升 agent 在复杂多步推理与持续执行场景中的一致性和稳定性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201247+00:00"
+}

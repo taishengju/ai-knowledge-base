@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-035",
+  "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19555",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855236+00:00",
+  "collected_at": "2026-12-16T03:35:57.855236+00:00",
+  "summary": "该工作提出一种面向半导体制造根因分析的多智能体 Prover-Verifier 框架，由负责提出诊断假设与推理链的智能体，以及负责核验证据、发现矛盾并确认因果解释的智能体协同完成故障溯源。其核心价值在于将开放式智能体推理与可验证机制结合，提升良率异常、工艺偏差等复杂工业 RCA 场景中的可靠性、可解释性和决策可信度。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201092+00:00"
+}

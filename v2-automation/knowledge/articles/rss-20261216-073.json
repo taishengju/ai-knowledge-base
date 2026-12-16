@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-073",
+  "title": "Xatu: Robust One-Turn Search and Two-Scale Adaptation for Best-of-Three Pok\\'emon VGC",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20094",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855418+00:00",
+  "collected_at": "2026-12-16T03:35:57.855418+00:00",
+  "summary": "论文提出 Xatu，将鲁棒的单回合搜索与双尺度适应结合，用于 Best-of-Three Pokémon VGC 中的对抗决策与赛制内策略调整。其价值在于为处理随机性、不完全信息和对手策略变化提供方法框架，并可作为竞技游戏智能体与序贯决策研究的参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "multi-agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201203+00:00"
+}

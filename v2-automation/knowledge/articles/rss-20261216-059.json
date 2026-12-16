@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-059",
+  "title": "ToolRoute: QoS-Aware Context Routing for Agent-as-a-Service Runtimes",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19969",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855356+00:00",
+  "collected_at": "2026-12-16T03:35:57.855356+00:00",
+  "summary": "ToolRoute 面向 Agent-as-a-Service 运行时，提出 QoS 感知的上下文路由机制，根据延迟、成本、可靠性或 SLA 等约束，将智能体上下文与工具调用请求分配到合适的执行路径或服务实例。其价值在于把工具调用与上下文管理从静态编排转为运行时可调度优化，从而提升服务化智能体的资源利用率、响应稳定性和部署可控性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201163+00:00"
+}

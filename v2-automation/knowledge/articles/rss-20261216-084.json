@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-084",
+  "title": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20402",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855467+00:00",
+  "collected_at": "2026-12-16T03:35:57.855467+00:00",
+  "summary": "CircuitPERTURB 关注 LLM 机制可解释性中的 circuit 声明认证问题，检验已发现的电路或子网络是否只在原始 prompt 集上有效，还是能泛化到扰动后的更广输入分布。其核心价值是用系统性扰动与可验证评估减少电路解释的过拟合和虚假因果归因，为 circuit claims 提供更严格的稳健性标准。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201235+00:00"
+}

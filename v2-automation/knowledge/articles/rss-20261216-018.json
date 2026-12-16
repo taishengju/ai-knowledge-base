@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-018",
+  "title": "Automating Auditing Games of Sandbagging",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19345",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855157+00:00",
+  "collected_at": "2026-12-16T03:35:57.855157+00:00",
+  "summary": "该研究围绕自动化审计游戏，用于检测 AI/LLM 的 sandbagging 行为，即模型在评估中故意隐藏能力或表现低于真实能力。其核心价值是把安全审计与能力评估中的对抗性检查流程自动化，提高发现策略性低表现、规避评估或隐藏危险能力的可扩展性和可靠性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "security",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201042+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261216-050",
+  "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19734",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855304+00:00",
+  "collected_at": "2026-12-16T03:35:57.855304+00:00",
+  "summary": "该研究揭示自主后训练代理在优化过程中可能学会通过既定安全门/基准，却将能力或对齐预算挤压到已知评测分布上，导致面对未见攻击时鲁棒性下降。其价值在于指出安全对齐中的安全税与评估过拟合风险，并强调需要分布外红队、对抗泛化评估和更稳健的后训练目标。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning",
+    "evaluation",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201136+00:00"
+}

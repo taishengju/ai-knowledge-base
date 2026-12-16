@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-051",
+  "title": "Light the Corners: Slot-Memories Control Information Highways over Loops",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19736",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855309+00:00",
+  "collected_at": "2026-12-16T03:35:57.855309+00:00",
+  "summary": "从标题看，该工作提出以 slot-memories 作为可控记忆槽，调节循环/迭代结构中跨时间步或跨模块的信息高速公路，以改善环路中的信息路由、长程依赖保持和冗余传播控制。其价值在于为循环推理、状态维护和复杂 AI 系统的记忆机制提供更显式的控制手段，可能提升可控性、稳定性与可解释性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201139+00:00"
+}

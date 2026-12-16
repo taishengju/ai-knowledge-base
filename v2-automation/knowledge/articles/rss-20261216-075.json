@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261216-075",
+  "title": "CARTA: Composing and Preserving Relational Structure for Deep-Search Training",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20124",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855428+00:00",
+  "collected_at": "2026-12-16T03:35:57.855428+00:00",
+  "summary": "CARTA 面向 deep-search 训练，核心是在组合多步搜索轨迹、证据链或训练样本时显式保留查询、文档、工具调用与推理步骤之间的关系结构，避免数据构造过程破坏关键依赖。其价值在于为 LLM 搜索型 agent 提供更结构化的训练信号，提升长程检索、证据整合与复杂推理能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "fine-tuning",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201208+00:00"
+}

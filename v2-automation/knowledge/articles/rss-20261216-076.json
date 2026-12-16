@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261216-076",
+  "title": "LAP: Learning-Augmented Partitioning for Accelerating Global Optimization of Nonconvex QCQPs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20131",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855432+00:00",
+  "collected_at": "2026-12-16T03:35:57.855432+00:00",
+  "summary": "该工作提出 LAP，一种学习增强的分区方法，用学习模型指导非凸 QCQP 全局优化中的搜索空间划分，以减少分支定界类方法中的无效探索。其价值在于将机器学习预测能力嵌入传统优化流程，加速复杂非凸二次约束问题的全局求解，并提升此类优化任务的可处理性。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201211+00:00"
+}

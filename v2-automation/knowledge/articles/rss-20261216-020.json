@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-020",
+  "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19399",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855166+00:00",
+  "collected_at": "2026-12-16T03:35:57.855166+00:00",
+  "summary": "ExTENDS 面向异步患者护理场景，提出让临床或领域专家无需深度 AI 工程能力即可构建个性化 AI 代理，将专业规范、工作流偏好和患者沟通需求转化为可配置的代理行为。其核心价值在于降低医疗 AI 代理的定制门槛，提升患者消息处理、分诊或随访响应的效率与一致性，并增强实际落地中的可控性和适配性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "prompt-engineering",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201047+00:00"
+}

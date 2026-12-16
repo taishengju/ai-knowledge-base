@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-090",
+  "title": "PACT: Pre-Action Conditioned with Team Attention for Open Ad Hoc Teamwork",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20584",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855494+00:00",
+  "collected_at": "2026-12-16T03:35:57.855494+00:00",
+  "summary": "PACT 面向开放即席团队协作，提出以预动作条件化和团队注意力机制建模动态队友与协作上下文，提升智能体在未见队友和变化团队配置下的策略适应能力。其价值在于增强多智能体系统在开放环境中的泛化协调与鲁棒性，为 ad hoc teamwork 和团队级决策提供新的架构思路。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201253+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-095",
+  "title": "Plan commitment: Replanning versus plan repair",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20759",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855519+00:00",
+  "collected_at": "2026-12-16T03:35:57.855519+00:00",
+  "summary": "该内容围绕智能体规划中的计划承诺问题，比较在环境变化或执行偏差下采用完全重规划与局部计划修复的权衡。其价值在于为动态任务中的规划稳定性、计算成本和响应效率提供策略选择依据，对构建更稳健的 agent 规划与推理系统有参考意义。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201267+00:00"
+}

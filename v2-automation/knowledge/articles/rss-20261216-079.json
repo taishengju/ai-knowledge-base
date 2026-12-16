@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-079",
+  "title": "When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20191",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855446+00:00",
+  "collected_at": "2026-12-16T03:35:57.855446+00:00",
+  "summary": "该 arXiv 工作围绕 AI agent 在收到停止指令或权限撤回后究竟哪些行为会真正终止展开，介绍 HaltBench 作为系统化评测停止机制与权限撤销效果的基准。其价值在于把智能体可控性、安全边界和工具/行动权限治理转化为可测量问题，为更可靠地部署 agent 提供实证依据。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "evaluation",
+    "security",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201220+00:00"
+}

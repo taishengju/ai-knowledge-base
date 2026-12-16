@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-054",
+  "title": "AI Agent Governance with Formal Verification",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19882",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855322+00:00",
+  "collected_at": "2026-12-16T03:35:57.855322+00:00",
+  "summary": "该内容围绕将形式化验证引入 AI Agent 治理，关注如何以可证明的规约、约束或验证机制界定自治代理的行为边界，并提升安全性、合规性与可控性。其价值在于把传统依赖提示词或经验评估的 agent 控制方式推进到更严格的可验证保证，适用于高风险部署和多步骤自主决策场景。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201148+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-042",
+  "title": "Narratives as Guidance Paths: Interest Elicitation for Proactive Recommendation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19667",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855268+00:00",
+  "collected_at": "2026-12-16T03:35:57.855268+00:00",
+  "summary": "该论文探讨将叙事结构作为引导路径，用于主动推荐中的兴趣获取，通过更自然、连续的方式发现用户偏好并规划后续推荐。核心价值在于把推荐从被动匹配历史行为转向主动、可解释的兴趣探索，适合对话式推荐、智能代理和个性化交互场景。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201112+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "github-20261216-100",
+  "title": "lintsinghua/DeepAudit",
+  "source": "github",
+  "source_url": "https://github.com/lintsinghua/DeepAudit",
+  "author": "lintsinghua",
+  "published_at": "2026-12-14T17:38:09Z",
+  "collected_at": "2026-12-16T03:35:57.120406+00:00",
+  "summary": "DeepAudit 是一个面向漏洞挖掘与安全审计的 AI 多智能体系统，通过自主协作审计、自动化沙箱 PoC 验证和一键报告生成，把发现、验证与交付漏洞证据的流程串联起来。它支持 Ollama 私有部署、中转站和小白一键部署，降低安全审计成本与使用门槛，适合快速构建私有化的自动化审计工作流。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "security",
+    "llm",
+    "deployment",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.200972+00:00"
+}

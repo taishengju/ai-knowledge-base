@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-056",
+  "title": "Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19943",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855341+00:00",
+  "collected_at": "2026-12-16T03:35:57.855341+00:00",
+  "summary": "该研究面向 LLM 交易场景，提出超越传统新闻情绪分析，将新闻中的客观事实、市场信念与价格反应进行解耦，并显式纳入不确定性建模。其核心价值在于区分信息本身、投资者预期以及已被价格消化的部分，从而减少噪声信号和误判，提升交易决策的可解释性、风险控制与鲁棒性。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "reasoning",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201154+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-053",
+  "title": "When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19754",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855318+00:00",
+  "collected_at": "2026-12-16T03:35:57.855318+00:00",
+  "summary": "该工作研究混合 block-diffusion MoE 中自投机解码与条件递归的推理加速效果，指出 step-level 的局部收益在实际 serving 中可能消失或无法转化为端到端吞吐/延迟优势。其价值在于强调解码算法优化必须结合服务系统约束评估，为 MoE/扩散式生成模型的部署和评测提供边界条件。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201145+00:00"
+}

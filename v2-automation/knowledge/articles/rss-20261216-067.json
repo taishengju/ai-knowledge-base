@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-067",
+  "title": "Deterring Machines: A Preregistered Experiment on Sanction Threats and the Generality of Rule-Breaking in 44 AI Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20037",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855391+00:00",
+  "collected_at": "2026-12-16T03:35:57.855391+00:00",
+  "summary": "该研究通过预注册实验，在 44 个 AI 模型上考察制裁威胁是否能抑制违规行为，以及违规倾向是否具有跨模型和任务情境的一般性。其价值在于为 AI/LLM 系统的规则遵循、安全对齐与行为评估提供可复现的实证依据，并检验基于威慑条件的治理手段是否有效。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "security",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201186+00:00"
+}

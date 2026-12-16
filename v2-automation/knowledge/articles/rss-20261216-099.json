@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261216-099",
+  "title": "SORCERER: A Systematic Methodology For Deriving Contextual Legal Requirements",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20907",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855536+00:00",
+  "collected_at": "2026-12-16T03:35:57.855536+00:00",
+  "summary": "该工作提出 SORCERER 这一系统化方法论，用于从法律文本、监管约束和应用情境中推导上下文相关的法律需求，将抽象合规要求转化为可分析、可追踪的系统需求。其价值在于为 AI/软件系统的合规设计、需求工程与法律推理提供结构化路径，降低场景化法规解释和落地验证的复杂度。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201279+00:00"
+}

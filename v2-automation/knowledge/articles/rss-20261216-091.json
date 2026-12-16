@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-091",
+  "title": "Safety Verification of Additive Tree Ensemble Policies via Symbolic Search",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20649",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855502+00:00",
+  "collected_at": "2026-12-16T03:35:57.855502+00:00",
+  "summary": "该研究聚焦由加法树集成模型表示的控制策略的安全验证，利用符号搜索在状态空间与策略决策边界上系统寻找违反安全约束的反例或构造安全证明。其价值在于将形式化验证方法引入非神经网络、分段结构的树模型策略，为强化学习或自治系统在部署前提供更可解释、可证明的安全保障。",
+  "score": 8,
+  "tags": [
+    "security",
+    "evaluation",
+    "reasoning",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201255+00:00"
+}

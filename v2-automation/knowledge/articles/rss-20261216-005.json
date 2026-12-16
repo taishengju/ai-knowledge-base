@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-005",
+  "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19048",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855067+00:00",
+  "collected_at": "2026-12-16T03:35:57.855067+00:00",
+  "summary": "该研究关注 LLM 数学推理中表现差异的来源，尝试将文化语境引入的文化偏差与数字扰动导致的数值脆弱性解耦。其价值在于提供更细粒度的评估视角，帮助判断模型失败是来自文化知识/语境适配问题，还是数值推理本身不稳定，从而指导后续基准设计和模型改进。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.200989+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-061",
+  "title": "Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19986",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855364+00:00",
+  "collected_at": "2026-12-16T03:35:57.855364+00:00",
+  "summary": "该论文提出 Lancet，一种面向 AI agent 的原生文件系统恢复机制，通过依赖指导的回滚追踪 agent 操作产生的文件与状态依赖，仅恢复受影响部分而非全量回滚。其价值在于提升 agent 在工具调用、文件与环境操作中的容错与可靠性，降低错误操作扩散后的恢复成本，并为更可恢复的 agent 运行时提供系统层支撑。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201169+00:00"
+}

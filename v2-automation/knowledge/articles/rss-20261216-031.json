@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-031",
+  "title": "Understanding Complementarity Among Process Reward Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19505",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855217+00:00",
+  "collected_at": "2026-12-16T03:35:57.855217+00:00",
+  "summary": "该研究围绕过程奖励模型（PRM）之间的互补性展开，分析不同 PRM 在评估推理链、识别步骤错误或指导搜索/验证时可能提供的差异化信号。其核心价值在于为组合或选择 PRM、提升 LLM 复杂推理中的过程监督与测试时计算可靠性提供依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201080+00:00"
+}

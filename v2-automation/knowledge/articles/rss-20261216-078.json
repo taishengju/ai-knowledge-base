@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-078",
+  "title": "Intelligent Dialog Agent Modeling in Human-Centered Artificial Intelligence Applications",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20172",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855441+00:00",
+  "collected_at": "2026-12-16T03:35:57.855441+00:00",
+  "summary": "该内容聚焦以人为中心 AI 应用中的智能对话代理建模，围绕用户意图、交互上下文和应用场景约束来组织对话代理的能力与行为。其技术价值在于将对话 agent 建模与人类需求、可用性和可信交互目标结合，为面向真实场景的对话式 AI 系统设计提供参考；标题未显示具体模型、实验或突破性方法。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201217+00:00"
+}

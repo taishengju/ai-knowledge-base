@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-062",
+  "title": "DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19987",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855369+00:00",
+  "collected_at": "2026-12-16T03:35:57.855369+00:00",
+  "summary": "该工作提出 DocRLVR，将自监督强化学习与可验证奖励结合，用于提升模型对长文档的理解能力。其核心价值在于通过可自动验证的任务或奖励减少对人工标注和主观奖励模型的依赖，并强化长上下文中的证据定位与推理表现。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201171+00:00"
+}

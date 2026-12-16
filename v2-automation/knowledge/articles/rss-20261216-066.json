@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-066",
+  "title": "MaTwin: A Digital Twin with Physics-Structured Discrepancy Learning and Mat\\'ern SPDE Uncertainty for Truncated CT Perfusion in Ischemic Stroke",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20013",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855387+00:00",
+  "collected_at": "2026-12-16T03:35:57.855387+00:00",
+  "summary": "MaTwin 提出一种面向缺血性卒中截断 CT 灌注数据的数字孪生框架，将物理结构化的差异学习与基于 Matérn SPDE 的空间不确定性建模结合，用于补偿不完整采集下生理/成像模型与真实观测之间的偏差。其价值在于在灌注参数推断中同时引入物理先验、可学习残差和可量化置信度，有望提升截断扫描场景下的鲁棒性、可解释性与临床决策可靠性。",
+  "score": 8,
+  "tags": [
+    "vision",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201183+00:00"
+}

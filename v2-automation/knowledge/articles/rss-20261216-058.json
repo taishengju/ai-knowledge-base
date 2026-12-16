@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-058",
+  "title": "Autonomous Self-Optimization of a Variable-Loop Transformer",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19950",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855351+00:00",
+  "collected_at": "2026-12-16T03:35:57.855351+00:00",
+  "summary": "该论文似乎研究一种可变循环 Transformer，通过动态调整循环/迭代深度或计算路径，让模型在不同任务上自主优化推理过程与资源分配。其核心价值在于把架构自适应、自优化控制和 Transformer 推理结合起来，可能提升复杂推理任务的性能与计算效率；但仅凭标题和来源，缺少实验细节，需谨慎评估其突破性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201160+00:00"
+}

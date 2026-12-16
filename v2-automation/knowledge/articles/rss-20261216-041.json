@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-041",
+  "title": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19625",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855264+00:00",
+  "collected_at": "2026-12-16T03:35:57.855264+00:00",
+  "summary": "该论文围绕大规模电商广告中的商品标题生成，提出 Debate、Distill、Deploy 的流水线：利用 LLM/多代理辩论提升标题质量，再通过蒸馏将能力迁移到适合线上服务的模型并部署到 web-scale 系统。其价值在于兼顾生成质量、推理成本与线上可扩展性，为 LLM 在广告内容优化和工业级投放场景中的落地提供实践参考。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "multi-agent",
+    "fine-tuning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201109+00:00"
+}

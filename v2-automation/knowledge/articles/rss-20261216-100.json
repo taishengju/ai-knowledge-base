@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261216-100",
+  "title": "TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20941",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855540+00:00",
+  "collected_at": "2026-12-16T03:35:57.855540+00:00",
+  "summary": "该工作围绕旅行规划场景，将多模态路线优化与 LLM 驱动的个性化行程生成结合，以处理交通方式、地理约束、用户偏好以及时间/预算等多源条件。其价值在于把复杂约束规划、推理与工具使用统一到自然语言行程编排中，为 LLM agent 在真实世界规划任务中的自动化决策和评估提供可落地场景。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "reasoning",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201282+00:00"
+}

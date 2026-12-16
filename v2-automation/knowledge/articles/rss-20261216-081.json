@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-081",
+  "title": "U-tagging: Estimating &amp; Communicating Claim-Level Uncertainty in Language Models via Markup",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.20219",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:35:57.855455+00:00",
+  "collected_at": "2026-12-16T03:35:57.855455+00:00",
+  "summary": "该研究提出 U-tagging，通过标记式标注在语言模型输出中估计并传达每个具体声明（claim）的不确定性，而非只给出整体置信度。其价值在于把不确定性细化到事实断言级别，帮助用户或下游系统识别需验证内容，提升 LLM 输出的可解释性与可信度。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T04:47:47.201226+00:00"
+}
