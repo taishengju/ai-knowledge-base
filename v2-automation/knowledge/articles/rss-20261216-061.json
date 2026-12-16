@@ -1,19 +1,21 @@
 {
   "id": "rss-20261216-061",
-  "title": "Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet",
+  "title": "Controlling False Discoveries via Auditing Scientific Agents",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19986",
+  "source_url": "https://arxiv.org/abs/2612.23740",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855364+00:00",
-  "collected_at": "2026-12-16T03:35:57.855364+00:00",
-  "summary": "该论文提出 Lancet，一种面向 AI agent 的原生文件系统恢复机制，通过依赖指导的回滚追踪 agent 操作产生的文件与状态依赖，仅恢复受影响部分而非全量回滚。其价值在于提升 agent 在工具调用、文件与环境操作中的容错与可靠性，降低错误操作扩散后的恢复成本，并为更可恢复的 agent 运行时提供系统层支撑。",
-  "score": 7,
+  "published_at": "2026-12-16T18:46:58.369570+00:00",
+  "collected_at": "2026-12-16T18:46:58.369570+00:00",
+  "summary": "该工作关注 AI 科学智能体在自动提出假设、分析数据和生成候选发现时可能产生的假阳性与错误发现问题，提出通过审计智能体的行为、证据链和决策过程来识别并控制这些风险。其核心价值在于将错误发现控制、可验证评估与 agent 审计结合，提升自动化科研系统的可靠性、可复现性和可信部署能力。",
+  "score": 8,
   "tags": [
     "agent",
-    "tool-use",
-    "security"
+    "evaluation",
+    "security",
+    "reasoning",
+    "tool-use"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201169+00:00"
+  "updated_at": "2026-12-16T20:04:32.756943+00:00"
 }

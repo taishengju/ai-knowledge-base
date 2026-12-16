@@ -1,19 +1,18 @@
 {
   "id": "rss-20261216-012",
-  "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+  "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19234",
+  "source_url": "https://arxiv.org/abs/2612.23011",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855131+00:00",
-  "collected_at": "2026-12-16T03:35:57.855131+00:00",
-  "summary": "该工作围绕多模态大语言模型能否准确理解并共情用户状态，提出一个以生理信号为导向且注重隐私保护的共情准确性评测基准。其价值在于将主观共情能力转化为可量化评估，并在敏感生理数据场景下引入隐私保护约束，为情感智能、人机交互和可信模型评测提供基础。",
+  "published_at": "2026-12-16T18:46:58.369349+00:00",
+  "collected_at": "2026-12-16T18:46:58.369349+00:00",
+  "summary": "该 arXiv cs.AI 论文围绕 Contractible Industrial AI 讨论工业 AI 在可验证、可契约化条件下的证据基础与采用边界，重点不是单一模型或算法创新，而是分析哪些证据和条件能支撑企业采用。其价值在于为 AI 系统的评估、部署决策和风险控制提供框架，帮助产业界从概念验证转向有条件、可审计的落地。",
   "score": 7,
   "tags": [
-    "llm",
     "evaluation",
-    "security"
+    "deployment"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201024+00:00"
+  "updated_at": "2026-12-16T20:04:32.756782+00:00"
 }

@@ -1,0 +1,21 @@
+{
+  "id": "github-20261216-037",
+  "title": "assafelovic/gpt-researcher",
+  "source": "github",
+  "source_url": "https://github.com/assafelovic/gpt-researcher",
+  "author": "assafelovic",
+  "published_at": "2026-12-16T10:50:07Z",
+  "collected_at": "2026-12-16T18:46:57.807115+00:00",
+  "summary": "该项目是一个开源自主研究代理，围绕给定主题或数据源自动规划研究任务、调用检索/浏览等工具，并利用不同 LLM 提供商进行信息抽取、推理与汇总，生成结构化研究报告。它的价值在于把 agent、RAG/检索、工具调用和报告生成组合成可复用的深度研究流水线，降低构建通用研究型 AI 应用的门槛。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T20:04:32.756735+00:00"
+}

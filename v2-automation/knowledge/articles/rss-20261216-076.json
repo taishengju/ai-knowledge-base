@@ -1,17 +1,18 @@
 {
   "id": "rss-20261216-076",
-  "title": "LAP: Learning-Augmented Partitioning for Accelerating Global Optimization of Nonconvex QCQPs",
+  "title": "DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20131",
+  "source_url": "https://arxiv.org/abs/2612.23924",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855432+00:00",
-  "collected_at": "2026-12-16T03:35:57.855432+00:00",
-  "summary": "该工作提出 LAP，一种学习增强的分区方法，用学习模型指导非凸 QCQP 全局优化中的搜索空间划分，以减少分支定界类方法中的无效探索。其价值在于将机器学习预测能力嵌入传统优化流程，加速复杂非凸二次约束问题的全局求解，并提升此类优化任务的可处理性。",
+  "published_at": "2026-12-16T18:46:58.369637+00:00",
+  "collected_at": "2026-12-16T18:46:58.369637+00:00",
+  "summary": "从标题看，该工作围绕大语言模型推测解码，提出 DraftBridge 将神经草稿生成与上下文复用机制结合，旨在利用可复用上下文提升草稿质量或接受率并减少重复计算。其价值在于面向 LLM 推理部署降低延迟和算力开销，同时尽量保持生成质量，属于推理加速与系统优化方向。",
   "score": 7,
   "tags": [
-    "reasoning"
+    "llm",
+    "deployment"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201211+00:00"
+  "updated_at": "2026-12-16T20:04:32.756989+00:00"
 }

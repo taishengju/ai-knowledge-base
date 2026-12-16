@@ -1,19 +1,17 @@
 {
   "id": "rss-20261216-096",
-  "title": "SVI-Bench: Evaluating Human-Perceived Interaction Trajectories in Streaming Video Systems",
+  "title": "Real-time Procedural Generation of Coherent Infinite Multi-biome 2D Landscapes",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20777",
+  "source_url": "https://arxiv.org/abs/2612.24281",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855523+00:00",
-  "collected_at": "2026-12-16T03:35:57.855523+00:00",
-  "summary": "该工作提出 SVI-Bench，用于评估流式视频系统中人类可感知的交互轨迹质量，关注连续视频流下的响应时机、状态变化和交互一致性，而非仅离线视频理解或单轮问答。其价值在于为 streaming video 场景中的多模态模型与交互系统提供可复现的评测框架，帮助衡量真实交互体验与人类判断的一致性。",
+  "published_at": "2026-12-16T18:46:58.369724+00:00",
+  "collected_at": "2026-12-16T18:46:58.369724+00:00",
+  "summary": "内容围绕实时程序化生成连贯的无限多生物群系 2D 景观，重点解决大范围地图在连续扩展、不同生态区域过渡和视觉一致性上的挑战。其价值在于为游戏、仿真和交互式世界构建提供可扩展的低延迟景观生成方法，同时保持多生物群系之间的空间连贯性。",
   "score": 7,
   "tags": [
-    "evaluation",
-    "vision",
-    "agent"
+    "vision"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201270+00:00"
+  "updated_at": "2026-12-16T20:04:32.757064+00:00"
 }

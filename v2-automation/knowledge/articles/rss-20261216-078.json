@@ -1,18 +1,19 @@
 {
   "id": "rss-20261216-078",
-  "title": "Intelligent Dialog Agent Modeling in Human-Centered Artificial Intelligence Applications",
+  "title": "Coordinated Participatory Sensing in Cities through Large Language Model Agents",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20172",
+  "source_url": "https://arxiv.org/abs/2612.23952",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855441+00:00",
-  "collected_at": "2026-12-16T03:35:57.855441+00:00",
-  "summary": "该内容聚焦以人为中心 AI 应用中的智能对话代理建模，围绕用户意图、交互上下文和应用场景约束来组织对话代理的能力与行为。其技术价值在于将对话 agent 建模与人类需求、可用性和可信交互目标结合，为面向真实场景的对话式 AI 系统设计提供参考；标题未显示具体模型、实验或突破性方法。",
+  "published_at": "2026-12-16T18:46:58.369647+00:00",
+  "collected_at": "2026-12-16T18:46:58.369647+00:00",
+  "summary": "该研究关注利用大语言模型智能体协调城市中的参与式感知，将市民、移动设备或分布式传感资源组织成可协作的数据采集与任务执行流程。其核心价值在于借助 LLM 的规划、沟通与任务分配能力，提升城市众包感知的覆盖、响应效率和可扩展性。",
   "score": 7,
   "tags": [
     "agent",
-    "reasoning"
+    "llm",
+    "multi-agent"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201217+00:00"
+  "updated_at": "2026-12-16T20:04:32.756994+00:00"
 }

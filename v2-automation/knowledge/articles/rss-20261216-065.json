@@ -1,19 +1,18 @@
 {
   "id": "rss-20261216-065",
-  "title": "From One Lesson to Every Child: Constraint-Grounded LLM Adaptation of Special-Education Materials",
+  "title": "Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20010",
+  "source_url": "https://arxiv.org/abs/2612.23792",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855382+00:00",
-  "collected_at": "2026-12-16T03:35:57.855382+00:00",
-  "summary": "该工作围绕使用约束驱动的 LLM 将一份特殊教育课程材料适配到不同儿童的个性化需求，重点解决生成内容需同时满足学生能力、教学目标和材料规范的问题。其价值在于把约束建模/校验引入 LLM 适配流程，降低教师为每位学生手工改写材料的成本，并提升输出的可控性、一致性和可评估性。",
-  "score": 7,
+  "published_at": "2026-12-16T18:46:58.369587+00:00",
+  "collected_at": "2026-12-16T18:46:58.369587+00:00",
+  "summary": "该研究面向空间-时间-语义轨迹数据，探索量子范围查询方法以加速复杂多维轨迹检索，并结合 LLM 生成的地点摘要丰富位置的语义表示。其价值在于把量子查询优化、时空数据管理与 LLM 语义增强结合起来，提升城市移动性分析、位置服务和轨迹搜索对语义条件与大规模数据的支持能力。",
+  "score": 8,
   "tags": [
     "llm",
-    "prompt-engineering",
     "evaluation"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201180+00:00"
+  "updated_at": "2026-12-16T20:04:32.756955+00:00"
 }

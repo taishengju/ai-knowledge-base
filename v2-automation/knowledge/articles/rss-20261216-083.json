@@ -1,21 +1,20 @@
 {
   "id": "rss-20261216-083",
-  "title": "QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics",
+  "title": "TutorForge: Learning to Assist, Not to Tell---A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20375",
+  "source_url": "https://arxiv.org/abs/2612.24061",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855463+00:00",
-  "collected_at": "2026-12-16T03:35:57.855463+00:00",
-  "summary": "QwenPaw-Data 2.0 介绍一种面向企业分析的智能体数据系统，围绕可靠执行、自适应分析流程和数据工具协同来支撑复杂分析任务。其价值在于将智能体能力引入企业数据工作流，提升分析自动化、结果可信度以及对动态业务需求的适配能力。该方向适合关注企业级智能体系统、分析管线部署与评估的技术人员。",
+  "published_at": "2026-12-16T18:46:58.369669+00:00",
+  "collected_at": "2026-12-16T18:46:58.369669+00:00",
+  "summary": "TutorForge 面向智能辅导中的 assistance dilemma，提出一种自校准的多轮导师框架，使模型在提供必要提示与避免直接给出答案之间动态平衡。其核心价值是把 LLM tutor 的干预强度纳入可校准的对话策略，提升引导式教学、学生参与度和辅导行为的可控性。",
   "score": 7,
   "tags": [
     "agent",
     "llm",
-    "tool-use",
-    "evaluation",
-    "deployment"
+    "reasoning",
+    "evaluation"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201232+00:00"
+  "updated_at": "2026-12-16T20:04:32.757010+00:00"
 }

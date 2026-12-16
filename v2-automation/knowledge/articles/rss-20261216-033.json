@@ -1,18 +1,18 @@
 {
   "id": "rss-20261216-033",
-  "title": "Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design",
+  "title": "Using Metareasoning for Strategy Guidance during Troubleshooting",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19545",
+  "source_url": "https://arxiv.org/abs/2612.23505",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855227+00:00",
-  "collected_at": "2026-12-16T03:35:57.855227+00:00",
-  "summary": "该工作提出 Symbolic Harness，一个面向模拟电路设计的拓扑无关“推导-推理”框架，将符号化建模/推导与 AI 推理结合，用于在不同电路拓扑上形成设计方程、约束或设计洞察。其价值在于降低对固定拓扑模板和手工推导的依赖，提升模拟设计自动化的泛化性与可解释性。",
+  "published_at": "2026-12-16T18:46:58.369444+00:00",
+  "collected_at": "2026-12-16T18:46:58.369444+00:00",
+  "summary": "该论文关注在故障排查过程中引入元推理机制，对诊断与问题求解策略进行监控、评估和选择，从而为后续行动提供策略指导。其核心价值在于把“如何推理”本身纳入决策闭环，帮助智能体或诊断系统在复杂排障场景中更高效地切换策略、减少无效搜索并提升鲁棒性。",
   "score": 7,
   "tags": [
     "reasoning",
-    "tool-use"
+    "agent"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201086+00:00"
+  "updated_at": "2026-12-16T20:04:32.756862+00:00"
 }

@@ -1,20 +1,20 @@
 {
   "id": "rss-20261216-037",
-  "title": "Evidence-Gated Lifecycle Decision Framework for LoRA Adapter Ecosystems",
+  "title": "Ambiguity-Aware AI Auditing: A Risk-Based Governance Framework for Psychiatric Decision Support",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19570",
+  "source_url": "https://arxiv.org/abs/2612.23553",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855245+00:00",
-  "collected_at": "2026-12-16T03:35:57.855245+00:00",
-  "summary": "该内容围绕 LoRA 适配器生态提出一种 Evidence-Gated 生命周期决策框架，将适配器的创建、验证、发布、监控、更新与退役等决策绑定到可审计的评测证据和准入/退出门槛。其核心价值在于为多 LoRA 模块的规模化治理、部署风险控制与可追溯评估提供标准化方法，减少未经充分验证的适配器进入生产环境。",
+  "published_at": "2026-12-16T18:46:58.369462+00:00",
+  "collected_at": "2026-12-16T18:46:58.369462+00:00",
+  "summary": "该内容围绕面向精神科决策支持的歧义感知 AI 审计与基于风险的治理框架，重点识别临床判断中的不确定性、数据/模型歧义及不同风险等级下的审计要求。其价值在于将模型评估、部署治理与高风险医疗场景的责任边界结合起来，为敏感决策支持系统的可追溯性、安全性和可信落地提供方法论。",
   "score": 7,
   "tags": [
-    "llm",
-    "fine-tuning",
     "evaluation",
-    "deployment"
+    "deployment",
+    "security",
+    "reasoning"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201098+00:00"
+  "updated_at": "2026-12-16T20:04:32.756874+00:00"
 }

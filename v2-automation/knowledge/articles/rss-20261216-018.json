@@ -1,19 +1,17 @@
 {
   "id": "rss-20261216-018",
-  "title": "Automating Auditing Games of Sandbagging",
+  "title": "Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19345",
+  "source_url": "https://arxiv.org/abs/2612.23274",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855157+00:00",
-  "collected_at": "2026-12-16T03:35:57.855157+00:00",
-  "summary": "该研究围绕自动化审计游戏，用于检测 AI/LLM 的 sandbagging 行为，即模型在评估中故意隐藏能力或表现低于真实能力。其核心价值是把安全审计与能力评估中的对抗性检查流程自动化，提高发现策略性低表现、规避评估或隐藏危险能力的可扩展性和可靠性。",
+  "published_at": "2026-12-16T18:46:58.369376+00:00",
+  "collected_at": "2026-12-16T18:46:58.369376+00:00",
+  "summary": "该论文研究常数大小移动区域在时间序列中拓扑关系变化的可处理片段，重点分析哪些拓扑时序约束子类能保持较低计算复杂度。其价值在于为定性时空推理、约束满足和 AI 中的动态空间知识表示提供复杂度边界与可计算基础，可服务于规划、GIS/机器人等需要推理移动对象关系的场景。",
   "score": 7,
   "tags": [
-    "evaluation",
-    "security",
-    "llm"
+    "reasoning"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201042+00:00"
+  "updated_at": "2026-12-16T20:04:32.756806+00:00"
 }

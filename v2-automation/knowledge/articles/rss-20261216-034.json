@@ -1,19 +1,19 @@
 {
   "id": "rss-20261216-034",
-  "title": "Physics-Informed Learning for Quadrotor Dynamics",
+  "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19549",
+  "source_url": "https://arxiv.org/abs/2612.23541",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855232+00:00",
-  "collected_at": "2026-12-16T03:35:57.855232+00:00",
-  "summary": "该内容聚焦将物理先验或动力学约束融入学习模型，以建模四旋翼飞行器的非线性动力学。其价值在于提升数据效率、泛化能力和模型可解释性，并为基于模型的控制、轨迹预测或仿真提供更可靠的动力学表示。",
+  "published_at": "2026-12-16T18:46:58.369449+00:00",
+  "collected_at": "2026-12-16T18:46:58.369449+00:00",
+  "summary": "该内容讨论利用自动化审计机制扩展对前沿 AI 公司的独立监督，可能覆盖模型行为评估、合规证据收集与持续监测等流程。其价值在于降低外部审计成本、提高监督覆盖频率和可验证性，为 AI 安全治理与部署后问责提供技术路径。",
   "score": 7,
   "tags": [
-    "agent",
+    "security",
     "evaluation",
     "deployment"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201089+00:00"
+  "updated_at": "2026-12-16T20:04:32.756865+00:00"
 }

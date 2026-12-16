@@ -1,19 +1,19 @@
 {
   "id": "rss-20261216-082",
-  "title": "RhetoriFact: Dissociating Truth Discrimination from Equivalence Recognition in Evidence-Grounded LLM Judges",
+  "title": "Certified Capability Identification in Controlled Probabilistic Automata",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20370",
+  "source_url": "https://arxiv.org/abs/2612.24038",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855459+00:00",
-  "collected_at": "2026-12-16T03:35:57.855459+00:00",
-  "summary": "该工作围绕证据驱动的 LLM 评判器，提出 RhetoriFact 用于把“基于证据判断陈述真伪”与“识别语义或修辞等价”两种能力拆开评估。其价值在于揭示 LLM-as-a-judge 可能因措辞、改写或修辞相似性产生误判，从而为事实核查、答案等价判定和评测器可靠性分析提供更细粒度的诊断框架。",
+  "published_at": "2026-12-16T18:46:58.369665+00:00",
+  "collected_at": "2026-12-16T18:46:58.369665+00:00",
+  "summary": "该研究围绕受控概率自动机中的能力识别问题，关注如何在包含概率行为与控制选择的形式化模型中判断系统是否具备特定能力，并提供可认证的判定依据。其价值在于为能力评估提供形式化、可验证的保证，适用于可靠智能体、规划系统和自治系统的能力边界分析。",
   "score": 7,
   "tags": [
-    "llm",
+    "agent",
     "evaluation",
     "reasoning"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201229+00:00"
+  "updated_at": "2026-12-16T20:04:32.757007+00:00"
 }

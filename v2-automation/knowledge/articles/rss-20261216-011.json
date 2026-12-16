@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-011",
-  "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+  "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19228",
+  "source_url": "https://arxiv.org/abs/2612.22997",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855126+00:00",
-  "collected_at": "2026-12-16T03:35:57.855126+00:00",
-  "summary": "该报告介绍 Sphota-240M，一个 240M 参数规模的亚十亿级语言模型，核心是采用“意义优先”的语言建模思路，将建模重心从表层 token 预测转向语义/意义层面的表达。其价值在于探索小参数模型在语义理解与生成上的效率边界，为低算力训练、成本敏感部署以及不依赖单纯扩大模型规模的技术路线提供参考。",
+  "published_at": "2026-12-16T18:46:58.369345+00:00",
+  "collected_at": "2026-12-16T18:46:58.369345+00:00",
+  "summary": "该论文讨论大语言模型中依赖 Chain-of-Thought 进行显式推理与过程可监控性之间的关系，指出 CoT 的使用或依赖并不必然让模型决策过程忠实、透明或可被外部审计。其价值在于对将 CoT 作为安全监控、对齐评估或行为解释依据的做法提出警示，并强调需要更严格的评估方法和补充监控机制。",
   "score": 7,
   "tags": [
     "llm",
     "reasoning",
-    "deployment"
+    "security",
+    "evaluation"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201016+00:00"
+  "updated_at": "2026-12-16T20:04:32.756778+00:00"
 }

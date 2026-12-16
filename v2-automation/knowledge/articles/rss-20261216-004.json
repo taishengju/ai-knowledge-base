@@ -1,17 +1,19 @@
 {
   "id": "rss-20261216-004",
-  "title": "Ask HN: How do you deal with AI anxiety?",
+  "title": "AI was cheap until we couldn't work without it",
   "source": "rss:Hacker News (Best)",
-  "source_url": "https://news.ycombinator.com/item?id=50890747",
+  "source_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
   "author": "Hacker News (Best)",
-  "published_at": "2026-12-16T03:35:57.671272+00:00",
-  "collected_at": "2026-12-16T03:35:57.671272+00:00",
-  "summary": "该条目是 Hacker News 上的 Ask HN 讨论，围绕开发者和技术从业者如何面对 AI 快速发展带来的焦虑、职业不确定性与工作方式变化。其价值主要在于社区经验和应对策略交流，而非提供具体模型、系统架构或工程实现细节；对理解 AI 对从业者的影响有一定参考，但技术深度有限。",
-  "score": 3,
+  "published_at": "2026-12-16T18:46:58.119351+00:00",
+  "collected_at": "2026-12-16T18:46:58.119351+00:00",
+  "summary": "标题指向 AI 工具从廉价试用阶段进入生产依赖阶段后，成本结构、议价能力和供应商锁定风险的变化。对技术团队的价值在于把 LLM/AI 工具当作需要容量规划、替代路径和降级策略的基础设施，而非单纯提升效率的插件。",
+  "score": 7,
   "tags": [
-    "llm"
+    "llm",
+    "deployment",
+    "tool-use"
   ],
-  "audience": "beginner",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.200986+00:00"
+  "updated_at": "2026-12-16T20:04:32.756761+00:00"
 }

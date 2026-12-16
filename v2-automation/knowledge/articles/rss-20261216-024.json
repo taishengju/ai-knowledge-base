@@ -1,21 +1,18 @@
 {
   "id": "rss-20261216-024",
-  "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+  "title": "Non-Deterministic Planning with Axioms",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19414",
+  "source_url": "https://arxiv.org/abs/2612.23362",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855185+00:00",
-  "collected_at": "2026-12-16T03:35:57.855185+00:00",
-  "summary": "这篇 arXiv 论文围绕多智能体 LLM 系统究竟在哪些任务或条件下带来真实增益展开评估，重点讨论天花板效应、可验证修复机制以及安全拒绝导致的评估混淆。其价值在于把“多智能体有效”拆成更可检验的因素，提醒研究者区分协作带来的提升与单模型能力上限、验证器修复或安全策略差异造成的假象，为后续实验设计和结果解释提供更严谨的框架。",
+  "published_at": "2026-12-16T18:46:58.369403+00:00",
+  "collected_at": "2026-12-16T18:46:58.369403+00:00",
+  "summary": "该内容围绕带公理的非确定性规划问题，关注如何在动作结果不确定、派生事实由公理定义的设定下进行形式化建模与求解。其价值在于帮助理解公理机制对规划表达能力、推理过程和算法设计的影响，并为构建更可靠的智能体决策系统提供理论基础。",
   "score": 7,
   "tags": [
-    "multi-agent",
-    "evaluation",
-    "llm",
     "reasoning",
-    "security"
+    "agent"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201059+00:00"
+  "updated_at": "2026-12-16T20:04:32.756832+00:00"
 }

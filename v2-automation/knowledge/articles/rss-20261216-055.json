@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-055",
-  "title": "FuseCorrect: Beyond Pointwise Recovery for Layer-Pruned LLMs via Causal Token-Graph Unrolling",
+  "title": "CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19916",
+  "source_url": "https://arxiv.org/abs/2612.23691",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855326+00:00",
-  "collected_at": "2026-12-16T03:35:57.855326+00:00",
-  "summary": "FuseCorrect 面向层剪枝后的 LLM 修复问题，提出不再只做逐点/逐 token 的表示或输出恢复，而是通过 Causal Token-Graph Unrolling 显式建模自回归生成中 token 之间的因果依赖并进行融合校正。该方法旨在恢复被剪枝层造成的结构性能力损失，在压缩模型、降低部署成本的同时更好保持生成质量与推理一致性。",
-  "score": 8,
+  "published_at": "2026-12-16T18:46:58.369543+00:00",
+  "collected_at": "2026-12-16T18:46:58.369543+00:00",
+  "summary": "该工作围绕 CA-VAL，研究语言模型能否为多步推理链中的每一步提供可靠的信用分配/验证信号，即判断哪些中间步骤对最终答案正确或错误负责。其价值在于为过程奖励模型、推理链评估、agent 轨迹优化和测试时搜索提供低成本的自监督/自评估信号，并揭示模型自评在偏差、校准和可靠性上的边界。",
+  "score": 7,
   "tags": [
     "llm",
-    "fine-tuning",
-    "deployment",
-    "reasoning"
+    "reasoning",
+    "evaluation"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201150+00:00"
+  "updated_at": "2026-12-16T20:04:32.756926+00:00"
 }

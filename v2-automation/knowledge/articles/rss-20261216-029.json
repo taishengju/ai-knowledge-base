@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-029",
-  "title": "A Workforce Agent for Labor Market Question and Answering",
+  "title": "Semi-Privileged Critics for Real-World RL",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19497",
+  "source_url": "https://arxiv.org/abs/2612.23433",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855208+00:00",
-  "collected_at": "2026-12-16T03:35:57.855208+00:00",
-  "summary": "该工作提出面向劳动力市场问答的 Workforce Agent，围绕就业、职业、技能与劳动统计等专业信息，构建将自然语言问题转化为智能体检索、推理与回答流程的问答框架。其核心价值是把分散的劳动力市场知识与数据封装为可交互问答能力，降低政策研究、人才市场分析和职业决策中的信息获取与分析门槛。",
+  "published_at": "2026-12-16T18:46:58.369425+00:00",
+  "collected_at": "2026-12-16T18:46:58.369425+00:00",
+  "summary": "该工作围绕现实世界强化学习中的部分可观测、样本效率和训练稳定性问题，提出半特权评论家思路：训练阶段让 critic 利用部分额外或特权信息改进价值估计，而部署时策略仍只依赖真实可观测输入。其价值在于把仿真状态、额外传感或诊断信息转化为更可靠的学习信号，同时不增加线上部署的感知与计算成本，适合机器人和控制等现实 RL 场景。",
   "score": 7,
   "tags": [
     "agent",
-    "rag",
-    "llm",
-    "tool-use"
+    "deployment",
+    "evaluation"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201074+00:00"
+  "updated_at": "2026-12-16T20:04:32.756847+00:00"
 }

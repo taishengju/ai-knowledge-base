@@ -1,22 +1,19 @@
 {
   "id": "rss-20261216-069",
-  "title": "Agentic Continual Pre-training for Data Science Agents",
+  "title": "Certified Wrong: How Knowledge Representation Shapes Cost and Silent Failure Under Drift",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20062",
+  "source_url": "https://arxiv.org/abs/2612.23811",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855400+00:00",
-  "collected_at": "2026-12-16T03:35:57.855400+00:00",
-  "summary": "该工作围绕面向数据科学智能体的智能体式持续预训练，目标是让基础模型在持续预训练阶段学习数据分析、代码执行、工具调用和迭代求解等 agent 工作流能力。其价值在于将能力适配从提示工程或小规模后训练前移到预训练范式，提升数据科学 agent 处理复杂任务时的泛化性、推理与工具协同表现。",
-  "score": 8,
+  "published_at": "2026-12-16T18:46:58.369606+00:00",
+  "collected_at": "2026-12-16T18:46:58.369606+00:00",
+  "summary": "该论文围绕知识表示方式如何影响 AI 系统在漂移条件下的成本与“静默失败”展开，关注即使存在认证或形式化保证，系统仍可能以难以察觉的方式出错。其价值在于将知识表示、运行成本、可靠性评估和部署风险联系起来，为设计更稳健的推理与监测框架提供参考。",
+  "score": 7,
   "tags": [
-    "agent",
-    "llm",
-    "fine-tuning",
-    "tool-use",
-    "code-generation",
+    "evaluation",
+    "deployment",
     "reasoning"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201191+00:00"
+  "updated_at": "2026-12-16T20:04:32.756967+00:00"
 }

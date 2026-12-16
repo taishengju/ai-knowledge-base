@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-049",
-  "title": "Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments",
+  "title": "DraftForge: Dimensioned Engineering Drawings to CadQuery",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19732",
+  "source_url": "https://arxiv.org/abs/2612.23643",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855300+00:00",
-  "collected_at": "2026-12-16T03:35:57.855300+00:00",
-  "summary": "该工作围绕 Yimao 这一面向开放环境长时程任务的目标中心智能体展开，核心是将高层目标持续分解、跟踪并转化为可执行计划，以减少长链路执行中的目标漂移与环境变化带来的失败。其价值在于为构建更稳定、自主的通用智能体提供系统化思路，并对长程规划、工具使用与智能体评测研究具有参考价值。",
+  "published_at": "2026-12-16T18:46:58.369515+00:00",
+  "collected_at": "2026-12-16T18:46:58.369515+00:00",
+  "summary": "DraftForge 关注将带尺寸标注的工程图纸自动转换为 CadQuery 参数化 CAD 代码/模型，核心在于理解二维图纸中的几何、约束和尺寸信息并生成可执行的三维建模脚本。其价值在于打通图纸解析与可编辑 CAD 生成流程，有望降低工程图数字化和模型重建成本，并为视觉理解、代码生成与工具链结合提供应用场景。",
   "score": 7,
   "tags": [
-    "agent",
-    "reasoning",
-    "tool-use"
+    "vision",
+    "code-generation",
+    "tool-use",
+    "reasoning"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201133+00:00"
+  "updated_at": "2026-12-16T20:04:32.756909+00:00"
 }

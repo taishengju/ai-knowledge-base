@@ -1,18 +1,20 @@
 {
   "id": "rss-20261216-026",
-  "title": "Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal",
+  "title": "From expert elicitation to computable scientific context for connected laboratories",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19432",
+  "source_url": "https://arxiv.org/abs/2612.23398",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855194+00:00",
-  "collected_at": "2026-12-16T03:35:57.855194+00:00",
-  "summary": "该研究利用基于大语言模型的文本嵌入表示公共采购中的资格要求，识别看似开放但实际为特定供应商“量身定制”的条款，并将其作为招标前的腐败风险信号。其价值在于把语义表征转化为可扩展的事前合规筛查与审计工具，帮助监管方在采购早期发现排他性和腐败风险。",
+  "published_at": "2026-12-16T18:46:58.369412+00:00",
+  "collected_at": "2026-12-16T18:46:58.369412+00:00",
+  "summary": "该内容围绕如何将专家启发获得的科学知识、实验约束和领域假设转化为机器可计算、可共享的科学上下文，以支撑互联实验室中的自动化推理与协同实验。其价值在于为实验室设备、数据、工作流和 AI 代理提供统一语义基础，提升实验设计、工具调用和跨系统协作的可复用性与可解释性。",
   "score": 7,
   "tags": [
-    "llm",
-    "evaluation"
+    "agent",
+    "tool-use",
+    "reasoning",
+    "deployment"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201065+00:00"
+  "updated_at": "2026-12-16T20:04:32.756838+00:00"
 }

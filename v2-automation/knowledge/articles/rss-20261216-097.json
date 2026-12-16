@@ -1,20 +1,20 @@
 {
   "id": "rss-20261216-097",
-  "title": "Evaluation Framework of Mathematical Reasoning in Vision and Language Models",
+  "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20818",
+  "source_url": "https://arxiv.org/abs/2612.24283",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855527+00:00",
-  "collected_at": "2026-12-16T03:35:57.855527+00:00",
-  "summary": "该工作围绕视觉与语言模型的数学推理评测框架展开，旨在系统化衡量模型在图文数学问题中的理解、推理与解题能力。通过提供统一评测维度和比较基准，它有助于发现多模态模型在视觉信息抽取、符号运算和推理链条上的薄弱点，并为后续模型优化与公平对比提供依据。",
-  "score": 7,
+  "published_at": "2026-12-16T18:46:58.369729+00:00",
+  "collected_at": "2026-12-16T18:46:58.369729+00:00",
+  "summary": "Orderbench 提出一个统一评测基准，用于系统衡量多模态模型、世界模型和具身 AI 在时间顺序理解与因果推理方面的能力。其价值在于把分散在不同任务与系统范式中的顺序推理评估标准化，便于比较模型对事件演化、因果关系和行动后果的建模能力，并推动更可靠的世界模型与具身智能研究。",
+  "score": 8,
   "tags": [
     "evaluation",
     "reasoning",
     "vision",
-    "llm"
+    "agent"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201273+00:00"
+  "updated_at": "2026-12-16T20:04:32.757068+00:00"
 }

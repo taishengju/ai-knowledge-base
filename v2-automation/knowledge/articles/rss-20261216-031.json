@@ -1,19 +1,19 @@
 {
   "id": "rss-20261216-031",
-  "title": "Understanding Complementarity Among Process Reward Models",
+  "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19505",
+  "source_url": "https://arxiv.org/abs/2612.23467",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855217+00:00",
-  "collected_at": "2026-12-16T03:35:57.855217+00:00",
-  "summary": "该研究围绕过程奖励模型（PRM）之间的互补性展开，分析不同 PRM 在评估推理链、识别步骤错误或指导搜索/验证时可能提供的差异化信号。其核心价值在于为组合或选择 PRM、提升 LLM 复杂推理中的过程监督与测试时计算可靠性提供依据。",
+  "published_at": "2026-12-16T18:46:58.369434+00:00",
+  "collected_at": "2026-12-16T18:46:58.369434+00:00",
+  "summary": "FalseLead 关注 AI 自我改进过程中由错误线索和不可靠研究记录导致的迭代污染问题，通过审计自主研究过程产生的记录来识别误导性证据、失败轨迹或不可复现结论。其价值在于为 agent 驱动的自动研究与递归式自我改进提供可靠性评估和治理机制，提升改进链路的可验证性与安全性。",
   "score": 7,
   "tags": [
-    "llm",
-    "reasoning",
-    "evaluation"
+    "agent",
+    "evaluation",
+    "reasoning"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201080+00:00"
+  "updated_at": "2026-12-16T20:04:32.756856+00:00"
 }

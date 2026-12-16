@@ -1,20 +1,18 @@
 {
   "id": "rss-20261216-030",
-  "title": "Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness",
+  "title": "MANTA: Medical Answers, Natively from Text And images",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19499",
+  "source_url": "https://arxiv.org/abs/2612.23439",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855213+00:00",
-  "collected_at": "2026-12-16T03:35:57.855213+00:00",
-  "summary": "该工作关注 LLM Agent 中上下文管理被前缀缓存/KV cache 复用策略牵制的问题，提出通过重新定义上下文进入模型的‘portal’抽象，将缓存感知从 agent 逻辑中剥离。其价值在于让上下文压缩、重排、分支或动态更新不再受固定前缀约束，同时保留推理服务的缓存效率，降低长程 agent 框架的设计复杂度并改善部署成本与延迟。",
-  "score": 7,
+  "published_at": "2026-12-16T18:46:58.369430+00:00",
+  "collected_at": "2026-12-16T18:46:58.369430+00:00",
+  "summary": "该内容介绍 MANTA，一种面向医疗问答的多模态方法，强调原生结合文本与图像信息来生成医学答案。其价值在于将医学场景中的视觉材料与语言问题统一建模，提升多模态医疗问答对复杂医学上下文的覆盖能力；但当前仅提供标题，缺少方法、实验和结果细节。",
+  "score": 6,
   "tags": [
-    "agent",
     "llm",
-    "prompt-engineering",
-    "deployment"
+    "vision"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201077+00:00"
+  "updated_at": "2026-12-16T20:04:32.756850+00:00"
 }

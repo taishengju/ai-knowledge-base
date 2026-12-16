@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-089",
-  "title": "Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?",
+  "title": "Complete Conflict-Based Search for Multi-Agent Path Finding",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20577",
+  "source_url": "https://arxiv.org/abs/2612.24166",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855489+00:00",
-  "collected_at": "2026-12-16T03:35:57.855489+00:00",
-  "summary": "该研究聚焦多智能体辩论与多数投票在缺乏外部验证时的表现差异，分析“无验证共识”何时以及为何能超过简单投票聚合。其价值在于为 LLM 多智能体推理系统选择辩论、投票和验证机制提供依据，并揭示共识机制的适用边界与潜在失效风险。",
-  "score": 7,
+  "published_at": "2026-12-16T18:46:58.369694+00:00",
+  "collected_at": "2026-12-16T18:46:58.369694+00:00",
+  "summary": "该内容围绕多智能体路径规划（MAPF）中的完备冲突搜索方法，重点在于通过高层冲突约束树与低层单智能体路径搜索系统消解 agent 间路径冲突，并给出或分析算法完备性条件。其价值在于为仓储机器人、集群调度等场景提供可证明的无冲突协同规划框架，也是理解和改进 CBS 类最优 MAPF 算法的重要理论基础。",
+  "score": 8,
   "tags": [
     "multi-agent",
-    "reasoning",
-    "evaluation",
-    "llm"
+    "agent",
+    "reasoning"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201250+00:00"
+  "updated_at": "2026-12-16T20:04:32.757043+00:00"
 }

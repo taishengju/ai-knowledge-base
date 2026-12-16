@@ -1,22 +1,21 @@
 {
   "id": "rss-20261216-007",
-  "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+  "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19067",
+  "source_url": "https://arxiv.org/abs/2612.22966",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855105+00:00",
-  "collected_at": "2026-12-16T03:35:57.855105+00:00",
-  "summary": "CloudGym 聚焦一个面向共享云基础设施管理的 AI agent 评测环境或基准，考察代理在动态资源、工具/API 调用、运维决策和共享状态冲突中的表现。其价值在于把 agent 评估从孤立任务推进到更接近真实云运维的复杂、持续交互场景，为比较不同代理架构并揭示可靠性、协作与安全风险提供可复现平台。",
-  "score": 7,
+  "published_at": "2026-12-16T18:46:58.369299+00:00",
+  "collected_at": "2026-12-16T18:46:58.369299+00:00",
+  "summary": "该工作提出一个由 LLM 驱动、证据约束的多智能体框架，用于机械设计中的方案生成、证据绑定与可审计决策，并通过闭环的设计-分析验证迭代检查设计是否满足工程约束。其核心价值在于把生成式推理与工程分析验证流程结合，降低幻觉和不可追溯风险，提升复杂设计任务的可靠性、可复现性与工程可落地性。",
+  "score": 8,
   "tags": [
-    "agent",
-    "evaluation",
-    "deployment",
-    "tool-use",
+    "llm",
     "multi-agent",
-    "reasoning"
+    "reasoning",
+    "tool-use",
+    "evaluation"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.200998+00:00"
+  "updated_at": "2026-12-16T20:04:32.756765+00:00"
 }

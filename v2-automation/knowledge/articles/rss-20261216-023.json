@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-023",
-  "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+  "title": "Where Coders Disagree: Locating the Active--Constructive Boundary in the Requested Cognitive Demand of AI Writing Feedback",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19412",
+  "source_url": "https://arxiv.org/abs/2612.23360",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855180+00:00",
-  "collected_at": "2026-12-16T03:35:57.855180+00:00",
-  "summary": "该论文研究多领域推测解码中多个专用 drafter 的整合问题，目标是在不同任务域上保持较高的草稿接受率和解码加速，同时减少维护与部署多个草稿模型的开销。其核心价值在于将领域适配的草稿能力 consolidating 到更统一的推理加速框架中，为 LLM 高效部署提供可扩展方案。",
-  "score": 8,
+  "published_at": "2026-12-16T18:46:58.369399+00:00",
+  "collected_at": "2026-12-16T18:46:58.369399+00:00",
+  "summary": "该研究聚焦 AI 写作反馈请求中的认知需求标注，分析人工编码者在 active 与 constructive 认知参与层级边界上的分歧，以定位分类标准最模糊的区域。其价值在于为教育场景下 LLM 反馈质量评估、提示/反馈设计和认知参与层级标注提供更细粒度的判据。",
+  "score": 7,
   "tags": [
     "llm",
-    "deployment",
-    "fine-tuning"
+    "evaluation",
+    "prompt-engineering",
+    "reasoning"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201056+00:00"
+  "updated_at": "2026-12-16T20:04:32.756829+00:00"
 }

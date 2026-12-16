@@ -1,19 +1,19 @@
 {
   "id": "rss-20261216-064",
-  "title": "Navigating the Tropics with a Certificate: Sustainable-Rate Shields for Max-Plus Reinforcement Learning",
+  "title": "FIELD: A Prospective Cross-Sport Benchmark for Language-Model Forecasting and Information Use",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19992",
+  "source_url": "https://arxiv.org/abs/2612.23783",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855378+00:00",
-  "collected_at": "2026-12-16T03:35:57.855378+00:00",
-  "summary": "该论文围绕 Max-Plus/热带代数框架下的强化学习，提出带形式化证书的 sustainable-rate shields，用于在学习或规划过程中约束策略并证明可持续速率、长期性能或安全性质。其价值在于把运行时屏蔽机制与可验证证书结合，为最大加动态规划、离散事件系统或调度类 RL 问题提供更可靠的安全与性能保证。",
-  "score": 7,
+  "published_at": "2026-12-16T18:46:58.369583+00:00",
+  "collected_at": "2026-12-16T18:46:58.369583+00:00",
+  "summary": "FIELD 提出一个前瞻性的跨体育项目基准，用于评估语言模型在真实未来赛事中的预测能力以及信息使用能力。其价值在于通过前瞻式设置降低数据泄漏和后见之明偏差，并在多个运动场景中检验模型的泛化、推理、信息整合与预测校准。",
+  "score": 8,
   "tags": [
-    "agent",
-    "reasoning",
-    "security"
+    "llm",
+    "evaluation",
+    "reasoning"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201177+00:00"
+  "updated_at": "2026-12-16T20:04:32.756952+00:00"
 }

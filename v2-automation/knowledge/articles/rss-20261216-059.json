@@ -1,19 +1,21 @@
 {
   "id": "rss-20261216-059",
-  "title": "ToolRoute: QoS-Aware Context Routing for Agent-as-a-Service Runtimes",
+  "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19969",
+  "source_url": "https://arxiv.org/abs/2612.23709",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855356+00:00",
-  "collected_at": "2026-12-16T03:35:57.855356+00:00",
-  "summary": "ToolRoute 面向 Agent-as-a-Service 运行时，提出 QoS 感知的上下文路由机制，根据延迟、成本、可靠性或 SLA 等约束，将智能体上下文与工具调用请求分配到合适的执行路径或服务实例。其价值在于把工具调用与上下文管理从静态编排转为运行时可调度优化，从而提升服务化智能体的资源利用率、响应稳定性和部署可控性。",
+  "published_at": "2026-12-16T18:46:58.369561+00:00",
+  "collected_at": "2026-12-16T18:46:58.369561+00:00",
+  "summary": "该工作提出 FormalEcon，一个面向经济理论形式化验证与问题求解的多智能体系统，旨在通过智能体协作将经济模型、定理或证明过程转化为可检验的形式化推理。其价值在于把 LLM/智能体编排与形式化方法结合，提升经济理论推导的可靠性、可复核性和自动化程度。",
   "score": 7,
   "tags": [
-    "agent",
+    "multi-agent",
+    "reasoning",
     "tool-use",
-    "deployment"
+    "evaluation",
+    "llm"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201163+00:00"
+  "updated_at": "2026-12-16T20:04:32.756937+00:00"
 }

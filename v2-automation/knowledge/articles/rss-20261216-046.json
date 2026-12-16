@@ -1,19 +1,21 @@
 {
   "id": "rss-20261216-046",
-  "title": "Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits",
+  "title": "SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19725",
+  "source_url": "https://arxiv.org/abs/2612.23635",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855286+00:00",
-  "collected_at": "2026-12-16T03:35:57.855286+00:00",
-  "summary": "该研究围绕边缘 LLM 推理中的动态模型放置，分析如何根据设备算力、内存、网络与负载变化在边缘/云侧或不同节点间调整模型部署，以降低延迟并提升资源利用率。其价值在于量化动态放置带来的性能收益，同时界定模型规模、带宽、迁移开销和服务质量约束下的适用边界，为边缘 LLM 部署与调度提供工程依据。",
+  "published_at": "2026-12-16T18:46:58.369502+00:00",
+  "collected_at": "2026-12-16T18:46:58.369502+00:00",
+  "summary": "该工作提出 SkillSkepticBench，通过反事实配对样本审计 LLM/Agent 在技能调用中的适用性与前置条件门控能力，检验模型能否区分何时该调用技能、何时因条件不满足而应拒绝调用。其价值在于把技能误用、过度触发和前置条件推理问题转化为可量化基准，为提升 agent 工具使用的可靠性提供诊断依据。",
   "score": 7,
   "tags": [
-    "llm",
-    "deployment",
-    "evaluation"
+    "agent",
+    "tool-use",
+    "evaluation",
+    "reasoning",
+    "llm"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201124+00:00"
+  "updated_at": "2026-12-16T20:04:32.756900+00:00"
 }

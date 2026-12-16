@@ -1,20 +1,18 @@
 {
   "id": "rss-20261216-017",
-  "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+  "title": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19310",
+  "source_url": "https://arxiv.org/abs/2612.23208",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855153+00:00",
-  "collected_at": "2026-12-16T03:35:57.855153+00:00",
-  "summary": "该内容聚焦分析型智能体的可靠性，强调通过一跳检索限制上下文获取复杂度、以确定性计算替代模型自由推算，并维护单一事实来源来降低数据不一致与幻觉风险。其价值在于为数据问答、指标计算和报表生成类代理提供更可复现、可审计、易维护的架构原则。",
+  "published_at": "2026-12-16T18:46:58.369372+00:00",
+  "collected_at": "2026-12-16T18:46:58.369372+00:00",
+  "summary": "该研究关注压缩树集成在回顾性欺诈审查中的评估问题，指出仅依赖全局保真度会掩盖模型压缩对人工复核队列排序和队列变动（queue churn）的影响。其价值在于把评估从整体预测一致性推进到业务决策层面的队列稳定性与风险覆盖，提醒部署压缩模型时需采用更贴近实际审查流程的指标。这对风控场景中模型压缩后的上线验证、回溯审计和人工复核资源分配具有实践意义。",
   "score": 7,
   "tags": [
-    "agent",
-    "rag",
-    "llm",
-    "tool-use"
+    "evaluation",
+    "deployment"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201039+00:00"
+  "updated_at": "2026-12-16T20:04:32.756803+00:00"
 }

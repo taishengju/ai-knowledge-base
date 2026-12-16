@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-073",
-  "title": "Xatu: Robust One-Turn Search and Two-Scale Adaptation for Best-of-Three Pok\\'emon VGC",
+  "title": "MDTBench: Benchmarking Large Vision-Language Models for Multidisciplinary Team Decision-Making Capabilities",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20094",
+  "source_url": "https://arxiv.org/abs/2612.23860",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855418+00:00",
-  "collected_at": "2026-12-16T03:35:57.855418+00:00",
-  "summary": "论文提出 Xatu，将鲁棒的单回合搜索与双尺度适应结合，用于 Best-of-Three Pokémon VGC 中的对抗决策与赛制内策略调整。其价值在于为处理随机性、不完全信息和对手策略变化提供方法框架，并可作为竞技游戏智能体与序贯决策研究的参考。",
+  "published_at": "2026-12-16T18:46:58.369624+00:00",
+  "collected_at": "2026-12-16T18:46:58.369624+00:00",
+  "summary": "MDTBench 提出面向大型视觉语言模型的多学科团队（MDT）决策能力评测基准，用于衡量模型在复杂多模态场景下的跨专科理解、推理与决策表现。其价值在于填补现有 LVLM 评测偏重通用视觉问答或单任务准确率的不足，为医疗等多学科协作决策场景中的模型可靠性和后续改进提供可复现的评估框架。",
   "score": 7,
   "tags": [
-    "agent",
+    "evaluation",
+    "vision",
     "reasoning",
-    "multi-agent"
+    "llm"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201203+00:00"
+  "updated_at": "2026-12-16T20:04:32.756978+00:00"
 }

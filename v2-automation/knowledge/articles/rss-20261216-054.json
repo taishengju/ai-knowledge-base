@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-054",
-  "title": "AI Agent Governance with Formal Verification",
+  "title": "SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19882",
+  "source_url": "https://arxiv.org/abs/2612.23690",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855322+00:00",
-  "collected_at": "2026-12-16T03:35:57.855322+00:00",
-  "summary": "该内容围绕将形式化验证引入 AI Agent 治理，关注如何以可证明的规约、约束或验证机制界定自治代理的行为边界，并提升安全性、合规性与可控性。其价值在于把传统依赖提示词或经验评估的 agent 控制方式推进到更严格的可验证保证，适用于高风险部署和多步骤自主决策场景。",
+  "published_at": "2026-12-16T18:46:58.369538+00:00",
+  "collected_at": "2026-12-16T18:46:58.369538+00:00",
+  "summary": "该工作提出 SECI 基准，用于评估脑信号条件下的视频理解与重建模型对社会事件信息的保真程度，关注角色、互动、事件进程等高层语义是否被正确恢复，而不只是像素或通用视觉相似度。其价值在于为神经解码、多模态视频生成/重建和社会事件理解提供可比较的评测框架，推动模型从视觉逼真走向事件语义可信。",
   "score": 7,
   "tags": [
-    "agent",
-    "security",
     "evaluation",
+    "vision",
     "reasoning"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201148+00:00"
+  "updated_at": "2026-12-16T20:04:32.756923+00:00"
 }

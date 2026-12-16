@@ -1,19 +1,17 @@
 {
   "id": "rss-20261216-038",
-  "title": "A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning",
+  "title": "Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19580",
+  "source_url": "https://arxiv.org/abs/2612.23560",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855250+00:00",
-  "collected_at": "2026-12-16T03:35:57.855250+00:00",
-  "summary": "该工作提出一种约束感知的决策框架，用于在算力、内存、时延或能耗等资源限制下选择和优化小语言模型（SLM）的微调策略。其价值在于把微调配置从经验试错转化为可依据约束进行权衡的决策过程，有助于降低微调成本并提升在受限环境中的可部署性。",
+  "published_at": "2026-12-16T18:46:58.369466+00:00",
+  "collected_at": "2026-12-16T18:46:58.369466+00:00",
+  "summary": "该研究训练物理信息神经网络（PINNs）来建模一维平板反应堆瞬态过程中的中子通量演化，将中子扩散/输运相关物理约束嵌入神经网络训练。其价值在于探索用物理约束代理模型补充传统数值求解，为反应堆瞬态模拟、核工程安全分析和科学机器学习提供高效且可验证的建模路径。",
   "score": 7,
   "tags": [
-    "fine-tuning",
-    "llm",
-    "deployment"
+    "evaluation"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201101+00:00"
+  "updated_at": "2026-12-16T20:04:32.756877+00:00"
 }

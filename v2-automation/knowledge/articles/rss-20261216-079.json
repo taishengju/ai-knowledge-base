@@ -1,20 +1,21 @@
 {
   "id": "rss-20261216-079",
-  "title": "When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal",
+  "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20191",
+  "source_url": "https://arxiv.org/abs/2612.23954",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855446+00:00",
-  "collected_at": "2026-12-16T03:35:57.855446+00:00",
-  "summary": "该 arXiv 工作围绕 AI agent 在收到停止指令或权限撤回后究竟哪些行为会真正终止展开，介绍 HaltBench 作为系统化评测停止机制与权限撤销效果的基准。其价值在于把智能体可控性、安全边界和工具/行动权限治理转化为可测量问题，为更可靠地部署 agent 提供实证依据。",
+  "published_at": "2026-12-16T18:46:58.369651+00:00",
+  "collected_at": "2026-12-16T18:46:58.369651+00:00",
+  "summary": "FoamRSI 提出面向 OpenFOAM 的智能体化 CFD 仿真框架，通过“双层 harness 演化”自动改进智能体的工具调用、工作流编排与反馈修正能力。其核心价值在于把 AI 智能体的规划、配置生成和错误诊断引入复杂的科学工程仿真流程，以提升 OpenFOAM 自动化设置、运行与验证的可靠性，降低 CFD 仿真门槛。",
   "score": 8,
   "tags": [
     "agent",
-    "evaluation",
-    "security",
-    "tool-use"
+    "tool-use",
+    "reasoning",
+    "code-generation",
+    "evaluation"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201220+00:00"
+  "updated_at": "2026-12-16T20:04:32.756998+00:00"
 }

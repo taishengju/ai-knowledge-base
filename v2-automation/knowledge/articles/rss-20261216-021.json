@@ -1,17 +1,22 @@
 {
   "id": "rss-20261216-021",
-  "title": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+  "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19407",
+  "source_url": "https://arxiv.org/abs/2612.23324",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855171+00:00",
-  "collected_at": "2026-12-16T03:35:57.855171+00:00",
-  "summary": "该工作围绕冻结表示中的冗余诊断方法展开，通过预注册、跨领域评估系统比较不同诊断何时会给出一致结论，并识别出一个共享失败模式。其价值在于为表示质量评估、特征冗余分析和下游模型可靠性研究提供更严谨的基准，也提醒研究者不能把不同诊断结果简单视为相互验证。",
+  "published_at": "2026-12-16T18:46:58.369389+00:00",
+  "collected_at": "2026-12-16T18:46:58.369389+00:00",
+  "summary": "该工作面向实时 agent-to-agent 对话流量，提出基于安全性的 guard models 与多标签基准，用于识别和分类多代理交互中的风险行为。其价值在于为代理式对话的安全监控、评估和防护提供可量化测试床，有助于推动多代理系统从能力演示走向可控部署。",
   "score": 7,
   "tags": [
-    "evaluation"
+    "agent",
+    "multi-agent",
+    "llm",
+    "security",
+    "evaluation",
+    "deployment"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201050+00:00"
+  "updated_at": "2026-12-16T20:04:32.756820+00:00"
 }

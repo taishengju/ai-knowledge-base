@@ -1,21 +1,18 @@
 {
   "id": "rss-20261216-057",
-  "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+  "title": "R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19947",
+  "source_url": "https://arxiv.org/abs/2612.23698",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855347+00:00",
-  "collected_at": "2026-12-16T03:35:57.855347+00:00",
-  "summary": "该工作围绕视觉-语言-动作（VLA）策略中的“何时停止”问题，提出风险受控的内部停止机制，使策略能在执行或推理过程中依据风险信号自主终止，而非依赖固定外部规则。其价值在于为具身智能和机器人策略提供可调的安全边界，减少过度执行、不安全动作和无效计算，提升实际部署可靠性。",
-  "score": 8,
+  "published_at": "2026-12-16T18:46:58.369552+00:00",
+  "collected_at": "2026-12-16T18:46:58.369552+00:00",
+  "summary": "R2E 围绕反应机理落地，将酶催化所需的残基、几何与化学约束形式化为催化规格，用于指导全原子酶协同设计。其核心价值是把反应功能约束引入结构生成与评估流程，使 AI 设计的酶不仅满足结构合理性，还更贴近真实催化机制并可被系统验证。",
+  "score": 7,
   "tags": [
-    "agent",
-    "vision",
     "reasoning",
-    "security",
-    "deployment"
+    "evaluation"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201157+00:00"
+  "updated_at": "2026-12-16T20:04:32.756932+00:00"
 }

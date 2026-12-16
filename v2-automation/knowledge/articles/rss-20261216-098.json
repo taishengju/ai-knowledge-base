@@ -1,20 +1,17 @@
 {
   "id": "rss-20261216-098",
-  "title": "CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent",
+  "title": "Stochastic Boolean Satisfiability with Signed Weights",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20859",
+  "source_url": "https://arxiv.org/abs/2612.24284",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855532+00:00",
-  "collected_at": "2026-12-16T03:35:57.855532+00:00",
-  "summary": "该论文提出 CogSpace，一种通过解耦认知智能体增强多模态大语言模型（MLLM）空间智能的框架，将空间感知、关系推理与认知决策流程拆分，以缓解端到端模型在复杂空间理解上的瓶颈。其价值在于把 agent 化认知架构引入视觉-语言空间推理，为场景理解、具身任务和 MLLM 推理能力增强提供可复用思路。",
+  "published_at": "2026-12-16T18:46:58.369733+00:00",
+  "collected_at": "2026-12-16T18:46:58.369733+00:00",
+  "summary": "该论文围绕带符号权重的随机布尔可满足性问题，扩展传统 SSAT/SAT 框架以刻画随机性、正负权重约束以及收益/惩罚式目标，并研究相应的判定或求解语义。其价值在于为不确定环境下的组合优化、概率推理和决策建模提供更具表达力的形式化工具，对 AI 推理与验证类任务有参考意义。",
   "score": 7,
   "tags": [
-    "agent",
-    "llm",
-    "reasoning",
-    "vision"
+    "reasoning"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201276+00:00"
+  "updated_at": "2026-12-16T20:04:32.757070+00:00"
 }

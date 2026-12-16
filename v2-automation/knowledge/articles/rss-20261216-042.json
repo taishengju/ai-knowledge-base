@@ -1,19 +1,18 @@
 {
   "id": "rss-20261216-042",
-  "title": "Narratives as Guidance Paths: Interest Elicitation for Proactive Recommendation",
+  "title": "On-premises machine translation of Japanese medical lecture slides into English: a blinded comparison with cloud-based services and human translation",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19667",
+  "source_url": "https://arxiv.org/abs/2612.23587",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855268+00:00",
-  "collected_at": "2026-12-16T03:35:57.855268+00:00",
-  "summary": "该论文探讨将叙事结构作为引导路径，用于主动推荐中的兴趣获取，通过更自然、连续的方式发现用户偏好并规划后续推荐。核心价值在于把推荐从被动匹配历史行为转向主动、可解释的兴趣探索，适合对话式推荐、智能代理和个性化交互场景。",
+  "published_at": "2026-12-16T18:46:58.369484+00:00",
+  "collected_at": "2026-12-16T18:46:58.369484+00:00",
+  "summary": "该研究评估将日语医学讲座幻灯片翻译为英语的本地部署机器翻译方案，并通过盲法评测与云端翻译服务及人工翻译进行质量对比。重点价值在于验证专业医学教育场景下本地化部署的可行性，同时揭示翻译质量、数据可控性与云服务/人工翻译之间的权衡。",
   "score": 7,
   "tags": [
-    "agent",
-    "llm",
-    "reasoning"
+    "evaluation",
+    "deployment"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201112+00:00"
+  "updated_at": "2026-12-16T20:04:32.756888+00:00"
 }

@@ -1,19 +1,18 @@
 {
   "id": "rss-20261216-080",
-  "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training",
+  "title": "Still a Gold Mine: Algorithm-Engineering Case Studies and Open Questions in Computational Statistics",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20208",
+  "source_url": "https://arxiv.org/abs/2612.23956",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855450+00:00",
-  "collected_at": "2026-12-16T03:35:57.855450+00:00",
-  "summary": "该 arXiv 论文围绕 OpenAI 针对前沿 AI 训练提出的 safety case 进行批判性评估，审视其安全论证、风险假设与证据链是否足以支撑继续扩展训练，并关注安全目标是否停留在愿景层面。其价值在于为前沿模型训练的安全治理、风险评价和外部审查提供系统化视角，帮助研究者和政策制定者识别论证中的缺口。",
+  "published_at": "2026-12-16T18:46:58.369656+00:00",
+  "collected_at": "2026-12-16T18:46:58.369656+00:00",
+  "summary": "该内容聚焦计算统计中的算法工程，借由案例研究讨论统计方法从理论算法到高效可靠实现之间的工程问题，并梳理该领域仍存在的开放问题。其价值在于揭示计算统计作为“金矿”的持续研究潜力，为算法设计、性能评估和后续研究提供实践参考与问题地图。",
   "score": 7,
   "tags": [
     "evaluation",
-    "security",
-    "llm"
+    "reasoning"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201223+00:00"
+  "updated_at": "2026-12-16T20:04:32.757001+00:00"
 }

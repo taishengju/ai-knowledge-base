@@ -1,22 +1,18 @@
 {
   "id": "rss-20261216-075",
-  "title": "CARTA: Composing and Preserving Relational Structure for Deep-Search Training",
+  "title": "A mathematical framework to evaluate Artificial Intelligence in science",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20124",
+  "source_url": "https://arxiv.org/abs/2612.23914",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855428+00:00",
-  "collected_at": "2026-12-16T03:35:57.855428+00:00",
-  "summary": "CARTA 面向 deep-search 训练，核心是在组合多步搜索轨迹、证据链或训练样本时显式保留查询、文档、工具调用与推理步骤之间的关系结构，避免数据构造过程破坏关键依赖。其价值在于为 LLM 搜索型 agent 提供更结构化的训练信号，提升长程检索、证据整合与复杂推理能力。",
+  "published_at": "2026-12-16T18:46:58.369633+00:00",
+  "collected_at": "2026-12-16T18:46:58.369633+00:00",
+  "summary": "该工作提出一个数学化框架，用于形式化刻画和评估 AI 在科学研究与科学发现任务中的表现、贡献及边界。其价值在于为不同 AI 系统的比较、评价指标设计和科学场景下的可靠性分析提供统一、可量化的理论基础，减少仅凭经验或个案展示判断 AI 科学贡献的随意性。",
   "score": 7,
   "tags": [
-    "agent",
-    "rag",
-    "llm",
-    "fine-tuning",
-    "tool-use",
+    "evaluation",
     "reasoning"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201208+00:00"
+  "updated_at": "2026-12-16T20:04:32.756986+00:00"
 }

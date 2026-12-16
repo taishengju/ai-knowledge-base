@@ -1,19 +1,22 @@
 {
   "id": "rss-20261216-028",
-  "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+  "title": "Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19471",
+  "source_url": "https://arxiv.org/abs/2612.23428",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855203+00:00",
-  "collected_at": "2026-12-16T03:35:57.855203+00:00",
-  "summary": "该研究围绕边缘数字孪生状态过期时，已进入执行流程的 LLM 请求是否需要迁移、重试或中止等救援处理展开，并用 commitment tail 描述在途请求形成的尾部承诺与调度负担。其价值在于把 LLM 推理服务、边缘状态一致性和数字孪生驱动调度结合起来，为降低尾延迟、提升资源利用率并避免陈旧状态导致的错误决策提供分析框架。",
+  "published_at": "2026-12-16T18:46:58.369421+00:00",
+  "collected_at": "2026-12-16T18:46:58.369421+00:00",
+  "summary": "该论文关注利用 Agentic AI 将真实世界证据引入临床试验入排标准优化，通过智能体进行证据检索、推理和方案评估，辅助设计更可招募且更具代表性的试验。其价值在于把临床可行性分析自动化，减少人工迭代成本，并可能提升患者匹配、招募效率和试验成功率。",
   "score": 7,
   "tags": [
+    "agent",
     "llm",
-    "deployment",
+    "reasoning",
+    "tool-use",
+    "rag",
     "evaluation"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201071+00:00"
+  "updated_at": "2026-12-16T20:04:32.756844+00:00"
 }

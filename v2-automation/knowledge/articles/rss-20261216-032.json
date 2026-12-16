@@ -1,21 +1,18 @@
 {
   "id": "rss-20261216-032",
-  "title": "Auditable vision language model consensus for citywide property condition monitoring",
+  "title": "QIFSXAI-CGM: Reliability-Aware Quantum-Inspired Feature Selection for Glucose Estimation and Glycemic State Classification from Multimodal Wearable Signals",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19513",
+  "source_url": "https://arxiv.org/abs/2612.23494",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855223+00:00",
-  "collected_at": "2026-12-16T03:35:57.855223+00:00",
-  "summary": "该工作围绕可审计的视觉语言模型共识机制，面向城市范围物业/建筑状况监测，利用视觉-语言推理对图像证据中的损坏、维护需求或环境状态形成一致性判断。其价值在于通过共识与审计轨迹降低单模型误判和主观性，为大规模城市巡检、资产管理和公共部门决策提供更可追溯的自动化评估。",
-  "score": 8,
+  "published_at": "2026-12-16T18:46:58.369439+00:00",
+  "collected_at": "2026-12-16T18:46:58.369439+00:00",
+  "summary": "该研究提出 QIFSXAI-CGM，一种面向连续血糖监测的可靠性感知、量子启发特征选择框架，用于从多模态可穿戴信号中进行血糖估计和血糖状态分类。其核心价值是通过可靠特征筛选与 XAI 可解释性提升高维生理信号建模的鲁棒性、可信度和应用可解释性，为可穿戴健康监测中的血糖管理提供方法支撑。",
+  "score": 7,
   "tags": [
-    "vision",
-    "llm",
-    "multi-agent",
     "evaluation",
     "deployment"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201083+00:00"
+  "updated_at": "2026-12-16T20:04:32.756859+00:00"
 }

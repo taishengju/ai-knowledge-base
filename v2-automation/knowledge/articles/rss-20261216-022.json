@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-022",
-  "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+  "title": "Seeing Between the Lines: Measuring Visual Similarity from Text Alone",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19411",
+  "source_url": "https://arxiv.org/abs/2612.23330",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855175+00:00",
-  "collected_at": "2026-12-16T03:35:57.855175+00:00",
-  "summary": "该研究将视角从 RL 后训练的奖励曲线扩展到系统成本，围绕训练过程中的算力、时间和基础设施资源开销进行 profiling，并构建预测这些成本的方法。核心价值是把后训练的可扩展性和资源效率纳入评估，为训练预算、调度和规模化实践提供量化依据。",
+  "published_at": "2026-12-16T18:46:58.369394+00:00",
+  "collected_at": "2026-12-16T18:46:58.369394+00:00",
+  "summary": "该论文探讨如何仅依赖文本信息（如图像描述、文本嵌入或语言模型表示）来估计图像之间的视觉相似度，检验文本中隐含的视觉结构能否替代或补充视觉特征。其价值在于为跨模态检索、图像描述评估和视觉相似性基准提供低成本、可解释的测量思路，并揭示语言模型对视觉关系的理解边界。",
   "score": 7,
   "tags": [
-    "llm",
-    "fine-tuning",
+    "vision",
     "evaluation",
-    "deployment"
+    "llm"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201053+00:00"
+  "updated_at": "2026-12-16T20:04:32.756826+00:00"
 }

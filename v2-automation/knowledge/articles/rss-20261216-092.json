@@ -1,20 +1,18 @@
 {
   "id": "rss-20261216-092",
-  "title": "SSGM: A Framework and Evaluation Protocol for Governed Memory in Agentic AI Systems",
+  "title": "SPOT: Spotting Product incOnsistencies Through Multimodal Representation Learning",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20681",
+  "source_url": "https://arxiv.org/abs/2612.24215",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855506+00:00",
-  "collected_at": "2026-12-16T03:35:57.855506+00:00",
-  "summary": "该论文提出 SSGM 框架与配套评估协议，面向 Agentic AI 系统中的记忆治理问题，旨在规范记忆的写入、访问、保留与使用，并评估其安全性、可控性与一致性。其价值在于为长期运行智能体的记忆管理提供可复现的评测方法，帮助研究者和工程团队在部署具备持久记忆的代理系统时降低泄露、污染和失控风险。",
+  "published_at": "2026-12-16T18:46:58.369707+00:00",
+  "collected_at": "2026-12-16T18:46:58.369707+00:00",
+  "summary": "SPOT 面向电商或产品目录中的信息不一致问题，利用多模态表示学习融合商品文本、图像等信号，学习可比较的联合表征，以识别标题、描述、属性与视觉内容之间的冲突。其价值在于自动化提升商品数据质量、降低误导性商品条目，并为搜索推荐、内容审核和用户体验优化提供基础能力。",
   "score": 7,
   "tags": [
-    "agent",
-    "evaluation",
-    "security",
-    "deployment"
+    "vision",
+    "evaluation"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201258+00:00"
+  "updated_at": "2026-12-16T20:04:32.757052+00:00"
 }

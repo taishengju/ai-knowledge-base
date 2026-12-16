@@ -1,20 +1,18 @@
 {
   "id": "rss-20261216-020",
-  "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+  "title": "Forecasting AI Adoption Across U.S. States",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19399",
+  "source_url": "https://arxiv.org/abs/2612.23309",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855166+00:00",
-  "collected_at": "2026-12-16T03:35:57.855166+00:00",
-  "summary": "ExTENDS 面向异步患者护理场景，提出让临床或领域专家无需深度 AI 工程能力即可构建个性化 AI 代理，将专业规范、工作流偏好和患者沟通需求转化为可配置的代理行为。其核心价值在于降低医疗 AI 代理的定制门槛，提升患者消息处理、分诊或随访响应的效率与一致性，并增强实际落地中的可控性和适配性。",
-  "score": 7,
+  "published_at": "2026-12-16T18:46:58.369385+00:00",
+  "collected_at": "2026-12-16T18:46:58.369385+00:00",
+  "summary": "该内容围绕美国各州 AI 采用趋势的预测，预计使用州级指标、历史扩散数据与预测建模来刻画不同地区 AI 落地速度、成熟度和未来需求。其价值在于为政策制定、产业资源配置和企业市场部署提供区域化量化参考，并可作为评估区域 AI 部署差异与采用趋势的研究基础。",
+  "score": 6,
   "tags": [
-    "agent",
-    "llm",
-    "prompt-engineering",
-    "deployment"
+    "deployment",
+    "evaluation"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201047+00:00"
+  "updated_at": "2026-12-16T20:04:32.756814+00:00"
 }

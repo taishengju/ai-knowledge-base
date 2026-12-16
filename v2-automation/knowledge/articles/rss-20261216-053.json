@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-053",
-  "title": "When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE",
+  "title": "PaRD-Act: Persona-as-Rationale Distillation for Activity-Chain Generation",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19754",
+  "source_url": "https://arxiv.org/abs/2612.23686",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855318+00:00",
-  "collected_at": "2026-12-16T03:35:57.855318+00:00",
-  "summary": "该工作研究混合 block-diffusion MoE 中自投机解码与条件递归的推理加速效果，指出 step-level 的局部收益在实际 serving 中可能消失或无法转化为端到端吞吐/延迟优势。其价值在于强调解码算法优化必须结合服务系统约束评估，为 MoE/扩散式生成模型的部署和评测提供边界条件。",
+  "published_at": "2026-12-16T18:46:58.369534+00:00",
+  "collected_at": "2026-12-16T18:46:58.369534+00:00",
+  "summary": "PaRD-Act 围绕“以人物画像作为推理依据的蒸馏”来生成活动链，将 persona 作为解释或约束活动序列的中间 rationale，并蒸馏到生成模型中。其价值在于提升活动链生成的个性化、一致性和可解释性，并有望减少对大模型显式推理或人工理由标注的依赖。",
   "score": 7,
   "tags": [
     "llm",
-    "deployment",
-    "evaluation"
+    "reasoning",
+    "fine-tuning",
+    "agent"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201145+00:00"
+  "updated_at": "2026-12-16T20:04:32.756920+00:00"
 }

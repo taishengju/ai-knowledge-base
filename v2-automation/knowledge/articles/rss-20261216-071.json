@@ -1,20 +1,18 @@
 {
   "id": "rss-20261216-071",
-  "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
+  "title": "ReasAtlas: Shared Expositions as a Representation for Mathematical Knowledge",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20086",
+  "source_url": "https://arxiv.org/abs/2612.23854",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855410+00:00",
-  "collected_at": "2026-12-16T03:35:57.855410+00:00",
-  "summary": "HighSchoolBench 提出面向多模态大语言模型的高中水平能力评测基准，用类似高中生学习与考试场景的任务检验模型在图文理解、学科知识和推理上的综合表现。其价值在于为比较 MLLM 是否达到人类基础教育阶段能力提供标准化测试，并暴露现有模型在复杂多模态推理上的短板。",
+  "published_at": "2026-12-16T18:46:58.369615+00:00",
+  "collected_at": "2026-12-16T18:46:58.369615+00:00",
+  "summary": "ReasAtlas 研究将数学知识表示为可共享的 exposition/解释单元，把不同题目、证明和推理链条中反复出现的论证结构组织成类似 atlas 的可复用知识空间。其价值在于把数学推理从孤立的问题-答案对提升为可检索、可组合、可迁移的知识表示，为 LLM/AI 系统的数学推理、解释生成和知识复用提供基础。",
   "score": 7,
   "tags": [
-    "llm",
-    "evaluation",
-    "vision",
-    "reasoning"
+    "reasoning",
+    "llm"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201197+00:00"
+  "updated_at": "2026-12-16T20:04:32.756973+00:00"
 }

@@ -1,21 +1,18 @@
 {
   "id": "rss-20261216-074",
-  "title": "PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents",
+  "title": "A trainable world-model environment platform for embodied animal simulation",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20095",
+  "source_url": "https://arxiv.org/abs/2612.23869",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855423+00:00",
-  "collected_at": "2026-12-16T03:35:57.855423+00:00",
-  "summary": "PrefGUI 关注移动 GUI 智能体在给定用户偏好时，能否从可用界面与上下文信息中有选择地利用相关内容完成任务。该工作将评测重点从单纯任务成功率扩展到偏好遵循、信息筛选与抗干扰推理，有助于衡量 GUI agent 在真实手机交互场景中的可靠性和可控性。",
+  "published_at": "2026-12-16T18:46:58.369628+00:00",
+  "collected_at": "2026-12-16T18:46:58.369628+00:00",
+  "summary": "该工作围绕一个可训练的世界模型环境平台，用于支持具身动物模拟，即让具有动物身体与行为约束的智能体在学习到的环境中进行感知、行动与行为研究。其价值在于把环境建模本身纳入可训练框架，为具身 AI、动物行为建模以及策略训练和评估提供更灵活、可扩展的仿真基础设施。",
   "score": 7,
   "tags": [
     "agent",
-    "evaluation",
-    "vision",
-    "reasoning",
-    "llm"
+    "evaluation"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201205+00:00"
+  "updated_at": "2026-12-16T20:04:32.756983+00:00"
 }

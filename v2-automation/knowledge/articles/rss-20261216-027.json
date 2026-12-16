@@ -1,21 +1,18 @@
 {
   "id": "rss-20261216-027",
-  "title": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+  "title": "NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19445",
+  "source_url": "https://arxiv.org/abs/2612.23422",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855199+00:00",
-  "collected_at": "2026-12-16T03:35:57.855199+00:00",
-  "summary": "该内容围绕 AI 辅助数学发现展开，系统梳理在不同任务与工作流中哪些方法有效、哪些会失败，并分析背后的推理、工具调用与验证机制原因。其价值在于为构建数学推理型 LLM/agent 系统提供实践经验和失败模式参考，帮助改进评估、工具集成与研究流程设计。",
+  "published_at": "2026-12-16T18:46:58.369417+00:00",
+  "collected_at": "2026-12-16T18:46:58.369417+00:00",
+  "summary": "该工作介绍 NeMo Safe Synthesizer，面向敏感数据场景生成多模态合成时间序列，目标是在保留时序分布、变量间关系和下游任务效用的同时降低直接使用真实敏感数据的隐私风险。其价值在于为医疗、金融、工业等高敏领域的数据共享、模型训练与评测提供可替代的数据生成方案，并推动隐私安全与生成式 AI 数据工程的结合。",
   "score": 7,
   "tags": [
-    "llm",
-    "agent",
-    "reasoning",
-    "tool-use",
+    "security",
     "evaluation"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201068+00:00"
+  "updated_at": "2026-12-16T20:04:32.756841+00:00"
 }

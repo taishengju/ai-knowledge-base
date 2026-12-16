@@ -1,17 +1,19 @@
 {
   "id": "rss-20261216-099",
-  "title": "SORCERER: A Systematic Methodology For Deriving Contextual Legal Requirements",
+  "title": "Modular Representation Steering for Multi-Attribute LLM Alignment",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20907",
+  "source_url": "https://arxiv.org/abs/2612.24285",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855536+00:00",
-  "collected_at": "2026-12-16T03:35:57.855536+00:00",
-  "summary": "该工作提出 SORCERER 这一系统化方法论，用于从法律文本、监管约束和应用情境中推导上下文相关的法律需求，将抽象合规要求转化为可分析、可追踪的系统需求。其价值在于为 AI/软件系统的合规设计、需求工程与法律推理提供结构化路径，降低场景化法规解释和落地验证的复杂度。",
+  "published_at": "2026-12-16T18:46:58.369737+00:00",
+  "collected_at": "2026-12-16T18:46:58.369737+00:00",
+  "summary": "从标题看，该工作围绕多属性 LLM 对齐，提出模块化的表示引导思路，将不同对齐属性拆解为可组合的内部表示控制组件，并在表示层面调节模型行为。其核心价值在于缓解多目标对齐中的属性冲突与重复微调成本，提升对齐策略的可控性、可迁移性和扩展效率。",
   "score": 7,
   "tags": [
-    "reasoning"
+    "llm",
+    "security",
+    "evaluation"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201279+00:00"
+  "updated_at": "2026-12-16T20:04:32.757073+00:00"
 }

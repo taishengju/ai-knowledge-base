@@ -1,18 +1,17 @@
 {
   "id": "rss-20261216-093",
-  "title": "A hybrid approach for expressive numeric and temporal planning with control parameters",
+  "title": "AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20700",
+  "source_url": "https://arxiv.org/abs/2612.24231",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855510+00:00",
-  "collected_at": "2026-12-16T03:35:57.855510+00:00",
-  "summary": "该研究提出一种混合式规划方法，面向带有数值状态、时间约束和控制参数的高表达性规划问题，通过统一求解框架处理更复杂的连续资源、时序依赖与动作参数控制。其价值在于增强智能体或自动化系统在现实复杂决策场景中的建模与规划能力，为数值-时间规划提供更通用的技术路径。",
+  "published_at": "2026-12-16T18:46:58.369711+00:00",
+  "collected_at": "2026-12-16T18:46:58.369711+00:00",
+  "summary": "该 arXiv cs.AI 工作提出 AISS 本体，旨在形式化描述飞机过站/周转操作中的任务、事件、状态、参与方及时间约束，并支持关键事件确认。其价值在于为航空地勤数据集成、流程监控和语义推理提供统一知识模型，提升多方协同与自动化决策的可解释性和可靠性。",
   "score": 7,
   "tags": [
-    "reasoning",
-    "agent"
+    "reasoning"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201261+00:00"
+  "updated_at": "2026-12-16T20:04:32.757055+00:00"
 }

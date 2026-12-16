@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-056",
-  "title": "Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading",
+  "title": "CIFR: Reinforcing Persona Robustness and Fidelity",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19943",
+  "source_url": "https://arxiv.org/abs/2612.23695",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855341+00:00",
-  "collected_at": "2026-12-16T03:35:57.855341+00:00",
-  "summary": "该研究面向 LLM 交易场景，提出超越传统新闻情绪分析，将新闻中的客观事实、市场信念与价格反应进行解耦，并显式纳入不确定性建模。其核心价值在于区分信息本身、投资者预期以及已被价格消化的部分，从而减少噪声信号和误判，提升交易决策的可解释性、风险控制与鲁棒性。",
-  "score": 8,
+  "published_at": "2026-12-16T18:46:58.369547+00:00",
+  "collected_at": "2026-12-16T18:46:58.369547+00:00",
+  "summary": "该工作围绕大语言模型或智能体中的人格设定（persona）在复杂交互中的鲁棒性与保真度问题，提出 CIFR 以强化角色一致性和行为忠实度。其价值在于为 persona-driven agents 的可靠性提升与评估提供方法参考，适用于需要长期稳定角色扮演、对话一致性和可控行为的场景。",
+  "score": 7,
   "tags": [
     "llm",
-    "reasoning",
-    "agent"
+    "agent",
+    "evaluation",
+    "prompt-engineering"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201154+00:00"
+  "updated_at": "2026-12-16T20:04:32.756929+00:00"
 }

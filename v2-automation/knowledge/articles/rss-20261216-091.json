@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-091",
-  "title": "Safety Verification of Additive Tree Ensemble Policies via Symbolic Search",
+  "title": "Expert Modulated Safety Shields",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20649",
+  "source_url": "https://arxiv.org/abs/2612.24183",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855502+00:00",
-  "collected_at": "2026-12-16T03:35:57.855502+00:00",
-  "summary": "该研究聚焦由加法树集成模型表示的控制策略的安全验证，利用符号搜索在状态空间与策略决策边界上系统寻找违反安全约束的反例或构造安全证明。其价值在于将形式化验证方法引入非神经网络、分段结构的树模型策略，为强化学习或自治系统在部署前提供更可解释、可证明的安全保障。",
-  "score": 8,
+  "published_at": "2026-12-16T18:46:58.369703+00:00",
+  "collected_at": "2026-12-16T18:46:58.369703+00:00",
+  "summary": "该 arXiv cs.AI 内容从标题看围绕专家调制的安全屏蔽层，可能通过专家模块或上下文信号动态调节运行时防护策略，在 agent 行动执行前拦截、修正或约束不安全行为。其核心价值在于把安全机制从静态规则升级为可自适应调制，兼顾任务性能与部署阶段的风险控制；由于描述为空，具体方法、实验和效果仍需论文正文确认。",
+  "score": 7,
   "tags": [
     "security",
-    "evaluation",
-    "reasoning",
-    "agent"
+    "agent",
+    "deployment"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201255+00:00"
+  "updated_at": "2026-12-16T20:04:32.757049+00:00"
 }

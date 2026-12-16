@@ -1,20 +1,18 @@
 {
   "id": "rss-20261216-041",
-  "title": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising",
+  "title": "AI as Additional Intelligence: A Measurable Standard for Human Augmentation",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19625",
+  "source_url": "https://arxiv.org/abs/2612.23579",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855264+00:00",
-  "collected_at": "2026-12-16T03:35:57.855264+00:00",
-  "summary": "该论文围绕大规模电商广告中的商品标题生成，提出 Debate、Distill、Deploy 的流水线：利用 LLM/多代理辩论提升标题质量，再通过蒸馏将能力迁移到适合线上服务的模型并部署到 web-scale 系统。其价值在于兼顾生成质量、推理成本与线上可扩展性，为 LLM 在广告内容优化和工业级投放场景中的落地提供实践参考。",
-  "score": 8,
+  "published_at": "2026-12-16T18:46:58.369480+00:00",
+  "collected_at": "2026-12-16T18:46:58.369480+00:00",
+  "summary": "该内容围绕「AI as Additional Intelligence」范式，主张将 AI 视为对人类认知与决策能力的附加增强，而非单纯替代，并提出可测量的标准来评估人类增强效果。其价值在于把关注点从模型自身性能转向人机协作带来的实际增益，为增强型 AI 系统的设计、比较与评测提供统一框架。",
+  "score": 7,
   "tags": [
-    "llm",
-    "multi-agent",
-    "fine-tuning",
-    "deployment"
+    "evaluation",
+    "reasoning"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201109+00:00"
+  "updated_at": "2026-12-16T20:04:32.756886+00:00"
 }

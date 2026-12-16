@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-058",
-  "title": "Autonomous Self-Optimization of a Variable-Loop Transformer",
+  "title": "GraphWrite-RL: Writable Graph Control with Source-Admissible Reinforcement Learning",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19950",
+  "source_url": "https://arxiv.org/abs/2612.23703",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855351+00:00",
-  "collected_at": "2026-12-16T03:35:57.855351+00:00",
-  "summary": "该论文似乎研究一种可变循环 Transformer，通过动态调整循环/迭代深度或计算路径，让模型在不同任务上自主优化推理过程与资源分配。其核心价值在于把架构自适应、自优化控制和 Transformer 推理结合起来，可能提升复杂推理任务的性能与计算效率；但仅凭标题和来源，缺少实验细节，需谨慎评估其突破性。",
+  "published_at": "2026-12-16T18:46:58.369556+00:00",
+  "collected_at": "2026-12-16T18:46:58.369556+00:00",
+  "summary": "GraphWrite-RL 将可写图上的控制与编辑动作建模为强化学习问题，并通过 source-admissible 机制约束动作或写入来源，使策略只采用被允许的源信息与控制路径。其价值在于为智能体在动态图环境中的安全写入、可追溯决策和受约束探索提供框架，降低非法更新与不可靠来源导致的风险。",
   "score": 7,
   "tags": [
     "agent",
-    "llm",
-    "reasoning"
+    "reasoning",
+    "tool-use",
+    "security"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201160+00:00"
+  "updated_at": "2026-12-16T20:04:32.756934+00:00"
 }

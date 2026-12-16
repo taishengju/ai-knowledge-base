@@ -1,18 +1,19 @@
 {
   "id": "rss-20261216-051",
-  "title": "Light the Corners: Slot-Memories Control Information Highways over Loops",
+  "title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19736",
+  "source_url": "https://arxiv.org/abs/2612.23655",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855309+00:00",
-  "collected_at": "2026-12-16T03:35:57.855309+00:00",
-  "summary": "从标题看，该工作提出以 slot-memories 作为可控记忆槽，调节循环/迭代结构中跨时间步或跨模块的信息高速公路，以改善环路中的信息路由、长程依赖保持和冗余传播控制。其价值在于为循环推理、状态维护和复杂 AI 系统的记忆机制提供更显式的控制手段，可能提升可控性、稳定性与可解释性。",
-  "score": 7,
+  "published_at": "2026-12-16T18:46:58.369525+00:00",
+  "collected_at": "2026-12-16T18:46:58.369525+00:00",
+  "summary": "该工作围绕精神疾病诊断场景提出 Evidence-Bottleneck Agent，通过证据瓶颈显式衡量哪些信息真正影响诊断决策，并限制非证据或不受控信息进入决策链路。其价值在于把智能体诊断从黑箱输出转向可测量、可约束的证据驱动流程，有助于提升高风险临床场景中的可解释性、可靠性与安全性。",
+  "score": 8,
   "tags": [
     "agent",
+    "evaluation",
     "reasoning"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201139+00:00"
+  "updated_at": "2026-12-16T20:04:32.756914+00:00"
 }

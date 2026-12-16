@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-044",
-  "title": "SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation",
+  "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19718",
+  "source_url": "https://arxiv.org/abs/2612.23623",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855277+00:00",
-  "collected_at": "2026-12-16T03:35:57.855277+00:00",
-  "summary": "从标题看，SARA 提出一种逐步顾问式智能体框架，利用反事实修复增强为多步任务中的错误或次优行动构造纠正性建议与修复轨迹，以改进 agent 的推理和决策可靠性。其价值在于把失败案例转化为可用于指导后续行动与策略改进的修复信号，从而提升复杂任务中的自我修正能力；不过当前信息未包含摘要与实验结果，无法评估具体性能和创新幅度。",
+  "published_at": "2026-12-16T18:46:58.369493+00:00",
+  "collected_at": "2026-12-16T18:46:58.369493+00:00",
+  "summary": "该论文提出 RSI-Index，面向递归自我改进系统构建大规模评测基础设施，用于系统化衡量模型或 agent 在迭代自我修改、能力提升与任务表现中的变化。其价值在于把 RSI 从概念讨论推进到可复现、可扩展的基准与实验平台，为能力评估、风险监测和后续 agent/LLM 自我改进研究提供共同参照。",
   "score": 7,
   "tags": [
+    "evaluation",
     "agent",
     "reasoning",
-    "llm"
+    "security"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201118+00:00"
+  "updated_at": "2026-12-16T20:04:32.756894+00:00"
 }

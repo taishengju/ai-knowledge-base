@@ -1,19 +1,19 @@
 {
   "id": "rss-20261216-002",
-  "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
   "source": "rss:Hacker News (Best)",
-  "source_url": "https://twitter.com/paulg/status/2132515722815316160",
+  "source_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
   "author": "Hacker News (Best)",
-  "published_at": "2026-12-16T03:35:57.671249+00:00",
-  "collected_at": "2026-12-16T03:35:57.671249+00:00",
-  "summary": "该条目围绕 AI 将能力应用到人文与社会科学论文的场景展开，核心关注大规模阅读、综述生成、论证分析、文本生成以及学术评价自动化等可能变化。其价值在于提示 LLM 与学术工具从代码和 STEM 任务扩展到语境依赖更强、解释性更高的知识材料，同时引出引用可靠性、偏见、推理质量和评价标准等挑战。",
-  "score": 6,
+  "published_at": "2026-12-16T18:46:58.119337+00:00",
+  "collected_at": "2026-12-16T18:46:58.119337+00:00",
+  "summary": "该内容借“停止培训放射科医生”十年后的反差，讨论 AI 在完整 CT 报告生成或解读任务中的高失败率（81-93%），指出医学影像 AI 在复杂临床场景与端到端报告任务上仍远未达到替代医生的可靠性。其价值在于强调真实任务评测、临床安全边界和部署落差，提醒不要将窄任务基准表现外推为通用放射科自动化能力。",
+  "score": 7,
   "tags": [
-    "llm",
-    "reasoning",
-    "evaluation"
+    "evaluation",
+    "vision",
+    "deployment"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.200979+00:00"
+  "updated_at": "2026-12-16T20:04:32.756754+00:00"
 }

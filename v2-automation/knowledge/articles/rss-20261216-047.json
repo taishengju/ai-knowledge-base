@@ -1,18 +1,18 @@
 {
   "id": "rss-20261216-047",
-  "title": "The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research",
+  "title": "End-to-End Condition Monitoring of a VFD-Driven Induction Motor Using Commercial IO-Link Vibration Sensors and a 1D Convolutional Neural Network",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19727",
+  "source_url": "https://arxiv.org/abs/2612.23637",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855291+00:00",
-  "collected_at": "2026-12-16T03:35:57.855291+00:00",
-  "summary": "该内容围绕“认识论阶梯”框架，分析 AI 赋能生物医学研究中“为规模而下降”与“为理解而上升”两种认识路径：前者强调大规模数据、自动化和预测效率，后者强调解释、推理与科学理解。其价值在于为评估 AI 在科研中的知识生产角色提供方法论视角，提醒研究者区分规模化能力与真正的机制性理解。",
+  "published_at": "2026-12-16T18:46:58.369506+00:00",
+  "collected_at": "2026-12-16T18:46:58.369506+00:00",
+  "summary": "该研究构建面向 VFD 驱动感应电机的端到端状态监测系统，使用商用 IO-Link 振动传感器采集数据，并以 1D CNN 直接从一维振动信号中学习运行状态特征。其价值在于减少人工特征工程，并通过实验评估验证标准工业传感硬件与深度学习结合的预测性维护落地路径。",
   "score": 7,
   "tags": [
-    "reasoning",
+    "deployment",
     "evaluation"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201127+00:00"
+  "updated_at": "2026-12-16T20:04:32.756903+00:00"
 }

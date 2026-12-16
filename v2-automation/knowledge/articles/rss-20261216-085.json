@@ -1,21 +1,19 @@
 {
   "id": "rss-20261216-085",
-  "title": "InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?",
+  "title": "From mentoring to co-creation: research visions for trustworthy data \\&amp;amp; AI pipelines from the ADBIS 2025 doctoral consortium school",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20437",
+  "source_url": "https://arxiv.org/abs/2612.24091",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855472+00:00",
-  "collected_at": "2026-12-16T03:35:57.855472+00:00",
-  "summary": "InfraMaint 围绕编码代理能否维护低资源 AI 基础设施这一问题展开，重点考察代理在代码修改、配置与依赖管理、部署运维等真实维护场景中的能力。其价值在于将 coding agent 的评估从单纯代码生成扩展到资源受限环境下的基础设施可靠性与自动化维护，为相关基准和工程实践提供参考。",
+  "published_at": "2026-12-16T18:46:58.369677+00:00",
+  "collected_at": "2026-12-16T18:46:58.369677+00:00",
+  "summary": "该内容围绕 ADBIS 2025 博士联盟学校，从导师指导转向共同创造的研究协作模式，讨论可信数据与 AI 流水线的研究愿景。其价值在于梳理可信 AI 管道在数据治理、评估、部署与安全/可靠性方面的开放问题，为后续系统设计和跨团队协作提供研究议程参考。",
   "score": 7,
   "tags": [
-    "agent",
     "evaluation",
-    "code-generation",
     "deployment",
-    "tool-use"
+    "security"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201238+00:00"
+  "updated_at": "2026-12-16T20:04:32.757016+00:00"
 }

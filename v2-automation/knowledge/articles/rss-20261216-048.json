@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-048",
-  "title": "Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision",
+  "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19729",
+  "source_url": "https://arxiv.org/abs/2612.23640",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855295+00:00",
-  "collected_at": "2026-12-16T03:35:57.855295+00:00",
-  "summary": "该研究面向欺诈检测中的概念漂移、类别不平衡与标签延迟问题，关注在资源预算约束下进行流行率感知的模型重训练与自适应更新。其价值在于将真实生产环境中的正例率变化、监督滞后和计算/标注成本纳入决策，以提升检测鲁棒性并减少不必要的重训练开销。",
-  "score": 7,
+  "published_at": "2026-12-16T18:46:58.369511+00:00",
+  "collected_at": "2026-12-16T18:46:58.369511+00:00",
+  "summary": "该工作围绕生物医学 AI Agent 的效率问题，以 TraceCoach 分析执行轨迹、建立效率基准并定位低效环节，从而指导 agent 流程与决策改进。其价值在于将模型效果之外的成本、步骤和轨迹质量纳入可量化评估，为高可靠、高效率的生物医学智能体研究与部署提供方法论。",
+  "score": 8,
   "tags": [
-    "deployment",
+    "agent",
     "evaluation",
-    "security",
-    "fine-tuning"
+    "tool-use"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201130+00:00"
+  "updated_at": "2026-12-16T20:04:32.756906+00:00"
 }

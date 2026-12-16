@@ -1,21 +1,18 @@
 {
   "id": "rss-20261216-087",
-  "title": "BioScout: Agentic Evidence Navigation for Biomedical Knowledge Graph Link Prediction",
+  "title": "Redescription of Spatial Representations for Reinforcement Learning",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20542",
+  "source_url": "https://arxiv.org/abs/2612.24115",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855481+00:00",
-  "collected_at": "2026-12-16T03:35:57.855481+00:00",
-  "summary": "BioScout 提出一种面向生物医学知识图谱链接预测的智能体式证据导航框架，通过主动检索和遍历相关实体、关系与证据链来辅助候选链接判断。其价值在于将 agent 的推理与工具使用能力引入知识图谱补全，旨在提升预测过程的可解释性和证据支撑，服务于生物医学关系发现等场景。",
+  "published_at": "2026-12-16T18:46:58.369686+00:00",
+  "collected_at": "2026-12-16T18:46:58.369686+00:00",
+  "summary": "该内容围绕强化学习中的空间表示重描述，探讨如何将环境状态或空间结构重新编码为更利于决策、规划与泛化的表征。其价值在于可能提升智能体在导航、迁移和样本效率方面的表现，但当前仅凭标题与来源，缺少方法细节和实验结果支撑。",
   "score": 7,
   "tags": [
     "agent",
-    "rag",
-    "llm",
-    "reasoning",
-    "tool-use"
+    "reasoning"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201244+00:00"
+  "updated_at": "2026-12-16T20:04:32.757022+00:00"
 }

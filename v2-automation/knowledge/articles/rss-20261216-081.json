@@ -1,19 +1,19 @@
 {
   "id": "rss-20261216-081",
-  "title": "U-tagging: Estimating &amp; Communicating Claim-Level Uncertainty in Language Models via Markup",
+  "title": "Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20219",
+  "source_url": "https://arxiv.org/abs/2612.23986",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855455+00:00",
-  "collected_at": "2026-12-16T03:35:57.855455+00:00",
-  "summary": "该研究提出 U-tagging，通过标记式标注在语言模型输出中估计并传达每个具体声明（claim）的不确定性，而非只给出整体置信度。其价值在于把不确定性细化到事实断言级别，帮助用户或下游系统识别需验证内容，提升 LLM 输出的可解释性与可信度。",
+  "published_at": "2026-12-16T18:46:58.369660+00:00",
+  "collected_at": "2026-12-16T18:46:58.369660+00:00",
+  "summary": "该论文探讨将临床指南转化为可执行的控制逻辑，用于约束和引导多模态、序列化的临床决策流程。其核心价值在于把医学流程知识与 AI 推理/agent 决策结合，提升复杂连续诊疗场景中决策的可解释性、一致性和安全可控性。",
   "score": 7,
   "tags": [
-    "llm",
-    "evaluation",
-    "reasoning"
+    "agent",
+    "reasoning",
+    "vision"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201226+00:00"
+  "updated_at": "2026-12-16T20:04:32.757004+00:00"
 }

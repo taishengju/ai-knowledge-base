@@ -1,21 +1,18 @@
 {
   "id": "rss-20261216-040",
-  "title": "Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions",
+  "title": "UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19624",
+  "source_url": "https://arxiv.org/abs/2612.23572",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855259+00:00",
-  "collected_at": "2026-12-16T03:35:57.855259+00:00",
-  "summary": "该研究关注后训练 LLM 智能体在上下文隐私上的可测量风险，将隐私判断从模型概率性决策或输出倾向延伸到实际工具调用动作。其价值在于为 agent 在真实工具环境中的隐私泄露或越权使用提供评测视角，帮助把安全评估从文本回答推进到可执行行为层面。",
+  "published_at": "2026-12-16T18:46:58.369476+00:00",
+  "collected_at": "2026-12-16T18:46:58.369476+00:00",
+  "summary": "UniMS 提出对分子结构与质谱数据进行统一双向建模，旨在在同一框架中支持由分子预测/生成质谱以及由质谱推断或匹配分子结构。其核心价值是将化学结构表示与质谱观测信号对齐，提升化合物注释、代谢物鉴定和谱图预测等任务的泛化性、效率与一致性。",
   "score": 7,
   "tags": [
-    "agent",
     "llm",
-    "tool-use",
-    "evaluation",
-    "security"
+    "evaluation"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201106+00:00"
+  "updated_at": "2026-12-16T20:04:32.756883+00:00"
 }

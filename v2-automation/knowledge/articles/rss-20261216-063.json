@@ -1,20 +1,17 @@
 {
   "id": "rss-20261216-063",
-  "title": "Which User Preferences Survive an Agent Migration? A Small Calibration Controller Between the Harness and a Frozen Foundation Model",
+  "title": "A multi-sequence MRI foundation model for rectal cancer assessment",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19988",
+  "source_url": "https://arxiv.org/abs/2612.23765",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855373+00:00",
-  "collected_at": "2026-12-16T03:35:57.855373+00:00",
-  "summary": "这篇 arXiv cs.AI 工作研究当 agent 在不同 harness/模型环境间迁移时，哪些用户偏好能够被保留、哪些会丢失，并提出在 harness 与冻结基础模型之间插入一个小型校准控制器来稳定偏好行为。其价值在于把个性化与偏好对齐从微调基础模型转向轻量、可部署的控制层，同时提供评估 agent 迁移鲁棒性的视角。",
+  "published_at": "2026-12-16T18:46:58.369579+00:00",
+  "collected_at": "2026-12-16T18:46:58.369579+00:00",
+  "summary": "该工作围绕直肠癌评估构建面向多序列 MRI 的基础模型，利用不同 MRI 序列的互补影像信息学习可迁移的影像表征，以服务下游临床评估任务。其核心价值在于提升医学影像模型对多序列数据的泛化能力、数据效率和临床辅助决策潜力。",
   "score": 7,
   "tags": [
-    "agent",
-    "llm",
-    "evaluation",
-    "deployment"
+    "vision"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201174+00:00"
+  "updated_at": "2026-12-16T20:04:32.756949+00:00"
 }

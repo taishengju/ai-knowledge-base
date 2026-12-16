@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-045",
-  "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+  "title": "Finding scientific opportunities for artificial intelligence",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19722",
+  "source_url": "https://arxiv.org/abs/2612.23625",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855281+00:00",
-  "collected_at": "2026-12-16T03:35:57.855281+00:00",
-  "summary": "该工作将 LLM 生成代码的评测从单纯功能正确性扩展到 API 级效率，构建基准来衡量 API 选择、调用开销、冗余调用与资源使用等维度，并探索提升生成代码效率的改进方法。其价值在于揭示“正确但低效”代码在生产环境中的性能和成本问题，为代码生成模型评测、优化以及工具/API 使用研究提供更贴近部署需求的指标。",
-  "score": 8,
+  "published_at": "2026-12-16T18:46:58.369498+00:00",
+  "collected_at": "2026-12-16T18:46:58.369498+00:00",
+  "summary": "该内容关注如何系统化发现人工智能可切入的科学研究机会，包括识别研究空白、能力缺口与潜在方法/应用组合。其价值在于为科研选题和 AI for Science 路线规划提供更结构化、可评估的决策依据，并帮助研究者把零散趋势转化为可验证的研究问题。",
+  "score": 7,
   "tags": [
     "llm",
-    "code-generation",
-    "evaluation",
-    "tool-use"
+    "reasoning",
+    "evaluation"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201121+00:00"
+  "updated_at": "2026-12-16T20:04:32.756897+00:00"
 }

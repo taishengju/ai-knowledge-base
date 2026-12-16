@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-025",
-  "title": "When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction",
+  "title": "Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19424",
+  "source_url": "https://arxiv.org/abs/2612.23378",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855190+00:00",
-  "collected_at": "2026-12-16T03:35:57.855190+00:00",
-  "summary": "该研究围绕显式验证器判定在 LLM Agent 自我纠错中的有效性条件展开，重点考察证据质量以及错误修复过程如何影响最终表现。其价值在于把“是否使用 verifier”细化为“何时、基于何种证据、如何修复才有效”，为 agent 的验证、评估和推理流程设计提供依据。",
+  "published_at": "2026-12-16T18:46:58.369408+00:00",
+  "collected_at": "2026-12-16T18:46:58.369408+00:00",
+  "summary": "该研究聚焦大语言模型在网络欺凌检测与参与者角色分类任务中的失败案例，分析模型在识别攻击性内容以及区分施暴者、受害者、旁观者等角色时的错误模式与局限。其价值在于为 LLM 用于内容审核和在线安全场景提供系统评估视角，帮助改进模型选择、提示设计、数据标注与后续鲁棒性优化。",
   "score": 7,
   "tags": [
-    "agent",
     "llm",
     "evaluation",
-    "reasoning"
+    "security"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201062+00:00"
+  "updated_at": "2026-12-16T20:04:32.756835+00:00"
 }

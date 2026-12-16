@@ -1,18 +1,18 @@
 {
   "id": "rss-20261216-095",
-  "title": "Plan commitment: Replanning versus plan repair",
+  "title": "Action as anchor: Constructing global structure through closed loops from the inside-out",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20759",
+  "source_url": "https://arxiv.org/abs/2612.24276",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855519+00:00",
-  "collected_at": "2026-12-16T03:35:57.855519+00:00",
-  "summary": "该内容围绕智能体规划中的计划承诺问题，比较在环境变化或执行偏差下采用完全重规划与局部计划修复的权衡。其价值在于为动态任务中的规划稳定性、计算成本和响应效率提供策略选择依据，对构建更稳健的 agent 规划与推理系统有参考意义。",
-  "score": 7,
+  "published_at": "2026-12-16T18:46:58.369720+00:00",
+  "collected_at": "2026-12-16T18:46:58.369720+00:00",
+  "summary": "基于标题判断，该论文似乎提出以“行动”作为锚点，通过内部闭环反馈由内向外构造全局结构，用于解释或实现智能体在局部交互中形成一致整体组织与推理结构。其价值在于为 agent 架构、推理与规划提供一种强调闭环机制和全局结构涌现的理论视角；但描述缺失，具体方法、实验与性能贡献无法确认。",
+  "score": 6,
   "tags": [
     "agent",
     "reasoning"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201267+00:00"
+  "updated_at": "2026-12-16T20:04:32.757061+00:00"
 }

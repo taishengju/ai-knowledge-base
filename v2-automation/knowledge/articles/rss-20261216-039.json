@@ -1,20 +1,21 @@
 {
   "id": "rss-20261216-039",
-  "title": "When the Reviewer Goes Silent, Who Answers the Rebuttal?",
+  "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19583",
+  "source_url": "https://arxiv.org/abs/2612.23566",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855254+00:00",
-  "collected_at": "2026-12-16T03:35:57.855254+00:00",
-  "summary": "该研究关注学术同行评审中审稿人沉默时，rebuttal 应答责任与响应机制的问题，并围绕 LLM/智能体在评审交互、自动答辩或审稿意见回应中的角色展开分析与评测。其价值在于揭示评审闭环中的责任缺口，为评估 AI 辅助 rebuttal 和审稿代理的论证质量、可靠性及流程影响提供问题框架。",
+  "published_at": "2026-12-16T18:46:58.369471+00:00",
+  "collected_at": "2026-12-16T18:46:58.369471+00:00",
+  "summary": "该工作提出 TradingTeam，一种面向金融决策的程序化多智能体编排框架，将不同代理角色、分析流程与决策步骤以可执行工作流组织起来。其核心价值在于提升复杂交易任务中多代理协作的可控性、可复现性和模块化程度，并为金融场景下的推理与评估提供系统化基础。",
   "score": 7,
   "tags": [
-    "llm",
     "agent",
-    "evaluation",
-    "reasoning"
+    "multi-agent",
+    "reasoning",
+    "tool-use",
+    "evaluation"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201103+00:00"
+  "updated_at": "2026-12-16T20:04:32.756880+00:00"
 }

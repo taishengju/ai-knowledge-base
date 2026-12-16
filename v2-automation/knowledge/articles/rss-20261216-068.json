@@ -1,19 +1,21 @@
 {
   "id": "rss-20261216-068",
-  "title": "Agentic AI Optimization of a Verifiable $1/\\sqrt{x}$ Quantum Circuit",
+  "title": "Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20052",
+  "source_url": "https://arxiv.org/abs/2612.23805",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855396+00:00",
-  "collected_at": "2026-12-16T03:35:57.855396+00:00",
-  "summary": "该研究围绕用 Agentic AI 自动优化一个可验证的 1/√x 量子电路，将智能体式搜索与推理能力引入量子线路综合和资源优化，同时保留可验证的正确性约束。其价值在于探索 AI 辅助量子算法组件设计，可能降低门数、深度或设计成本，并为可证明正确的量子电路自动生成提供方法参考。",
+  "published_at": "2026-12-16T18:46:58.369602+00:00",
+  "collected_at": "2026-12-16T18:46:58.369602+00:00",
+  "summary": "该内容围绕工业智能体在环境或数据漂移下的可靠决策，讨论将智能体的建议与执行能力同精确求解器的可验证优化能力配对的“建议-执行-验证”范式。核心价值在于用求解器和验证环节约束智能体的不确定性，在动态工业场景中提升决策正确性、鲁棒性与可部署性。",
   "score": 7,
   "tags": [
     "agent",
+    "tool-use",
     "reasoning",
-    "evaluation"
+    "evaluation",
+    "deployment"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201189+00:00"
+  "updated_at": "2026-12-16T20:04:32.756965+00:00"
 }

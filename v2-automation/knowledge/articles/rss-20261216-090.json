@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-090",
-  "title": "PACT: Pre-Action Conditioned with Team Attention for Open Ad Hoc Teamwork",
+  "title": "Learning Notions of Responsibility: From PAC Learnability to Neural Networks and LLMs",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.20584",
+  "source_url": "https://arxiv.org/abs/2612.24168",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:35:57.855494+00:00",
-  "collected_at": "2026-12-16T03:35:57.855494+00:00",
-  "summary": "PACT 面向开放即席团队协作，提出以预动作条件化和团队注意力机制建模动态队友与协作上下文，提升智能体在未见队友和变化团队配置下的策略适应能力。其价值在于增强多智能体系统在开放环境中的泛化协调与鲁棒性，为 ad hoc teamwork 和团队级决策提供新的架构思路。",
+  "published_at": "2026-12-16T18:46:58.369698+00:00",
+  "collected_at": "2026-12-16T18:46:58.369698+00:00",
+  "summary": "该研究将“责任”相关概念形式化为可学习问题，并从 PAC 可学习性的角度分析其可学习条件，再延伸到神经网络与大语言模型中的表示和推断能力。其价值在于为理解 AI 系统能否可靠学习责任归因、责任判断及安全相关规范提供理论框架，对 LLM 对齐、推理与评估具有参考意义。",
   "score": 7,
   "tags": [
-    "multi-agent",
-    "agent",
-    "reasoning"
+    "llm",
+    "reasoning",
+    "evaluation",
+    "security"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.201253+00:00"
+  "updated_at": "2026-12-16T20:04:32.757046+00:00"
 }

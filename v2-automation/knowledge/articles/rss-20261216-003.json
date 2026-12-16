@@ -1,19 +1,19 @@
 {
   "id": "rss-20261216-003",
-  "title": "Gemini Agent",
+  "title": "AI attack tools are making margin calls on tech debt",
   "source": "rss:Hacker News (Best)",
-  "source_url": "https://gemini.google/overview/agent/",
+  "source_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
   "author": "Hacker News (Best)",
-  "published_at": "2026-12-16T03:35:57.671262+00:00",
-  "collected_at": "2026-12-16T03:35:57.671262+00:00",
-  "summary": "该条目围绕 Gemini Agent 展开，推测关注基于 Gemini 模型的智能体能力，即将 LLM 用于任务规划、工具调用与自主执行等场景。其价值在于反映大模型从对话生成向可执行工作流和代理系统演进的趋势；但描述为空，无法确认具体实现、评测或部署细节。",
-  "score": 5,
+  "published_at": "2026-12-16T18:46:58.119345+00:00",
+  "collected_at": "2026-12-16T18:46:58.119345+00:00",
+  "summary": "内容讨论 AI 驱动的攻击工具如何把长期积累的技术债，如过时依赖、薄弱配置、缺少测试与可观测性，迅速转化为可被自动发现和利用的安全风险。其核心价值在于提醒工程团队将技术债治理、攻击面收敛和自动化防御提升到更高优先级，因为 AI 显著降低了漏洞发现与利用的成本。",
+  "score": 7,
   "tags": [
-    "agent",
+    "security",
     "llm",
     "tool-use"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T04:47:47.200983+00:00"
+  "updated_at": "2026-12-16T20:04:32.756758+00:00"
 }
