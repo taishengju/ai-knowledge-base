@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-089",
+  "title": "AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25206",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615852+00:00",
+  "collected_at": "2026-12-17T14:57:50.615852+00:00",
+  "summary": "该工作围绕 AscendArena 构建面向生产级 NPU 内核优化的评测场景，考察编码智能体能否在真实性能与工程约束下生成、迭代并优化高性能 kernel。其价值在于将 LLM/agent 的代码能力评估从普通代码生成推进到底层硬件算子优化，更贴近实际部署和性能工程需求。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "evaluation",
+    "code-generation",
+    "deployment",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376909+00:00"
+}

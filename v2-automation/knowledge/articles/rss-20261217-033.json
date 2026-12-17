@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261217-033",
+  "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25814",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615689+00:00",
+  "collected_at": "2026-12-17T14:57:50.615689+00:00",
+  "summary": "CubeSA 提出面向多模态 Diffusion Transformer 的 token 级稀疏注意力机制，通过减少不必要的 token 间交互来降低全注意力在长序列、多模态生成中的计算和显存开销。其价值在于提升多模态扩散模型的生成效率与可扩展性，同时尽量保持生成质量，为高分辨率或长时序生成提供更实用的注意力优化方案。",
+  "score": 8,
+  "tags": [
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376785+00:00"
+}

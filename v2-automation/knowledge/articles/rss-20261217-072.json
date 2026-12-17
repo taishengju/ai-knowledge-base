@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-072",
+  "title": "Semantics over structure - on the importance of Grounding Concept Embeddings",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26993",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615802+00:00",
+  "collected_at": "2026-12-17T14:57:50.615802+00:00",
+  "summary": "该工作围绕概念嵌入的语义 grounding，强调仅依赖结构化关系或表示空间的拓扑结构不足以获得可靠的概念语义，需将嵌入与外部知识、经验信号或语义约束对齐。其价值在于为知识表示、推理和嵌入评估提供以语义一致性为核心的设计原则，提醒不要只优化结构拟合或形式化关系。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376872+00:00"
+}

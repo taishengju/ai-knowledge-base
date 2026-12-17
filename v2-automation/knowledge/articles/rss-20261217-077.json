@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-077",
+  "title": "Are we aligned yet?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27075",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615817+00:00",
+  "collected_at": "2026-12-17T14:57:50.615817+00:00",
+  "summary": "从标题和 arXiv cs.AI 来源推断，该内容聚焦 AI/LLM 对齐状态与评估问题，核心是讨论如何判断模型或智能体行为是否符合人类意图、规范与安全要求。其价值在于为对齐效果度量、风险识别和后续改进提供评估视角；但描述为空，无法确认具体方法、实验或创新贡献。",
+  "score": 5,
+  "tags": [
+    "evaluation",
+    "llm",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376883+00:00"
+}

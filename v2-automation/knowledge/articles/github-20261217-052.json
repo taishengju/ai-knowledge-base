@@ -1,0 +1,20 @@
+{
+  "id": "github-20261217-052",
+  "title": "datawhalechina/easy-vibe",
+  "source": "github",
+  "source_url": "https://github.com/datawhalechina/easy-vibe",
+  "author": "datawhalechina",
+  "published_at": "2026-12-17T03:20:59Z",
+  "collected_at": "2026-12-17T14:57:49.930257+00:00",
+  "summary": "该项目是 Datawhale 推出的 Vibe Coding 入门课程，面向希望借助大模型和 AI 编程工具快速构建 AI 产品的开发者与产品构建者。课程价值在于系统梳理从自然语言提示、代码生成到工具协同的 AI 辅助开发流程，帮助新手降低从想法到原型的实践门槛。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "prompt-engineering",
+    "tool-use"
+  ],
+  "audience": "beginner",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376714+00:00"
+}

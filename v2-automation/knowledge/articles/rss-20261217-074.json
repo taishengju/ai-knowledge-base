@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-074",
+  "title": "TrialCopilot: An agentic AI system for target trial emulation using real-world data",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27064",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615808+00:00",
+  "collected_at": "2026-12-17T14:57:50.615808+00:00",
+  "summary": "TrialCopilot 提出一种面向真实世界数据的 agentic AI 系统，用于支持 target trial emulation，即利用观察性数据规范化模拟随机对照试验的研究设计与因果推断流程。其价值在于将 LLM/agent 的推理、规划和工具使用能力引入复杂流行病学分析工作流，降低试验设计门槛并提升流程一致性与可复现性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376876+00:00"
+}

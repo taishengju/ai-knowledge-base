@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-090",
+  "title": "fMRI Emotion Recognition",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25214",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615856+00:00",
+  "collected_at": "2026-12-17T14:57:50.615856+00:00",
+  "summary": "该内容围绕基于 fMRI 神经影像信号的情绪识别，核心是将脑活动数据与 AI 表征学习或分类方法结合，以预测或区分不同情绪状态。其价值在于为认知状态解码、脑机接口和情感计算提供技术路径，但当前描述为空，无法确认具体模型、数据集、实验评估或创新程度。",
+  "score": 4,
+  "tags": [
+    "vision",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376911+00:00"
+}

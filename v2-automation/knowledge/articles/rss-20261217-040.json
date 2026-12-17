@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-040",
+  "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26010",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615708+00:00",
+  "collected_at": "2026-12-17T14:57:50.615708+00:00",
+  "summary": "LifeArcBench 提出面向个人智能体的长时程日常生活委托基准，用于系统评测代理在跨时间、多步骤、真实生活任务中的规划、推理、工具调用与执行可靠性。其价值在于把个人助手从单轮问答或短任务评测推进到持续委派场景，为比较不同 LLM/agent 架构和发现长程决策失败模式提供统一测试床。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376801+00:00"
+}

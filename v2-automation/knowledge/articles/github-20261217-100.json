@@ -1,0 +1,20 @@
+{
+  "id": "github-20261217-100",
+  "title": "katanemo/plano",
+  "source": "github",
+  "source_url": "https://github.com/katanemo/plano",
+  "author": "katanemo",
+  "published_at": "2026-12-13T04:49:16Z",
+  "collected_at": "2026-12-17T14:57:49.930489+00:00",
+  "summary": "Plano 是面向 agentic 应用的 AI 原生代理服务器与数据平面，集中提供智能 LLM 路由、可观测性、Agent 编排和 guardrails 等运行时能力。其价值在于把模型选择、流量治理、监控与安全防护从业务 Agent 逻辑中解耦，帮助开发者更专注于核心智能体逻辑并提升应用可运维性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376717+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-099",
+  "title": "Preserving Scientific Validity and Peer Review in the Earth and Space Sciences in the Era of AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25251",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615881+00:00",
+  "collected_at": "2026-12-17T14:57:50.615881+00:00",
+  "summary": "该文聚焦 AI 时代地球与空间科学研究中科学有效性与同行评审机制面临的挑战，讨论生成式 AI 对证据质量、可重复性、作者责任和审稿可信度的影响。其价值在于为科研人员、审稿人和期刊制定透明披露、评估把关与治理规范提供参考，帮助在引入 AI 效率提升的同时维护学术可信度。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "security",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376930+00:00"
+}

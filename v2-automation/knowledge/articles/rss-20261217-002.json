@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-002",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.allstate.com/serviceupdate",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-17T14:57:50.292327+00:00",
+  "collected_at": "2026-12-17T14:57:50.292327+00:00",
+  "summary": "标题指向 Allstate 几乎持续遭受 AI 工具攻击，反映自动化、智能化工具正在扩大企业面临的规模化攻击面。其价值在于提醒技术团队将 AI 驱动流量纳入威胁建模，强化行为检测、速率限制、身份校验、日志归因和应急响应；但描述为空，内容更偏安全态势信息而非深入技术分享。",
+  "score": 6,
+  "tags": [
+    "security",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376722+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-029",
+  "title": "FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25641",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615677+00:00",
+  "collected_at": "2026-12-17T14:57:50.615677+00:00",
+  "summary": "该工作旨在对交通流理论的基础概念、假设和关系进行形式化，将流量、密度、速度、守恒约束及基本模型关系转化为更严谨、可验证的定义与推理框架。其价值在于为交通建模、仿真验证和 AI 推理提供可复用的理论基础，减少概念歧义并支持后续自动化验证或智能交通系统研究。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376777+00:00"
+}

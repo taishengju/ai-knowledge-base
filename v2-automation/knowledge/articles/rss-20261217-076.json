@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-076",
+  "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27068",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615814+00:00",
+  "collected_at": "2026-12-17T14:57:50.615814+00:00",
+  "summary": "Lyncia-o1 面向多会话咨询场景，探索用交互式强化学习训练咨询型智能体，使其能在连续会话中学习长期互动策略，而不只是优化单轮回复。其价值在于将用户状态延续、咨询关系维护和反馈驱动的策略优化纳入训练，为构建更一致、个性化的 LLM 咨询/辅导 agent 提供方法。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376881+00:00"
+}

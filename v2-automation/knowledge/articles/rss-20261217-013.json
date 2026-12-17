@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261217-013",
+  "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25247",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615630+00:00",
+  "collected_at": "2026-12-17T14:57:50.615630+00:00",
+  "summary": "该工作提出一种模板引导的通用智能体框架，用于闭环 TCAD 半导体器件优化，通过结构化模板约束任务规划、参数调整和仿真工具调用。其核心价值在于把 LLM/agent 的推理与工具使用能力接入 TCAD 仿真反馈回路，自动迭代优化器件设计，减少人工试错并提升工程优化效率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "reasoning",
+    "evaluation",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376740+00:00"
+}

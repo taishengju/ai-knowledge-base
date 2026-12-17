@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-069",
+  "title": "The Price of Asking Again: Optimal Clarification by AI Assistants When Unneeded Questions Accumulate Annoyance",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26901",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615793+00:00",
+  "collected_at": "2026-12-17T14:57:50.615793+00:00",
+  "summary": "该研究关注 AI 助手在信息不足时是否应继续追问澄清，并将不必要提问导致的用户厌烦建模为累积交互成本，以在信息增益与用户体验之间求取最优提问策略。其价值在于为助手设计更克制的澄清机制提供决策依据，减少过度追问并提升任务完成效率与用户满意度。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376866+00:00"
+}

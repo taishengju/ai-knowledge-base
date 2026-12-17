@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-085",
+  "title": "Towards Model-Ready AI for Apple Shelf-Life Estimation: A Fruit-Proximal Sensing Framework",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25199",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615842+00:00",
+  "collected_at": "2026-12-17T14:57:50.615842+00:00",
+  "summary": "该工作提出一种贴近水果的近距感知框架，用于为苹果货架期估计构建模型就绪的 AI 输入与感知流程，并支撑后续预测建模。其核心价值在于把真实果品状态感知与可训练、可部署的品质评估流程连接起来，有助于提升生鲜供应链中的损耗管理和货架期决策能力。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376900+00:00"
+}

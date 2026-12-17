@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-078",
+  "title": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27078",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615820+00:00",
+  "collected_at": "2026-12-17T14:57:50.615820+00:00",
+  "summary": "该工作探讨如何从因果模型出发构造规范的感知-行动循环，将“动作”提升为具有代理性的 agent 结构。其价值在于为 agent 建模、因果推理与决策闭环提供形式化基础，有助于统一理解和设计自主系统。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376885+00:00"
+}

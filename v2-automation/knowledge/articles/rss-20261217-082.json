@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-082",
+  "title": "Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25166",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615833+00:00",
+  "collected_at": "2026-12-17T14:57:50.615833+00:00",
+  "summary": "该研究关注 persona-prompted LLM 在角色/人格提示下如何系统性抹去少数群体与社会苦难，使模型输出呈现代表性和叙事层面的不可见化。其价值在于揭示角色提示不仅是生成控制手段，也可能引入或放大偏见，为 LLM 公平性评估、提示设计和风险审计提供依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376894+00:00"
+}

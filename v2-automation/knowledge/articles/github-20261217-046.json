@@ -1,0 +1,21 @@
+{
+  "id": "github-20261217-046",
+  "title": "jnMetaCode/agency-agents-zh",
+  "source": "github",
+  "source_url": "https://github.com/jnMetaCode/agency-agents-zh",
+  "author": "jnMetaCode",
+  "published_at": "2026-12-17T08:18:40Z",
+  "collected_at": "2026-12-17T14:57:49.930238+00:00",
+  "summary": "该项目提供 277 个即插即用的 AI 专家角色/智能体配置，兼容 Claude Code、Cursor、Copilot 等 20 种工具，覆盖工程、设计、营销、金融等多个部门，并包含大量面向中国平台与行业场景的原创角色。配合 agency-orchestrator，可通过一句话触发多专家按 DAG 自动协作，降低构建多智能体工作流的门槛，提升角色复用和跨工具落地效率。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "prompt-engineering",
+    "tool-use",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376696+00:00"
+}

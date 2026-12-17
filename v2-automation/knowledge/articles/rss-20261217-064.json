@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-064",
+  "title": "Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26658",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615778+00:00",
+  "collected_at": "2026-12-17T14:57:50.615778+00:00",
+  "summary": "该内容围绕医学场景中可解释 AI（XAI）的实际价值展开再评估，梳理当前方法在临床决策、信任建立、透明性和落地应用中的收益与局限，并讨论未来发展视角。其核心价值在于从批判性和应用导向评估 XAI 是否真正提升医疗 AI 的可靠性、可用性与实际决策质量，而非仅停留在解释形式本身。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376853+00:00"
+}

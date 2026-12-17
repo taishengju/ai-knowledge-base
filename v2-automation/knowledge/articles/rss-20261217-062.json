@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-062",
+  "title": "Beyond Confidence: Consequences Shift Decision Thresholds in Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26552",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615772+00:00",
+  "collected_at": "2026-12-17T14:57:50.615772+00:00",
+  "summary": "该论文研究大语言模型在决策任务中的阈值并非只由内部置信度决定，而会受到不同后果、代价或风险结构影响，表现出类似决策理论中的阈值迁移。其价值在于将 LLM 决策评估从单纯的 confidence/calibration 扩展到后果敏感性与风险偏好，为更可靠的评测、对齐和部署提供分析框架。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376849+00:00"
+}

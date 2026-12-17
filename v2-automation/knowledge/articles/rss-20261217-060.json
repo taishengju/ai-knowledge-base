@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-060",
+  "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26529",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615766+00:00",
+  "collected_at": "2026-12-17T14:57:50.615766+00:00",
+  "summary": "该文批判性审视 AI Agent 护栏评估体系，指出现有 benchmark 多聚焦短时程、单步或局部交互，难以覆盖真实部署中跨多轮决策、工具调用、状态累积和延迟触发的长周期安全风险。其价值在于揭示评估视野与安全目标之间的错配，并为构建更贴近实际 agent 工作流的长时程 guardrail 评测方法和研究议程提供方向。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "security",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376845+00:00"
+}

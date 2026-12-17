@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-051",
+  "title": "LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26357",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615740+00:00",
+  "collected_at": "2026-12-17T14:57:50.615740+00:00",
+  "summary": "该 arXiv cs.AI 工作围绕 LingDT-Decision-Extract，研究面向直接决策模型的统一多粒度学习方法，尝试从粗粒度任务结构到细粒度决策线索进行联合建模与抽取。其核心价值在于提升直接决策表示的一致性和泛化能力，为复杂推理与决策场景中的模型设计提供方法参考。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376826+00:00"
+}

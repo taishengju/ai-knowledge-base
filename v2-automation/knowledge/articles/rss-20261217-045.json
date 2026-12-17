@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-045",
+  "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26079",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615723+00:00",
+  "collected_at": "2026-12-17T14:57:50.615723+00:00",
+  "summary": "该内容围绕一个面向视觉智能体的 Toy Challenge，评估其是否真正掌握基础动作能力，而非仅在复杂任务或语言描述上表现良好。其价值在于提供轻量化、可控的评测视角，帮助暴露视觉感知、动作决策与执行之间的能力缺口，为后续 agent 设计和基准比较提供参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376812+00:00"
+}

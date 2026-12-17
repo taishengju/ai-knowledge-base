@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-092",
+  "title": "Wenbo: Scaling Agent Reasoning via Dynamic DAG Scheduling",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25224",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615862+00:00",
+  "collected_at": "2026-12-17T14:57:50.615862+00:00",
+  "summary": "Wenbo 提出用动态 DAG 调度来组织 agent 的多步推理，将复杂任务拆分为带依赖关系的执行节点，并根据运行时状态动态安排执行顺序与并行度。其价值在于提升长链路推理的可扩展性、资源利用率和任务编排灵活性，为构建更可靠的复杂 agent 系统提供系统层方法。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "multi-agent",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376915+00:00"
+}

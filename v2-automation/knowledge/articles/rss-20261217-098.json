@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-098",
+  "title": "Bias-Aware Joint Optimization of Task Processing and Synchronization in Task-Driven Cognitive Digital Twins",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25250",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615878+00:00",
+  "collected_at": "2026-12-17T14:57:50.615878+00:00",
+  "summary": "该研究面向任务驱动的认知数字孪生，关注偏差对任务处理与同步过程的影响，核心是偏差感知下的联合优化，以协调任务执行效率、同步一致性与系统可靠性。其价值在于将认知偏差建模与数字孪生中的任务调度、时序协同优化结合，为复杂智能系统的稳健决策和协同控制提供技术思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376928+00:00"
+}

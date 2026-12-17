@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-010",
+  "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25177",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615620+00:00",
+  "collected_at": "2026-12-17T14:57:50.615620+00:00",
+  "summary": "该内容关注大语言模型在教育任务中的表现是否受其数学能力影响，核心是分析数学推理能力与教育场景任务效果之间的关联。其价值在于为教育 AI 的模型选择、能力诊断和评测设计提供依据，帮助理解不同能力维度如何影响实际应用表现。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376734+00:00"
+}

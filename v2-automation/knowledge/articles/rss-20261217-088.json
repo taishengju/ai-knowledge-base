@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-088",
+  "title": "AI in IR: Replicating International Relations Experiments on Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25204",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615850+00:00",
+  "collected_at": "2026-12-17T14:57:50.615850+00:00",
+  "summary": "该论文围绕将国际关系实验复现到大语言模型上，评估模型在外交决策、博弈互动、冲突与合作等情境中的响应是否与既有人类实验或理论预期一致。其核心价值在于把 LLM 作为可重复、可扩展的实验主体或模拟代理进行系统评估，揭示模型在政治推理、行为偏差和社会科学模拟中的可用性与局限。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376907+00:00"
+}

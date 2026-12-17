@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-034",
+  "title": "Recovering Tool Caches from Mutable Contexts via Projection Steering",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25827",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615691+00:00",
+  "collected_at": "2026-12-17T14:57:50.615691+00:00",
+  "summary": "该研究围绕 LLM/agent 在可变上下文中工具缓存难以稳定复用的问题，探讨用 projection steering 从被更新或扰动的上下文中恢复工具调用/结果缓存。其核心价值是降低重复工具调用开销、提升长上下文多轮任务中的状态一致性与执行效率，并为 tool-use 智能体的缓存治理提供机制层面的新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376788+00:00"
+}

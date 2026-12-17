@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-056",
+  "title": "KG-Based Memory of Intervention Scenarios and Decisions for Agents Assisting Industrial Maintenance",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26456",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615754+00:00",
+  "collected_at": "2026-12-17T14:57:50.615754+00:00",
+  "summary": "该研究围绕工业维护辅助智能体，构建基于知识图谱的记忆机制，用于表示、存储和复用干预场景及其对应决策。其价值在于把历史维护经验结构化为可查询、可解释的知识，支持智能体在类似故障或维护任务中进行更一致的推理与决策。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376837+00:00"
+}

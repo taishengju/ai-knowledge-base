@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-038",
+  "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25928",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615702+00:00",
+  "collected_at": "2026-12-17T14:57:50.615702+00:00",
+  "summary": "Codar-Bio-Bench 提出面向开放式生物信息学研究的自主代理评测基准，重点衡量代理在真实科研式任务中进行分析、推理、工具使用和证据整合的能力。其核心价值在于引入证据驱动的多模态评分，降低仅凭最终答案或主观判断评估的局限，为生物信息学 AI 科研代理提供更贴近实际工作流的可复现评价框架。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376797+00:00"
+}

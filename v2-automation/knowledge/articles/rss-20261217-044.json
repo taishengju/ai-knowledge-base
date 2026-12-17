@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261217-044",
+  "title": "ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26048",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615720+00:00",
+  "collected_at": "2026-12-17T14:57:50.615720+00:00",
+  "summary": "该工作围绕 ExtremeOceanBench 基准，系统评估全球海洋预报模型在极端事件下的预测能力与鲁棒性。其价值在于将模型比较从常规平均表现扩展到高风险极端条件，为误差诊断、可靠性评估和后续模型改进提供统一参考。",
+  "score": 7,
+  "tags": [
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376810+00:00"
+}

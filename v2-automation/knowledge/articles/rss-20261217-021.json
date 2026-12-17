@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261217-021",
+  "title": "Learning Latent Specifications from Structural Peers",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25449",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615654+00:00",
+  "collected_at": "2026-12-17T14:57:50.615654+00:00",
+  "summary": "从标题看，该研究关注从结构相似的同伴实例中学习潜在规格或隐含约束，以减少对显式规范标注的依赖。其核心价值在于利用结构化相似性提升规则推断、泛化和可解释性，对推理、程序合成或规划类任务有潜在参考意义。",
+  "score": 6,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376758+00:00"
+}

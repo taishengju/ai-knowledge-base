@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-042",
+  "title": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26017",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615714+00:00",
+  "collected_at": "2026-12-17T14:57:50.615714+00:00",
+  "summary": "该 arXiv cs.AI 工作围绕“证据驱动的发现循环”，将试验产生的可观测证据反馈到 AI-Train-AI 的训练与决策流程中，用于从反复试验中提炼更优决策。其价值在于把模型改进或训练策略搜索从经验驱动转为闭环、可评估的迭代过程，提升自动化实验与训练方案选择的可靠性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376806+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-052",
+  "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26367",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615743+00:00",
+  "collected_at": "2026-12-17T14:57:50.615743+00:00",
+  "summary": "该工作提出一个无参考基准，用于评估 LLM 智能体设计真实机械装配的能力，重点考察生成方案在结构、装配约束和工程可行性上的表现，而非与单一标准答案比对。其价值在于把 LLM agent 评测从语言/代码任务扩展到机械设计场景，为衡量空间推理、工具使用和工程约束满足能力提供可复现框架，并揭示当前智能体面向真实机器设计的局限。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376828+00:00"
+}

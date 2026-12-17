@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-057",
+  "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26457",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615757+00:00",
+  "collected_at": "2026-12-17T14:57:50.615757+00:00",
+  "summary": "该研究提出分层语义分布适配方法，用于跨国家调查响应预测，重点缓解不同国家或文化语境下语义分布偏移导致的泛化下降。其价值在于为跨国调查数据中的文化差异、样本偏差和语义漂移提供更系统的建模与评估思路，提升预测模型的鲁棒性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376839+00:00"
+}

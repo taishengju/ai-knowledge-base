@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-086",
+  "title": "Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25201",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615844+00:00",
+  "collected_at": "2026-12-17T14:57:50.615844+00:00",
+  "summary": "该研究分析在社交机器人中接入大语言模型时采用远程/云端放置所带来的成本，包括延迟、联网依赖、资源开销与交互可靠性等系统约束，并给出构建前的决策流程来判断是否以及如何部署 LLM。其价值在于把 LLM 集成从单纯能力展示转向可评估的工程架构选择，为社交机器人开发者在体验、成本和可落地性之间提供决策依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "evaluation",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376902+00:00"
+}

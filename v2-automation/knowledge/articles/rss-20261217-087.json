@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-087",
+  "title": "How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25202",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615847+00:00",
+  "collected_at": "2026-12-17T14:57:50.615847+00:00",
+  "summary": "该研究探讨细粒度受众画像如何影响 LLM 对中国文化类短视频受众行为与反馈的模拟，重点分析画像粒度对模拟真实性、偏好判断和群体差异表达的作用。其价值在于为 LLM 作为用户代理或受众模拟器的可信度评估、文化内容传播研究和受众建模提供实证依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376905+00:00"
+}

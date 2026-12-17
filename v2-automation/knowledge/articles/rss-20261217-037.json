@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-037",
+  "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25888",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615700+00:00",
+  "collected_at": "2026-12-17T14:57:50.615700+00:00",
+  "summary": "C-Bench 提出面向智能体轨迹审计的基准/评测框架，重点检查 agent 在不同状态条件下是否遵守动态 rubric，而非只评估最终输出。其价值在于把过程合规、状态依赖约束和轨迹级可审计性纳入统一评测，有助于更细粒度地发现规划、推理和行动序列中的违规与失效。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376794+00:00"
+}

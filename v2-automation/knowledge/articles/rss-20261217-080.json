@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-080",
+  "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27211",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615827+00:00",
+  "collected_at": "2026-12-17T14:57:50.615827+00:00",
+  "summary": "该研究围绕将软件工程中的单元测试范式迁移到电路板设计，构建面向 AI 硬件设计的自动化验证与反馈闭环。通过把测试结果反馈给设计模型或工作流，可帮助自动发现设计缺陷、迭代修正方案，并提升 AI 辅助硬件设计的可靠性和工程落地价值。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "tool-use",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376889+00:00"
+}

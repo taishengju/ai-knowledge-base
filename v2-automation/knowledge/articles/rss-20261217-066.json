@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-066",
+  "title": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26760",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615784+00:00",
+  "collected_at": "2026-12-17T14:57:50.615784+00:00",
+  "summary": "该工作提出 DuplexGUI 基准，用于评估 GUI Agents 在全双工交互场景中的能力，即用户与智能体可在任务执行过程中并发发出指令、反馈或打断，而非按固定轮次顺序交互。其核心价值是把 GUI 智能体评测从静态、单轮任务推进到更真实的动态人机协同环境，检验智能体对界面状态变化、实时反馈和连续规划的鲁棒性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376858+00:00"
+}

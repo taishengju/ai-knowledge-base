@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-023",
+  "title": "Can LLMs Plan Without PDDL Post-Training?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25471",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615660+00:00",
+  "collected_at": "2026-12-17T14:57:50.615660+00:00",
+  "summary": "该内容围绕大语言模型在不经过 PDDL 专门后训练的情况下能否完成自动规划任务展开，重点考察 LLM 对规划域、动作约束和目标状态的推理与泛化能力。其价值在于检验通用 LLM 是否能替代或减少对领域特定规划数据与微调流程的依赖，并为 agent 规划、形式化任务求解和规划能力评估提供参照。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "agent",
+    "evaluation",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376763+00:00"
+}

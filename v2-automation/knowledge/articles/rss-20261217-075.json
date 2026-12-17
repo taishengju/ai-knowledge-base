@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-075",
+  "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27067",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615811+00:00",
+  "collected_at": "2026-12-17T14:57:50.615811+00:00",
+  "summary": "MolmoWeb2 聚焦于开放视觉 Web Agent，通过强化学习提升模型在网页界面中的视觉理解、任务规划与交互操作能力。其价值在于推进可复现、开放的多模态网页自动化代理，减少对闭源系统或人工规则的依赖，并为网页任务执行与评测提供更强基线。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "tool-use",
+    "reasoning",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376879+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-054",
+  "title": "AstralCache: Semantic Caching via Answer Selection and Trusted Reuse with Adaptive Learning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26411",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615748+00:00",
+  "collected_at": "2026-12-17T14:57:50.615748+00:00",
+  "summary": "该工作围绕大模型问答/生成系统的语义缓存，提出通过答案选择判断语义相近请求可复用的历史答案，并结合可信复用与自适应学习机制动态更新复用策略。其价值在于降低重复推理的延迟和成本，同时减少错误缓存命中带来的质量风险，适合 LLM 服务部署优化场景。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376833+00:00"
+}

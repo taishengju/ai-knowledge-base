@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-063",
+  "title": "BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26617",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615775+00:00",
+  "collected_at": "2026-12-17T14:57:50.615775+00:00",
+  "summary": "该工作提出 BlueprintAgent v2，以关系级智能体控制为核心，从技术图纸中构建结构化数字资产，重点建模图纸元素之间的关联、约束与层级结构。其价值在于将图纸理解从局部视觉识别提升到可控的结构化生成流程，为工程图纸数字化和下游设计/分析自动化提供更细粒度的 agent 控制能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376852+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-067",
+  "title": "Towards a medical world model: architecture, roadmap and endgame",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26808",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615787+00:00",
+  "collected_at": "2026-12-17T14:57:50.615787+00:00",
+  "summary": "该论文围绕“医疗世界模型”提出架构设想、发展路线图与最终目标，试图将医学知识、患者状态建模、预测与决策规划统一到可模拟临床世界的 AI 框架中。其价值在于为从通用 LLM/辅助诊断工具走向可推理、可评估、可部署的医疗智能体提供系统性参考，并指出数据、评价与落地挑战。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376860+00:00"
+}

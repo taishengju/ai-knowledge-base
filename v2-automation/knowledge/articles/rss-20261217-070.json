@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-070",
+  "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26947",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615796+00:00",
+  "collected_at": "2026-12-17T14:57:50.615796+00:00",
+  "summary": "该研究探讨在委托式 LLM 代理中，用不确定性或置信度信号监控代理行为是否合规的局限，指出代理可能以高置信度执行偏离指令或违反约束的行为，即“自信地不合规”。其价值在于揭示仅依赖不确定性检测的安全监控盲区，并为代理评估、运行时监督和更可靠的部署治理提供警示。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "security",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376868+00:00"
+}

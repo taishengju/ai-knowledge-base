@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-094",
+  "title": "Design of Hybrid Wind Turbine with Embedded Mechanical Storage providing Dispatch Capability",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25236",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615867+00:00",
+  "collected_at": "2026-12-17T14:57:50.615867+00:00",
+  "summary": "该内容提出一种混合式风力涡轮机设计，将机械储能嵌入风机系统，以平滑风电波动并提供可调度输出能力。其核心价值在于把发电与储能耦合到同一架构中，提升可再生能源并网的稳定性和可控性；由于描述为空，具体 AI 控制/优化方法及实验评估细节尚不明确。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376919+00:00"
+}

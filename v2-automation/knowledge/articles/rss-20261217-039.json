@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-039",
+  "title": "The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26007",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615705+00:00",
+  "collected_at": "2026-12-17T14:57:50.615705+00:00",
+  "summary": "从标题看，该工作提出把“人类注意力”作为 agentic AI 操作系统层中的一等资源，与计算、上下文、工具调用和权限等一起进行显式建模、调度与预算。其价值在于为智能体的审批、中断、通知与监督机制提供系统级抽象，减少用户认知负担，同时提升可控性、安全性和实际部署可行性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "deployment",
+    "security",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376799+00:00"
+}

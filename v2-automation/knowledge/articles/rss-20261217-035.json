@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-035",
+  "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25837",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615694+00:00",
+  "collected_at": "2026-12-17T14:57:50.615694+00:00",
+  "summary": "该研究围绕大语言模型的物理推理能力，提出基准评测与智能体增强方法，用于系统评估模型在空间、因果、动力学和物理常识上的表现。其价值在于揭示 LLM 对真实物理规律理解的短板，并提供可复现的评测框架和基于 agent 的改进路径，为具身推理、工具交互和可靠决策研究提供参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376790+00:00"
+}

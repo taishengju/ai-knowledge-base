@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-071",
+  "title": "StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26972",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615799+00:00",
+  "collected_at": "2026-12-17T14:57:50.615799+00:00",
+  "summary": "StatValidBench 提出面向数据分析 Agent 的评测基准，重点衡量其生成的统计结论是否由数据、检验方法和推理过程充分支持，而不只是能否完成图表生成或代码执行类任务。该基准有助于暴露统计方法误用、显著性解释不当和结论过度外推等可靠性问题，为构建更可信的数据分析 Agent 提供标准化评估依据。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376870+00:00"
+}

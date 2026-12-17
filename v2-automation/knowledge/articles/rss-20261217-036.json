@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-036",
+  "title": "Autonomy Levels of AI in Business Operations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25861",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615697+00:00",
+  "collected_at": "2026-12-17T14:57:50.615697+00:00",
+  "summary": "该内容围绕企业运营场景下 AI 自主性的等级划分，讨论从人工监督下的辅助决策到受控自主执行的不同自治层级，以及各层级对决策权、流程介入和治理边界的要求。其价值在于为 AI agent/自动化系统的部署评估、风险控制和落地路线提供可复用框架，使业务与技术团队能更清晰地选择适合的人类监督强度。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "deployment",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376792+00:00"
+}

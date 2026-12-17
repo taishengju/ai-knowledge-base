@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-016",
+  "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25357",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615639+00:00",
+  "collected_at": "2026-12-17T14:57:50.615639+00:00",
+  "summary": "该研究将拓扑斯/范畴论语义作为不同生命周期 BOM 视图之间的形式化“桥”，用于刻画设计、制造、维护等视图的语义映射并验证互操作性。其价值在于为 PLM、数字孪生和知识工程中的异构物料清单数据提供可证明的一致性检查与语义集成基础，降低跨阶段数据转换中的歧义和错误。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376747+00:00"
+}

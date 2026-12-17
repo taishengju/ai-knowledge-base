@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-091",
+  "title": "Zero: Programming Long-Horizon Mathematical Research Across Agents and Tools",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25223",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615859+00:00",
+  "collected_at": "2026-12-17T14:57:50.615859+00:00",
+  "summary": "该工作围绕 Zero 框架，旨在将长周期数学研究任务程序化编排到多个智能体与工具之间，强调问题分解、持续推理与工具协同。其核心价值是把复杂数学研究从单次 LLM 回答扩展为可协调、可迭代的 agentic workflow，为自动化科学发现与长程推理系统提供工程化路径。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "tool-use",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376912+00:00"
+}

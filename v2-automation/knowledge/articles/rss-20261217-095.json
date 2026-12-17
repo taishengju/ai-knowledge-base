@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-095",
+  "title": "Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25240",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615870+00:00",
+  "collected_at": "2026-12-17T14:57:50.615870+00:00",
+  "summary": "该论文提出 Web Automatic Investigator（WAI），一个面向监管/合规场景的智能体框架，旨在自动调查网页内容并对文本、视觉等多模态线索进行联合分析。其核心价值在于把 agent 的自主规划、工具使用与多模态推理引入网页合规审查，减少人工巡检成本并提升评估覆盖度与一致性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376922+00:00"
+}

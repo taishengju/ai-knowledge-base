@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-068",
+  "title": "Studying Mathematical Reasoning through the Gadget Game",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26859",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615790+00:00",
+  "collected_at": "2026-12-17T14:57:50.615790+00:00",
+  "summary": "该工作以 Gadget Game 作为受控任务与评测环境，研究模型在数学推理中的抽象、组合和逐步推导能力，而不只关注最终答案正确率。其价值在于提供可复现、可调难度的实验框架，帮助区分记忆式模式匹配与真正的推理泛化，并为 LLM 数学能力诊断和改进提供依据。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376863+00:00"
+}

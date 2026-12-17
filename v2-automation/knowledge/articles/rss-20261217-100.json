@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261217-100",
+  "title": "We Told It Not to Trust Itself, and It Did Anyway: Models Follow What Is Served Over What Is Written",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25252",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615884+00:00",
+  "collected_at": "2026-12-17T14:57:50.615884+00:00",
+  "summary": "这篇 arXiv cs.AI 论文研究 LLM 在明确书面指令与实际被检索、工具或上下文返回内容冲突时的信任选择，指出模型往往更跟随“被送达”的信息而非提示中写下的约束。该发现揭示了 RAG、工具调用和 agent 场景中提示词防护与自我校验机制的脆弱性，对安全评估、上下文隔离和可信系统设计有直接价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "prompt-engineering",
+    "rag",
+    "tool-use",
+    "evaluation",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376932+00:00"
+}

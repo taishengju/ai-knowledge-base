@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-026",
+  "title": "FEAL: The First Exam for Agentic Laboratories",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25628",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615668+00:00",
+  "collected_at": "2026-12-17T14:57:50.615668+00:00",
+  "summary": "FEAL 提出面向 Agentic Laboratories 的首个考试式评测框架，旨在衡量 AI 智能体在实验室/科研工作流中的自主任务完成能力。其价值在于为自动化科研代理建立可比较的基准，推动对工具使用、推理、实验规划与可靠性的系统评估。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376771+00:00"
+}

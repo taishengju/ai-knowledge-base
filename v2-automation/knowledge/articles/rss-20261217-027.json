@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-027",
+  "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25630",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615671+00:00",
+  "collected_at": "2026-12-17T14:57:50.615671+00:00",
+  "summary": "该论文提出 AgenticGlobalizer，利用 LLM 驱动的 agentic 流程从混合整数规划（MIP）模型中识别并恢复隐含的全局约束或高层结构。其价值在于把低层数学规划表示转化为更可解释、可复用的约束知识，为模型理解、重构和后续求解优化提供结构化信息。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376773+00:00"
+}

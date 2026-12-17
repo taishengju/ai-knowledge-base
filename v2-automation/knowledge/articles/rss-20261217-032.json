@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-032",
+  "title": "What Is in a Likelihood? Format, Confidence and Knowledge in Models of Human Behaviour",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25787",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615685+00:00",
+  "collected_at": "2026-12-17T14:57:50.615685+00:00",
+  "summary": "该论文围绕人类行为模型中的似然函数含义展开，分析输出格式、置信度表达与知识状态如何共同影响模型似然及由此得到的评估结论。其价值在于提醒研究者不要将高似然简单等同于对人类行为的准确建模，为设计更可靠的评估指标和解释模型行为提供方法论依据。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376783+00:00"
+}

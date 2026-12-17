@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-058",
+  "title": "The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26458",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615760+00:00",
+  "collected_at": "2026-12-17T14:57:50.615760+00:00",
+  "summary": "该工作提出 DORY：一个基于 SKOS 的统一叙词表，用于整理和规范 AI 研究中与 memory 相关的定义、术语及其关系。其价值在于缓解 agent、LLM 与知识表示场景中记忆概念的碎片化，为系统比较、语义互操作和评测提供共同词汇基础。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376841+00:00"
+}

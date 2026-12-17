@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-084",
+  "title": "SIRCL: Systematic Prompt Design for Single-Inference Root Cause Localization in Microservices",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25183",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615839+00:00",
+  "collected_at": "2026-12-17T14:57:50.615839+00:00",
+  "summary": "SIRCL 提出一种系统化提示设计方法，利用 LLM 在单次推理中完成微服务故障根因定位，避免依赖多轮交互式推理或复杂代理流程。其价值在于将提示结构、故障上下文和定位约束规范化，以降低推理延迟与运维成本，并提升 AIOps 场景下根因分析的可复现性和实用性。",
+  "score": 7,
+  "tags": [
+    "prompt-engineering",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376898+00:00"
+}

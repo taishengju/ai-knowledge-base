@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261217-093",
+  "title": "Generative pretraining and measurement calibration for recovery of electroencephalographic contrasts",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25230",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615864+00:00",
+  "collected_at": "2026-12-17T14:57:50.615864+00:00",
+  "summary": "该研究将生成式预训练与测量校准结合，用于从脑电图（EEG）信号中恢复可区分的神经活动对比，重点缓解噪声、个体差异或测量偏差导致的信号退化问题。其价值在于通过预训练表征和校准机制提升 EEG 对比信号的可恢复性与跨测量条件稳定性，为脑机接口、认知神经科学和神经信号评估提供更可靠的方法。",
+  "score": 7,
+  "tags": [
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376917+00:00"
+}

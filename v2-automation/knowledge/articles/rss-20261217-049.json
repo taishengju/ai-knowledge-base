@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-049",
+  "title": "Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26283",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615735+00:00",
+  "collected_at": "2026-12-17T14:57:50.615735+00:00",
+  "summary": "该工作围绕以奖励信号作为统一机制，对 Agentic AI 系统进行对抗性评估与安全加固，将红队攻击、失败模式搜索和防御优化纳入可优化的奖励目标视角。其核心价值是为具备规划、推理和工具调用能力的智能体提供可扩展的评测与硬化路径，系统性发现薄弱环节并提升在恶意或异常环境下的鲁棒性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "security",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376821+00:00"
+}

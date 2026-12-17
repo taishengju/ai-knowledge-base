@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-011",
+  "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25198",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615624+00:00",
+  "collected_at": "2026-12-17T14:57:50.615624+00:00",
+  "summary": "该工作提出一种自我改进的 Rubric 生成代理，面向机器学习论文复现场景，自动构建并迭代优化用于衡量复现质量的评价量表/检查项。其价值在于将复现评估从人工经验性判断转化为可迭代、可标准化的代理流程，提升实验复现评价的一致性与可扩展性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376736+00:00"
+}

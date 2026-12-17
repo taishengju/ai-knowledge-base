@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-048",
+  "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26213",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615732+00:00",
+  "collected_at": "2026-12-17T14:57:50.615732+00:00",
+  "summary": "该研究围绕数字世界模型，尝试学习云基础设施的运行“物理规律”，以对系统状态、资源变化和潜在故障进行前瞻性预测。其价值在于将世界模型的环境模拟与推理能力用于云端运维和自治决策，可支撑容量规划、异常预警与调度优化；由于描述为空，具体方法和实证效果仍需论文正文确认。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "reasoning",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376819+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-031",
+  "title": "An evidence-traceable knowledge graph of dengue research cases",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25748",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615683+00:00",
+  "collected_at": "2026-12-17T14:57:50.615683+00:00",
+  "summary": "该研究面向登革热研究案例构建证据可追溯的知识图谱，将研究案例中的实体、关系及其来源证据关联起来，形成可验证的结构化知识网络。其核心价值在于提升科研知识检索、证据链追踪和基于证据的推理可解释性，为生物医学文献分析与可信 AI 应用提供基础。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376781+00:00"
+}

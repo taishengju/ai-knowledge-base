@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-028",
+  "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25636",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615674+00:00",
+  "collected_at": "2026-12-17T14:57:50.615674+00:00",
+  "summary": "该内容介绍 Apriel Agent 的预览版本，重点面向企业代理场景探索高效后训练方法，以较低适配成本提升 LLM 代理在业务任务中的执行能力。其价值在于把模型后训练、工具使用与企业部署需求结合起来，为企业级 agent 的定制与落地提供更实用的路径。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "fine-tuning",
+    "llm",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376775+00:00"
+}

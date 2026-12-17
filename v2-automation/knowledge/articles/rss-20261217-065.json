@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-065",
+  "title": "An Email-Based Marine Data-Science Agent",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26727",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615781+00:00",
+  "collected_at": "2026-12-17T14:57:50.615781+00:00",
+  "summary": "该内容指向一个以电子邮件为交互入口的海洋数据科学智能体，用户可通过自然语言邮件提交数据查询、分析或可视化任务，由 LLM 驱动的 agent 规划步骤并调用数据科学工具完成处理。其价值在于把异步、低门槛的邮件工作流与领域数据分析自动化结合，降低海洋科研人员使用复杂数据管线和编程工具的门槛，并便于集成到现有科研协作流程。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376856+00:00"
+}

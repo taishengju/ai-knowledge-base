@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-079",
+  "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27096",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615824+00:00",
+  "collected_at": "2026-12-17T14:57:50.615824+00:00",
+  "summary": "CyberMaze 提出自动生成多主机 CTF 攻防场景的框架，用于构建可扩展、贴近真实网络环境的 AI Agent 评测与训练任务，降低复杂靶场的人工设计成本。其价值在于把跨主机依赖、渗透测试链路以及工具调用、推理规划等能力纳入标准化基准，帮助系统评估 agent 在安全任务中的执行、泛化与鲁棒性。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "security",
+    "evaluation",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376887+00:00"
+}

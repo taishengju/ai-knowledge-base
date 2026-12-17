@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-059",
+  "title": "Loop-PNN: Recurrent Depth for Physics-Based Oscillator Networks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26501",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615763+00:00",
+  "collected_at": "2026-12-17T14:57:50.615763+00:00",
+  "summary": "该论文围绕 Loop-PNN 架构，探索在基于物理的振荡器网络中引入循环深度，通过反复迭代同一物理动力学模块来扩展有效计算深度。其价值在于以较低参数或硬件开销增强非线性表达与时序动力学建模能力，为物理启发计算和迭代推理架构提供新的深度扩展路径。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376843+00:00"
+}

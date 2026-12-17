@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-046",
+  "title": "When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26098",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615726+00:00",
+  "collected_at": "2026-12-17T14:57:50.615726+00:00",
+  "summary": "这篇 arXiv 论文关注 LLM 数学推理中错误草稿会长期残留并污染后续决策或训练信号的问题，提出 Markov-Consistent Policy Optimization，使策略优化在状态转移和草稿历史处理上保持马尔可夫一致性。其价值在于旨在减少不一致轨迹带来的错误信用分配，提升长链推理训练的稳定性和可靠性，为数学推理策略学习提供更严谨的优化框架。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "reasoning",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376815+00:00"
+}

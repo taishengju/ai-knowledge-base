@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-073",
+  "title": "Search-and-Learn Faster by Rerooting Levin Tree Search",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27053",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615805+00:00",
+  "collected_at": "2026-12-17T14:57:50.615805+00:00",
+  "summary": "该工作围绕 Levin Tree Search 提出 rerooting（重根化）机制，在 search-and-learn 迭代中重新组织或复用树搜索结构，以减少重复展开并更快积累有效搜索经验。其价值在于提升启发式或策略学习的样本效率与收敛速度，对依赖树搜索的规划、推理和组合搜索问题具有较强算法意义。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376874+00:00"
+}

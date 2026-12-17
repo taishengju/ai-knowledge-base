@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-055",
+  "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26424",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615751+00:00",
+  "collected_at": "2026-12-17T14:57:50.615751+00:00",
+  "summary": "该内容围绕在机器码层面对 Signal 的安全属性进行形式化验证，重点是把安全保证从协议设计或源码层延伸到最终可执行代码，覆盖编译器与底层实现引入的潜在风险。其价值在于为高安全通信软件提供更接近实际运行形态的可证明保障，并展示形式化方法/自动推理在真实安全关键系统中的应用。",
+  "score": 8,
+  "tags": [
+    "security",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376835+00:00"
+}

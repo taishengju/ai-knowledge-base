@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-030",
+  "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25663",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615680+00:00",
+  "collected_at": "2026-12-17T14:57:50.615680+00:00",
+  "summary": "NavRSI 旨在在多目标设定下对 agent harness（代理脚手架/执行框架）进行递归自改进，核心是让代理系统自动迭代提示、工具使用、控制流程和评估策略，而不只是优化底层模型参数。其价值在于把性能、成本、鲁棒性等目标纳入统一的导航与优化过程，为自动化设计和持续改进 LLM agent 系统提供系统化框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "evaluation",
+    "prompt-engineering"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376779+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-008",
+  "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25152",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615575+00:00",
+  "collected_at": "2026-12-17T14:57:50.615575+00:00",
+  "summary": "RSIGraph 提出一种递归式自我改进规划器，面向大规模图推理任务，通过规划、反馈与迭代优化来分解复杂图问题并改进推理策略。其价值在于提升图结构推理的可扩展性与鲁棒性，减少一次性推理或固定流程在复杂图上的性能瓶颈，适合 agent/LLM 规划与推理方向关注。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376728+00:00"
+}

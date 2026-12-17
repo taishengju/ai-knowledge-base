@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-001",
+  "title": "AI undermines decades of research on effective problem solving",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-17T14:57:50.292298+00:00",
+  "collected_at": "2026-12-17T14:57:50.292298+00:00",
+  "summary": "该内容围绕 AI 对数十年来有效问题解决研究的冲击展开，可能重新审视传统启发式、认知训练和解题策略在智能系统时代的有效性。其价值在于引发对 reasoning 能力、评估方法和人机协作问题解决范式的反思，但缺少描述使具体技术细节与实证结论不明确。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376720+00:00"
+}

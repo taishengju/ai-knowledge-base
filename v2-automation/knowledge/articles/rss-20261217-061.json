@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-061",
+  "title": "ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26541",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615769+00:00",
+  "collected_at": "2026-12-17T14:57:50.615769+00:00",
+  "summary": "该工作提出 ProSeek-Bench，用于评测移动代理在任务执行中能否判断需要主动寻找哪些信息，以及何时采取主动行为。它把移动 agent 的评测从单纯任务完成扩展到信息需求识别与主动性时机判断，有助于衡量和改进更可靠的自主手机助手。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376847+00:00"
+}

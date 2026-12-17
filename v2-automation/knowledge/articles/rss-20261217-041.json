@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-041",
+  "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26013",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615712+00:00",
+  "collected_at": "2026-12-17T14:57:50.615712+00:00",
+  "summary": "ModCue 关注 LLM 多智能体系统中的失败归因问题，提出以模型化方式识别导致任务失败的关键代理、步骤或责任线索。其价值在于提升复杂多智能体工作流的可诊断性与评估能力，为系统调试、可靠性分析和后续优化提供依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "multi-agent",
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376804+00:00"
+}

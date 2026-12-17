@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-081",
+  "title": "Sampling a Language Model by Perturbing Its Weights",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27227",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615830+00:00",
+  "collected_at": "2026-12-17T14:57:50.615830+00:00",
+  "summary": "该工作探讨通过扰动语言模型权重来构造采样过程，将生成或模型行为的随机性从传统的 token 级解码扩展到参数空间。其价值在于为生成多样性、不确定性估计、模型集成与鲁棒性分析提供新的研究视角，并可能启发参数级生成控制方法。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376891+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-050",
+  "title": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26341",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615738+00:00",
+  "collected_at": "2026-12-17T14:57:50.615738+00:00",
+  "summary": "该研究主张将 AI 系统中的价值从单一标签或固定偏好扩展为跨群体、跨情境的分布式画像，以捕捉不同人群和场景下价值判断的异质性与不确定性。其价值在于为 LLM 的价值对齐、评测和偏差分析提供更细粒度的框架，避免用过度简化的标签掩盖群体差异和上下文依赖。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376824+00:00"
+}

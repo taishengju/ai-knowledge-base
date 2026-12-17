@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-014",
+  "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25282",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615633+00:00",
+  "collected_at": "2026-12-17T14:57:50.615633+00:00",
+  "summary": "该工作提出 RoVeRSI，一种面向批量数据流的滚动验证式递归自改进框架，旨在从噪声反馈中持续筛选可靠信号并迭代提升模型/智能体表现。其核心价值在于通过滚动验证降低错误反馈累积和自训练漂移风险，为流式、弱监督环境下的稳健自我改进提供机制。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "fine-tuning",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376743+00:00"
+}

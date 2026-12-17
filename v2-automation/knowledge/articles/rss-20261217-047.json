@@ -1,0 +1,15 @@
+{
+  "id": "rss-20261217-047",
+  "title": "PhiMixer: Forecast-Origin Phase Conditioning for Long-Term Time-Series Forecasting",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26191",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615729+00:00",
+  "collected_at": "2026-12-17T14:57:50.615729+00:00",
+  "summary": "PhiMixer 面向长期时间序列预测，提出以预测起点的相位信息作为条件来调制模型，从而更好处理周期性、季节性和相位偏移对远期预测的影响。其价值在于把 forecast-origin 的相位先验显式注入 Mixer 类架构，可能提升跨周期泛化与长期预测稳定性；但当前仅有标题信息，缺少实验细节与结果验证。",
+  "score": 7,
+  "tags": [],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376817+00:00"
+}

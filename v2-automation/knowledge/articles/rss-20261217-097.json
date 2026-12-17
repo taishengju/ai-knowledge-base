@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-097",
+  "title": "Wikis That Disagree: Pluralism as a Representation Primitive for Deliberative Knowledge Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25242",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615876+00:00",
+  "collected_at": "2026-12-17T14:57:50.615876+00:00",
+  "summary": "该论文提出将“分歧/多元观点”作为知识表示的一等原语，用多个会相互不一致的 wiki 显式保存不同立场、来源、上下文和争议，而不是把知识压平成单一事实。其价值在于为审议式知识系统提供更透明、可追溯的冲突建模能力，使检索、推理和决策过程能围绕争议进行协商与解释，对 RAG、多视角推理和多代理审议系统有启发。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "reasoning",
+    "multi-agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376926+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-043",
+  "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.26032",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615717+00:00",
+  "collected_at": "2026-12-17T14:57:50.615717+00:00",
+  "summary": "该工作围绕移动 GUI Agent 的端侧视觉语言模型（VLM）推理，重新审视低延迟场景下的感知、理解与动作决策链路，目标是减少端侧多模态推理带来的交互延迟。其价值在于将实时 GUI 自动化、端侧部署约束与隐私/离线可用性优势结合起来，为移动端多模态 Agent 的系统设计和推理优化提供参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376808+00:00"
+}

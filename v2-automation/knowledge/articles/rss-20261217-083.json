@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-083",
+  "title": "FirmSafeEval: A Framework for Inconsistency Reporting in Multilingual Safety Evaluations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25178",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:57:50.615836+00:00",
+  "collected_at": "2026-12-17T14:57:50.615836+00:00",
+  "summary": "FirmSafeEval 提出一个面向多语言安全评估的不一致性报告框架，关注模型或评测流程在不同语言与评估设置下出现的安全结果差异。其核心价值是将跨语言安全评测中的不一致现象系统化记录、比较和披露，提升 LLM 安全评估的可复现性、透明度和可信度。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "security",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T16:40:47.376896+00:00"
+}
