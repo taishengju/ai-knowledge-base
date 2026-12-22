@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261222-082",
+  "title": "Rethinking Data Generation for Long-Horizon Tool Calling",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32892",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993695+00:00",
+  "collected_at": "2026-12-22T15:41:34.993695+00:00",
+  "summary": "该工作围绕长时程工具调用场景中的数据生成问题，重新审视如何构造覆盖多步规划、工具依赖、状态变化和错误恢复的训练/评测数据。其价值在于为 LLM Agent 的工具使用能力提供更贴近真实任务复杂度的监督信号，可能提升长链路任务中的推理、决策与执行鲁棒性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "llm",
+    "reasoning",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955658+00:00"
+}

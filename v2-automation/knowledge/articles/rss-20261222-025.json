@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-025",
+  "title": "FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31805",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993480+00:00",
+  "collected_at": "2026-12-22T15:41:34.993480+00:00",
+  "summary": "该工作提出 FlowGMAE 框架，将物理约束引入虚拟传感与自监督重建，用于推断传感器覆盖之外的物理场/系统状态并检测异常。其核心价值是把物理一致性先验与表示学习结合，缓解稀疏传感部署下的监测盲区，提升异常检测在未见区域的泛化与可信度。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955513+00:00"
+}

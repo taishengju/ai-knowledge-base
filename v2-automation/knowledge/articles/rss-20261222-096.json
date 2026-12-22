@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261222-096",
+  "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33372",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993744+00:00",
+  "collected_at": "2026-12-22T15:41:34.993744+00:00",
+  "summary": "FrontierAnimation 提出面向复杂 2D/3D 动画任务的基准，用于系统评估编码智能体在生成、调试和组织动画代码时的能力边界。该工作将动画创作转化为对代码生成、空间/视觉推理、长程规划和工具使用的综合测试，揭示当前 agent 在高难度、多步骤视觉编程场景中的局限，并为后续评测和改进提供统一参照。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "code-generation",
+    "evaluation",
+    "reasoning",
+    "vision",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955693+00:00"
+}

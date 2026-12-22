@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-100",
+  "title": "M$^3$MoE: Multi-Level Routing Capacity Allocation for Extremely Sparse Multimodal MoE Inference",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33424",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993758+00:00",
+  "collected_at": "2026-12-22T15:41:34.993758+00:00",
+  "summary": "该工作面向极稀疏多模态 MoE 推理，研究多层次路由容量分配，以协调不同层级路由中的专家激活与计算资源。其核心价值在于缓解稀疏激活下的负载不均和容量浪费，提升多模态大模型推理的效率、可扩展性与部署实用性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955702+00:00"
+}

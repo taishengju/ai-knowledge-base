@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-071",
+  "title": "RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32443",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993654+00:00",
+  "collected_at": "2026-12-22T15:41:34.993654+00:00",
+  "summary": "RAPID 面向 LLM 自回归推理中的 KV cache 内存与带宽瓶颈，提出仅利用上下文本身进行极端压缩，同时保持接近完整缓存的生成质量。其价值在于降低长上下文推理的显存占用和部署成本，提升吞吐与可扩展性，并缓解 KV cache 成为长上下文服务核心瓶颈的问题。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955629+00:00"
+}

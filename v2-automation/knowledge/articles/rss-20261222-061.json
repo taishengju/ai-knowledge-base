@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-061",
+  "title": "Knowledge-Guided On-Policy Self Distillation for Medical MLLMs Continual Learning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32340",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993616+00:00",
+  "collected_at": "2026-12-22T15:41:34.993616+00:00",
+  "summary": "该研究面向医学多模态大语言模型的持续学习，提出知识引导的 on-policy 自蒸馏方法：从模型当前策略产生的数据中进行自蒸馏，并用医学知识或先验约束学习过程。其价值在于缓解持续更新中的灾难性遗忘和知识偏移，减少对外部教师模型或大规模标注的依赖，同时提升新任务适应与旧能力保持。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955605+00:00"
+}

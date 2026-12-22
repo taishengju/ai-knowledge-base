@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-054",
+  "title": "Cell-RSI: Recursive Self-Improvement Agents for Cell State Evolution in Embryo Development",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32220",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993590+00:00",
+  "collected_at": "2026-12-22T15:41:34.993590+00:00",
+  "summary": "该工作提出 Cell-RSI，将递归自我改进的智能体用于建模和推演胚胎发育中的细胞状态演化，强调通过迭代反馈让智能体持续改进对细胞状态转移的表示或策略。其价值在于把 RSI/agent 范式引入生物发育动力学，为复杂多细胞系统的自适应模拟与机制探索提供新的计算框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955587+00:00"
+}

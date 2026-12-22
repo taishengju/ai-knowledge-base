@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-040",
+  "title": "STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32024",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993538+00:00",
+  "collected_at": "2026-12-22T15:41:34.993538+00:00",
+  "summary": "STAGE 提出从少量任务示例出发，规模化生成任务特定的 LoRA 适配器，将 few-shot 信息转化为参数高效微调模块，而不是仅依赖提示或逐任务训练。其价值在于降低新任务定制 LLM 的训练和数据成本，并提升 LoRA 适配在多样化任务上的可扩展性与迁移效率。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955553+00:00"
+}

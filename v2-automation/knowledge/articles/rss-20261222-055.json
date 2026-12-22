@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-055",
+  "title": "AMHSTrafficLab: An Industrial Benchmark for Routing and Regional Traffic Control in Large-Scale Resource-Competitive Transport Networks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32236",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993593+00:00",
+  "collected_at": "2026-12-22T15:41:34.993593+00:00",
+  "summary": "该工作提出 AMHSTrafficLab，一个面向大规模资源竞争运输网络的工业级基准，聚焦路径规划（routing）与区域交通控制问题。其价值在于提供贴近真实工业约束的标准化评估场景，便于比较智能体、多智能体协同、调度与优化算法在复杂交通/物流网络中的效果。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "multi-agent",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955590+00:00"
+}

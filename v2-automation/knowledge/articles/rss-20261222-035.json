@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-035",
+  "title": "Linguistic Cartography: Metric Spatial and Hierarchical Platial Representations in Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31962",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993519+00:00",
+  "collected_at": "2026-12-22T15:41:34.993519+00:00",
+  "summary": "该研究围绕语言模型中的“语言制图”问题，分析模型是否形成度量化的空间表征以及层级化的地点/场所表征。其价值在于为理解 LLM 内部地理与空间知识的组织方式、评估空间推理能力和提升表征可解释性提供分析框架。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955541+00:00"
+}

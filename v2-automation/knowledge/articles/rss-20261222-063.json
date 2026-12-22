@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-063",
+  "title": "Staged directed acyclic graphs for context-specific causal discovery in health data",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32378",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993624+00:00",
+  "collected_at": "2026-12-22T15:41:34.993624+00:00",
+  "summary": "该研究围绕健康数据中的上下文特定因果发现，使用 staged directed acyclic graphs 来表示不同情境下共享或变化的条件分布与因果依赖。其价值在于把传统 DAG 难以表达的上下文约束纳入结构化因果建模，有望提升高维、异质医疗数据中因果结构学习的可解释性与效率。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955610+00:00"
+}

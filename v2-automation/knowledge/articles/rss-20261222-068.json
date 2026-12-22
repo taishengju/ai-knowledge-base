@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261222-068",
+  "title": "Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32428",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993643+00:00",
+  "collected_at": "2026-12-22T15:41:34.993643+00:00",
+  "summary": "该内容围绕持久 AI 记忆的可信度测量，聚焦访问、时效性、召回和私有记忆等维度，面向由人和智能体共同组成的协作团队。其价值在于为多智能体系统中的长期记忆、权限隔离、信息新鲜度与可检索性提供可审计的信任框架，帮助构建更可靠、安全的人机协作记忆基础设施。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "evaluation",
+    "rag",
+    "llm",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955622+00:00"
+}

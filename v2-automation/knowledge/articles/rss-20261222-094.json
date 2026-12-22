@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-094",
+  "title": "Personalization in the Age of Large Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33295",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993738+00:00",
+  "collected_at": "2026-12-22T15:41:34.993738+00:00",
+  "summary": "该内容围绕大模型时代的个性化问题展开，可能涉及用户偏好建模、上下文适配以及通过微调、提示或检索增强等方式让通用模型服务特定用户/场景。其价值在于梳理个性化与大模型结合的技术路径、应用机会和挑战，为构建更贴合用户需求的智能系统提供参考。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "prompt-engineering",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955688+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-011",
+  "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31555",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993426+00:00",
+  "collected_at": "2026-12-22T15:41:34.993426+00:00",
+  "summary": "该研究基于 Cam-CAN 数据集，将 fMRI 功能连接构建为图结构，并使用图神经网络与临床测量进行多模态融合，用于抑郁筛查。其价值在于在提升筛查与评估能力的同时引入可解释性，帮助识别与抑郁相关的脑连接模式和临床因素。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955479+00:00"
+}

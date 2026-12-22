@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-051",
+  "title": "R2GSkills: Circuit Dataset Construction Harness with Repair Knowledge",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32188",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993579+00:00",
+  "collected_at": "2026-12-22T15:41:34.993579+00:00",
+  "summary": "R2GSkills 提出一个面向电路任务的数据集构建 harness，将修复知识纳入样本构造与标注流程，用于系统化生成带有错误诊断和迭代修复信号的技能数据。其价值在于为 AI 模型或 agent 在电路理解、问题定位与修复能力上的训练和评测提供可复用的数据基础设施。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "tool-use",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955580+00:00"
+}

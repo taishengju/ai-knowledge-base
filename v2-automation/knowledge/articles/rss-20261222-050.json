@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-050",
+  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32186",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993575+00:00",
+  "collected_at": "2026-12-22T15:41:34.993575+00:00",
+  "summary": "ReSink 分析混合 LLM 中保留 recurrent state 为什么会破坏 attention sinks，聚焦循环状态复用与 Transformer 注意力稳定机制之间的冲突。其价值在于解释混合注意力/循环架构在长上下文或流式推理中的失效原因，并为恢复 sink 机制、改进架构设计和状态管理提供依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955578+00:00"
+}

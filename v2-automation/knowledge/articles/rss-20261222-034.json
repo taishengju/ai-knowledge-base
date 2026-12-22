@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-034",
+  "title": "Skill2Env: Reinforcing Agents with Collective Skills",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31936",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993514+00:00",
+  "collected_at": "2026-12-22T15:41:34.993514+00:00",
+  "summary": "该 arXiv cs.AI 工作围绕智能体的技能复用与强化学习训练，核心思路是将群体/集合式技能转化为可交互环境或训练信号，以提升 agent 的能力获取与泛化效率。其价值在于把分散技能组织成可复用训练场景，为复杂任务中的 agent 强化、技能组合和策略学习提供系统化路径。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955539+00:00"
+}

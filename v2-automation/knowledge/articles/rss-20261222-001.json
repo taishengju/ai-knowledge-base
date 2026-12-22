@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261222-001",
+  "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://news.ycombinator.com/item?id=51004044",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-22T15:41:34.787612+00:00",
+  "collected_at": "2026-12-22T15:41:34.787612+00:00",
+  "summary": "这是一则 Hacker News 社区提问，讨论是否应增加一个不包含 AI 内容的首页，以缓解 AI/LLM 话题对技术社区信息流的占据。其价值主要在于反映 AI 内容过载下的内容过滤、信息流分流和社区注意力治理需求，而非提出具体算法或系统实现。",
+  "score": 4,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955455+00:00"
+}

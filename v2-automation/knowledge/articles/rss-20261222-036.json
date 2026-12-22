@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-036",
+  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31967",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993523+00:00",
+  "collected_at": "2026-12-22T15:41:34.993523+00:00",
+  "summary": "该 arXiv 内容围绕 Organizational AGI 概念，将视角从单个自主 Agent 扩展到由多个智能体组成的组织级智能系统，重点指向角色分工、协作机制、治理结构与自演化能力。其价值在于为可持续适应、自我改进和规模化协同的 AI 组织提供概念框架，连接自主智能体、多智能体系统与组织计算研究。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955543+00:00"
+}

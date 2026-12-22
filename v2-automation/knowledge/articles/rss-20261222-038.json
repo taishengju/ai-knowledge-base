@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261222-038",
+  "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31986",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993531+00:00",
+  "collected_at": "2026-12-22T15:41:34.993531+00:00",
+  "summary": "该研究围绕全模态大语言模型中的可迁移交互能力学习，探索如何让模型在文本、视觉、音频等不同模态及交互场景间复用工具使用、环境交互或任务协作能力。其价值在于提升 omni-modal LLM 的泛化性与 agent 化能力，减少针对每个模态或任务单独训练/适配的成本。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "tool-use",
+    "vision",
+    "audio"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955548+00:00"
+}

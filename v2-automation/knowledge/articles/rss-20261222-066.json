@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-066",
+  "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32416",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993635+00:00",
+  "collected_at": "2026-12-22T15:41:34.993635+00:00",
+  "summary": "该 arXiv 工作提出 DuplexCUA-Bench，一个面向计算机使用任务的全双工语音代理评测基准，重点衡量代理在实时双向语音交互中执行 GUI/工具操作的能力。其价值在于将低延迟语音轮次控制、打断处理、任务规划与 computer-use 行为纳入统一评估，为比较语音驱动 agent 的真实交互可用性提供标准。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "audio",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955617+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-099",
+  "title": "Escaping the All-Fail Dead Zone: On-Policy Self-Distillation for Agentic Abstention",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33416",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993755+00:00",
+  "collected_at": "2026-12-22T15:41:34.993755+00:00",
+  "summary": "该研究关注智能体训练中的“全失败死区”：当所有采样轨迹都失败时，传统依赖成功轨迹或奖励信号的方法难以提供有效学习信号。论文提出 on-policy self-distillation，让模型利用当前策略自生成的行为与信号学习 agentic abstention，即在不可解或高不确定任务中主动弃权。其价值在于提升 LLM/agent 的可靠性、校准与安全性，并扩展稀疏或无正反馈场景下的可训练性。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955700+00:00"
+}

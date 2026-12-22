@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-091",
+  "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33171",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993727+00:00",
+  "collected_at": "2026-12-22T15:41:34.993727+00:00",
+  "summary": "该工作围绕 PostTrainBench-Pro 基准，评估 AI Agent 在受控计算预算下能否通过后训练获得或增强特定领域能力。其价值在于将自动化后训练流程、算力约束与领域能力评测结合起来，为比较不同 Agent 策略、训练方法和泛化效果提供标准化实验框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955681+00:00"
+}

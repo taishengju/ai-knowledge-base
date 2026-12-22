@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-046",
+  "title": "Learning Composable Transition Representations for Visual Navigation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32110",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993561+00:00",
+  "collected_at": "2026-12-22T15:41:34.993561+00:00",
+  "summary": "该研究围绕视觉导航中的状态/视角转移建模，学习可组合的转移表示，使局部导航经验能够被复用并组合成更长程的规划能力。其价值在于将导航决策从单纯端到端策略学习转向结构化、可迁移的表示学习，有望提升未见环境泛化、样本效率和规划鲁棒性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955568+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261222-065",
+  "title": "Topology Is All You Need in Latent Spaces: Exact Predictive Shape from Hamiltonian Rollouts to Zeta Arithmetic",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32411",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993631+00:00",
+  "collected_at": "2026-12-22T15:41:34.993631+00:00",
+  "summary": "该内容据标题推断，围绕潜空间中的拓扑结构，尝试用哈密顿 rollout 与 zeta 算术建立可精确描述预测形状的数学框架。其潜在价值是为表示学习和推理模型的潜空间几何提供理论化、可计算的分析视角；但描述为空，具体方法、实验验证与适用范围无法确认。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955615+00:00"
+}

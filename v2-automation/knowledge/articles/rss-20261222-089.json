@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-089",
+  "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33108",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993721+00:00",
+  "collected_at": "2026-12-22T15:41:34.993721+00:00",
+  "summary": "该内容围绕基于能量的约束满足问题，研究随机约束采样方法，并通过两阶段分析框架刻画采样过程或理论性质。其价值在于为能量模型中的约束传播、概率采样与近似推理提供更系统的理解，可服务于复杂约束优化和 AI 推理算法设计。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955676+00:00"
+}

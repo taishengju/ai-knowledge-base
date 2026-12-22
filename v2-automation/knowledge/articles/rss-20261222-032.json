@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261222-032",
+  "title": "DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31885",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993507+00:00",
+  "collected_at": "2026-12-22T15:41:34.993507+00:00",
+  "summary": "DFAR 提出一种无需示范轨迹的智能体强化学习框架，面向视觉丰富文档问答，通过课程式奖励由易到难引导模型学习文档理解、推理与行动策略。其价值在于降低对人工示范或标注轨迹的依赖，并有望提升复杂版面、图表和文本混合文档场景下的训练稳定性与问答表现。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning",
+    "reasoning",
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955534+00:00"
+}

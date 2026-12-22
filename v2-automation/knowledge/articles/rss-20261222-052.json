@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261222-052",
+  "title": "A Unified Theoretical Framework for AI-Empowered Research: Unifying Ecosystems, Processes, Collaborations, and Thinking Paradigms",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32208",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993583+00:00",
+  "collected_at": "2026-12-22T15:41:34.993583+00:00",
+  "summary": "该论文提出一个面向 AI 赋能研究的统一理论框架，试图把研究生态系统、研究流程、协作模式以及思维/推理范式纳入同一分析视角。其核心价值在于为理解、设计和比较 AI 辅助科研系统提供结构化概念基础，但更偏理论整合而非具体算法或实证突破。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "reasoning",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955583+00:00"
+}

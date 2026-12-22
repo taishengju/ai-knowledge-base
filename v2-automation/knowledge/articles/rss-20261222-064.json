@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-064",
+  "title": "Coconut Tree: Adaptive Branching for Continuous Latent Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32386",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993627+00:00",
+  "collected_at": "2026-12-22T15:41:34.993627+00:00",
+  "summary": "从标题看，Coconut Tree 提出一种面向连续潜在推理的自适应分支框架，在潜在空间推理过程中动态决定分支扩展与计算资源分配，以探索多条推理路径。其核心价值在于减少固定分支宽度或离散链式推理带来的计算浪费，提升复杂推理任务中的效率、覆盖率和鲁棒性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955612+00:00"
+}

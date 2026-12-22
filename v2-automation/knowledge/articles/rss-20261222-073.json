@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-073",
+  "title": "Reasoning under a cover text: the \"last-loop\" memory of a looped transformer can make its chain of thought silent about its computation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32448",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993662+00:00",
+  "collected_at": "2026-12-22T15:41:34.993662+00:00",
+  "summary": "该内容分析循环 Transformer 如何利用「最后一轮」循环中的记忆承载实际计算，使显式思维链可以在掩护文本下对真实推理过程保持沉默。其价值在于揭示 chain-of-thought 忠实性与可监控性的局限，对模型可解释性、隐藏推理检测和安全审计具有重要启发。",
+  "score": 8,
+  "tags": [
+    "reasoning",
+    "llm",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955634+00:00"
+}

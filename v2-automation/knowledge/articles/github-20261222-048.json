@@ -1,0 +1,23 @@
+{
+  "id": "github-20261222-048",
+  "title": "liyupi/ai-guide",
+  "source": "github",
+  "source_url": "https://github.com/liyupi/ai-guide",
+  "author": "liyupi",
+  "published_at": "2026-12-18T08:56:11Z",
+  "collected_at": "2026-12-22T15:41:33.631612+00:00",
+  "summary": "该项目是面向 AI 学习者和开发者的开源资源导航与教程集合，系统整理大模型玩法、Prompt、Agent/RAG/MCP/A2A 知识、AI 编程工具与 Spring AI/LangChain 等开发框架教程。价值在于把入门教程、工具用法、知识百科和产品变现路径整合为低门槛学习路线，适合快速建立 AI 应用与 Vibe Coding 的实践认知。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "agent",
+    "rag",
+    "mcp",
+    "code-generation",
+    "tool-use"
+  ],
+  "audience": "beginner",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955448+00:00"
+}

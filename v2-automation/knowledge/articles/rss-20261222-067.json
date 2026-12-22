@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-067",
+  "title": "VibeArena: Self-Evolving Executable Worlds for Embodied Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32424",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993639+00:00",
+  "collected_at": "2026-12-22T15:41:34.993639+00:00",
+  "summary": "该工作围绕具身智能体，构建可自演化的可执行世界/竞技场，用于生成或更新交互环境与任务，并支持智能体在闭环执行中训练和评估。其价值在于降低手工环境设计成本、提升任务多样性与持续适应能力，为具身 agent 的评测和迭代提供更动态的实验平台。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955620+00:00"
+}

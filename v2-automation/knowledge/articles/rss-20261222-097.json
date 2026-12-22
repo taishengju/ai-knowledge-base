@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-097",
+  "title": "W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33378",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993748+00:00",
+  "collected_at": "2026-12-22T15:41:34.993748+00:00",
+  "summary": "W3B 通过复刻遗留企业软件，构建可控且可复现的 Web Agent 评测环境，用于模拟真实企业工作流和旧式 Web 界面。该基准的价值在于更系统地衡量智能体在复杂业务任务中的导航、工具使用、状态跟踪与任务完成能力，并弥补现有网页智能体基准与真实企业系统之间的差距。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955695+00:00"
+}

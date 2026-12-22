@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-030",
+  "title": "Hierarchical Gradient-Informed Reinforcement Learning for Scalable and Partially Observable Dynamic Resource Allocation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31847",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993500+00:00",
+  "collected_at": "2026-12-22T15:41:34.993500+00:00",
+  "summary": "该工作提出一种层次化、梯度信息引导的强化学习框架，用于面向大规模、部分可观测环境的动态资源分配。通过层次化决策分解与梯度信号辅助策略学习，目标是提升高维动态调度场景中的可扩展性、决策效率和资源利用率；其价值在于将 RL 决策优化与不完全观测下的资源调度问题结合。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955525+00:00"
+}

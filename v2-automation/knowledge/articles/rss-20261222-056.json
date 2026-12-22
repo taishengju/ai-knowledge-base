@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-056",
+  "title": "Skill-$\\pi$: Skill-Policy Co-Evolution for Self-Improving Multimodal Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32245",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993597+00:00",
+  "collected_at": "2026-12-22T15:41:34.993597+00:00",
+  "summary": "该工作围绕 Skill-π 框架，将可复用技能与推理策略进行协同进化，使模型在任务反馈中同时优化技能库、技能选择/组合方式以及多模态推理流程。其价值在于构建自我改进闭环，旨在减少对静态技能设计和人工监督的依赖，并增强复杂跨模态推理任务的泛化与持续学习能力。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955592+00:00"
+}

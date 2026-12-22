@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-042",
+  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32044",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993546+00:00",
+  "collected_at": "2026-12-22T15:41:34.993546+00:00",
+  "summary": "该研究指出在持续多模态学习中，梯度若集中到少数主导方向，会放大对旧任务或旧模态知识的干扰，从而加剧灾难性遗忘。论文提出 Dominant-direction Projection，通过围绕梯度主导方向进行投影来降低参数更新冲突，为多模态模型的持续微调提供更稳定的抗遗忘训练机制。",
+  "score": 8,
+  "tags": [
+    "fine-tuning",
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955558+00:00"
+}

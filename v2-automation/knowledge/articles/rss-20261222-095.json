@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261222-095",
+  "title": "Monitor More, Supervise Less: Cross-Modal Safety Monitoring for Omni-Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33351",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993741+00:00",
+  "collected_at": "2026-12-22T15:41:34.993741+00:00",
+  "summary": "该论文关注 omni-models 的跨模态安全监控，核心是以更全面的多模态监测来减少对持续人工监督或单一模态管控的依赖。其价值在于把文本、视觉、音频等模态间的交互与一致性纳入安全评估和部署监控，帮助发现单模态审查难以覆盖的跨模态风险，提升统一多模态模型的可监控性与安全性。",
+  "score": 7,
+  "tags": [
+    "security",
+    "evaluation",
+    "deployment",
+    "llm",
+    "vision",
+    "audio"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955690+00:00"
+}

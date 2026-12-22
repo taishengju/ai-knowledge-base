@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261222-077",
+  "title": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32598",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993677+00:00",
+  "collected_at": "2026-12-22T15:41:34.993677+00:00",
+  "summary": "该工作提出 Surge-RSI 基准，用于系统评估前沿大模型在“后训练研究者”角色下的能力，即能否围绕后训练与模型改进开展研究式任务，如提出假设、设计实验、分析结果并迭代优化。其价值在于把模型评估从静态问答或代码生成扩展到自动化后训练研究能力，为比较 frontier models 的研究推理、实验设计和后训练改进潜力提供基准。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "llm",
+    "agent",
+    "reasoning",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955645+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-087",
+  "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33053",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993713+00:00",
+  "collected_at": "2026-12-22T15:41:34.993713+00:00",
+  "summary": "该工作关注自演化 agent harness，将运行失败转化为行为评分标准（behavioral rubrics），用于刻画智能体在执行与推理过程中的偏差。其价值在于把零散失败案例变成结构化反馈信号，支持对 agent 脚手架进行持续评估、迭代和自我改进，而不是只依赖静态基准或一次性提示调优。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955671+00:00"
+}

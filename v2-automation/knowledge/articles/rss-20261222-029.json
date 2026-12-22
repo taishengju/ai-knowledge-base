@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-029",
+  "title": "Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31834",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993496+00:00",
+  "collected_at": "2026-12-22T15:41:34.993496+00:00",
+  "summary": "该内容围绕异步递归语言模型中的延迟优化与 context rot 缓解问题，关注如何通过异步执行、递归调用管理和上下文状态控制来降低等待开销并抑制冗余或失真上下文累积。其价值在于提升复杂推理或 agent 式任务中递归 LLM 系统的响应速度、稳定性与可扩展性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955523+00:00"
+}

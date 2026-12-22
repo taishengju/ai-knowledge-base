@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-048",
+  "title": "DISA: A Depth-Indexed Safety Audit for Looped Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32176",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993568+00:00",
+  "collected_at": "2026-12-22T15:41:34.993568+00:00",
+  "summary": "DISA 提出一种按深度索引的安全审计框架，面向 Looped Language Models 在不同循环/计算深度上的安全行为、表示演化与对齐稳定性进行细粒度评估。其价值在于把安全分析从最终输出扩展到中间迭代层，帮助定位风险出现的具体深度，并为循环式 LLM 的安全评估和干预提供依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955573+00:00"
+}

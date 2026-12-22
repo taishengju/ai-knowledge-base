@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-033",
+  "title": "Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31897",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993511+00:00",
+  "collected_at": "2026-12-22T15:41:34.993511+00:00",
+  "summary": "该研究围绕 Tesseract Mindflow 展开，探索通过共享自主机制实现机器人绘画的人机协作系统，使不同能力用户能够恢复或增强创作主体性。其核心价值在于将 AI/机器人控制、用户意图与视觉艺术表达结合，强调包容性辅助创作而非完全自动化替代。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955536+00:00"
+}

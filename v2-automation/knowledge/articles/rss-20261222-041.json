@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-041",
+  "title": "Causality-Guided Proactive Research Agents for Personalized Medication Recommendation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32030",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993542+00:00",
+  "collected_at": "2026-12-22T15:41:34.993542+00:00",
+  "summary": "该论文提出将因果引导与主动式研究智能体结合，用于个性化用药推荐，通过主动检索/分析医学证据并建模混杂因素与因果关系，推动推荐从相关性匹配转向证据和因果决策。其价值在于为高风险医疗推荐场景提供更可解释、个体化且稳健的决策支持，并体现 agent、推理与检索/工具使用在专业领域中的结合方向。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "reasoning",
+    "tool-use",
+    "rag"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955556+00:00"
+}

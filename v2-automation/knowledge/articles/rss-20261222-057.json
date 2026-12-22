@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261222-057",
+  "title": "Runtime Intervention for Reliable Coding Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32257",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993601+00:00",
+  "collected_at": "2026-12-22T15:41:34.993601+00:00",
+  "summary": "该研究围绕编码智能体在执行阶段的可靠性问题，研究通过运行时干预对规划、工具调用和代码生成过程进行监控、约束或纠偏。其价值在于将可靠性保障从离线评测和事后修复前移到执行时，提升复杂代码任务中的可控性、安全性和任务成功率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "code-generation",
+    "tool-use",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955595+00:00"
+}

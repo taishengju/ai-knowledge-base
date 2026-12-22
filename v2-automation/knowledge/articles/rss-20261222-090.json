@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-090",
+  "title": "From Digits to Operands: The Granularity of Information Routing in Transformer Arithmetic",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33168",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993724+00:00",
+  "collected_at": "2026-12-22T15:41:34.993724+00:00",
+  "summary": "该研究聚焦 Transformer 在执行算术任务时信息如何按不同粒度路由，尤其考察从单个数字位（digits）到操作数（operands）层级的表征与信息流变化。其价值在于为理解模型的算术推理机制和可解释性提供更细粒度的证据，并可能启发改进架构、训练或诊断方法。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955679+00:00"
+}

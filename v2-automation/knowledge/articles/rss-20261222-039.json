@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-039",
+  "title": "A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32021",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993535+00:00",
+  "collected_at": "2026-12-22T15:41:34.993535+00:00",
+  "summary": "该研究提出“蛋白质隐写术”，利用蛋白质序列或折叠设计中的冗余，将敏感生物分子设计信息嵌入可共享的蛋白质结构中，同时尽量保持结构、功能与生物学可行性。其价值在于为生物分子知识产权、双重用途设计保护和受控发布提供新的安全机制，并可能建立隐藏容量、可恢复性、鲁棒性与生物安全风险的评估框架。",
+  "score": 8,
+  "tags": [
+    "security",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955551+00:00"
+}

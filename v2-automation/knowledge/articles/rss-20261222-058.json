@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261222-058",
+  "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32309",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993604+00:00",
+  "collected_at": "2026-12-22T15:41:34.993604+00:00",
+  "summary": "该研究关注 LLM 智能体群体中的语义动态，尝试从群体交互语言或表征变化中识别隐藏合作、协同或合谋行为的早期信号。其价值在于为多智能体系统的安全监测、风险评估和可解释预警提供新的分析视角。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "agent",
+    "multi-agent",
+    "security",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955598+00:00"
+}

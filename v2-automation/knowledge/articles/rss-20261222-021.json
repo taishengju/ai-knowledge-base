@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-021",
+  "title": "Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31769",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993464+00:00",
+  "collected_at": "2026-12-22T15:41:34.993464+00:00",
+  "summary": "该研究关注医疗问答中长链推理的可靠性，提出以 token 预算/推理长度作为门控信号，在推理过长时触发弃答以降低高风险错误。其价值在于把推理成本、弃答决策与医疗场景的危害程度联系起来，并评估这种策略在不同风险层级下的适用边界。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955503+00:00"
+}

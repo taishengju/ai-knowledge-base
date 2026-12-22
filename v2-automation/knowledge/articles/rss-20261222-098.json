@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-098",
+  "title": "ActView: Policy-Controlled Evidence Exposure for Knowledge Graph Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33402",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993751+00:00",
+  "collected_at": "2026-12-22T15:41:34.993751+00:00",
+  "summary": "该工作提出 ActView，面向知识图谱智能体引入策略控制的证据暴露机制，按策略决定智能体在推理或行动阶段可访问哪些图谱证据。其价值在于将证据检索、权限约束与安全治理结合，提升智能体行为的可控性、可审计性，并降低敏感或无关证据泄露风险。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "reasoning",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955698+00:00"
+}

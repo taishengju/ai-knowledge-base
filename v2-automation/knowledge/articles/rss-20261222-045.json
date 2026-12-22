@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-045",
+  "title": "Single-Scan Brain-Age Outpaces Two-Scan Pace Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32095",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993557+00:00",
+  "collected_at": "2026-12-22T15:41:34.993557+00:00",
+  "summary": "该条目似乎介绍一种仅依赖单次脑部扫描的脑龄估计方法，并在性能上超过需要两次扫描的 pace/变化速度模型。其价值在于降低数据采集与研究部署成本，同时提升脑龄生物标志物评估的可用性；但描述为空，具体方法、数据集和指标无法确认。",
+  "score": 5,
+  "tags": [
+    "vision",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955566+00:00"
+}

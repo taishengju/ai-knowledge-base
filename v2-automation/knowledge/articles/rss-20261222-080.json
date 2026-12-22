@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-080",
+  "title": "What Can Vision-Language Models Assess from Work Zone Drive-By Video? A Checklist-Oriented Inspection Capability Analysis",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32739",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993688+00:00",
+  "collected_at": "2026-12-22T15:41:34.993688+00:00",
+  "summary": "该研究围绕视觉语言模型（VLM）对施工区行车通过式视频的检查能力展开，采用清单导向的方法把巡检需求拆解为可评估项目，系统分析模型能识别、判断和报告哪些施工区状态或安全问题。其价值在于明确 VLM 在自动化道路施工区巡检中的能力边界与适用场景，为后续评测基准、模型选型和工程部署提供依据。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955653+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-084",
+  "title": "EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32951",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993702+00:00",
+  "collected_at": "2026-12-22T15:41:34.993702+00:00",
+  "summary": "该工作提出 EvoPart，一个开源、轻量且性能强的超图分区器，并利用 LLM Coder 对分区器实现进行自动演化与代码优化。其价值在于把 LLM 代码生成和程序改进能力用于组合优化系统软件，展示在保持轻量开源的同时获得强分区性能的潜力，并为后续评测和工程落地提供可复现基础。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "code-generation",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955663+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-049",
+  "title": "Extract Broadly, Calibrate Locally: Formulation-aware Multi-Fidelity Learning for Flame-Retardant Polymers",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32185",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993571+00:00",
+  "collected_at": "2026-12-22T15:41:34.993571+00:00",
+  "summary": "该工作提出面向阻燃聚合物配方建模的多保真学习框架，强调从广泛数据或不同保真度来源中提取通用规律，再针对局部配方/实验分布进行校准。其价值在于缓解材料数据稀缺、标注成本高与跨域偏差问题，提升阻燃性能预测和配方筛选的可靠性与效率。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955575+00:00"
+}

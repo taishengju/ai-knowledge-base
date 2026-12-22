@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-072",
+  "title": "The Behavioral Fingerprint: A Meta Universal Approximation Theorem",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32444",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993658+00:00",
+  "collected_at": "2026-12-22T15:41:34.993658+00:00",
+  "summary": "该论文围绕“行为指纹”提出一个元万能逼近定理，旨在从理论上刻画智能体或模型的行为特征能否被统一的函数族以任意精度表示/逼近。其价值在于为基于行为轨迹识别、比较和泛化 AI 系统提供表达能力基础，对 agent 建模、推理机制分析与评估具有理论参考。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955631+00:00"
+}

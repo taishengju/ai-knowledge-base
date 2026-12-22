@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-081",
+  "title": "Code2Anything: Agent Harness and World Model Co-Evolution",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32888",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993691+00:00",
+  "collected_at": "2026-12-22T15:41:34.993691+00:00",
+  "summary": "该工作围绕 Code2Anything 框架，探讨将代码生成、智能体执行框架（agent harness）与世界模型协同演化结合，使智能体能够把任务转化为可执行代码并通过环境反馈持续改进。其价值在于为通用智能体的工具使用、规划推理和闭环自我改进提供统一路径，可能提升跨任务泛化与复杂环境适应能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "code-generation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955656+00:00"
+}

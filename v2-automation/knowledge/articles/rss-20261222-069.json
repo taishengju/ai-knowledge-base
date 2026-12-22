@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-069",
+  "title": "$\\pi_0$ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32432",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993647+00:00",
+  "collected_at": "2026-12-22T15:41:34.993647+00:00",
+  "summary": "该工作围绕大语言模型幻觉检测，提出从答案空间发生“坍缩”时的拓扑结构中提取可验证证书，并结合 caustic/奇点分析与 kernel-checked 校验来判断生成是否可靠。其价值在于把幻觉评估从经验性置信度或文本一致性检查，推进到具有形式化不变量和核空间检查的理论框架，为 LLM 可靠性评估提供新的可审计信号。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955624+00:00"
+}

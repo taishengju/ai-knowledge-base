@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-037",
+  "title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31979",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993527+00:00",
+  "collected_at": "2026-12-22T15:41:34.993527+00:00",
+  "summary": "该研究关注如何以可扩展方式自动发现对模型行为具有显著影响的稀疏神经元，并生成对这些神经元功能与作用的解释。其价值在于提升大模型/神经网络的可解释性与行为归因能力，帮助定位关键内部机制，并支持调试、评估与可控性改进。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955546+00:00"
+}

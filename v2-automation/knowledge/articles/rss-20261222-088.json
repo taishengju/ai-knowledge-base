@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-088",
+  "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33056",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993717+00:00",
+  "collected_at": "2026-12-22T15:41:34.993717+00:00",
+  "summary": "该工作围绕 LLM Agent 的“选择性进化”问题，利用潜在推理动态判断何时应对 agent 进行更新或演化，而不是持续或全局调整。其核心价值在于将 agent 自适应优化与推理过程信号结合，有望提升演化效率、稳定性和资源利用率，并为可解释的 agent 优化提供新视角。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955673+00:00"
+}

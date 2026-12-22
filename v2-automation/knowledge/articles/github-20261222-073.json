@@ -1,0 +1,21 @@
+{
+  "id": "github-20261222-073",
+  "title": "humanlayer/humanlayer",
+  "source": "github",
+  "source_url": "https://github.com/humanlayer/humanlayer",
+  "author": "humanlayer",
+  "published_at": "2026-12-20T21:07:58Z",
+  "collected_at": "2026-12-22T15:41:33.631829+00:00",
+  "summary": "humanlayer/humanlayer 是一个面向多人协作的 coding agent 工作空间，用于让开发者与 AI 编码代理在同一工作流中协同处理代码任务。其核心价值在于把代理执行、工具调用和代码生成纳入可协作、可管理的工作空间，提升团队使用 AI 编程代理的可控性与效率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "tool-use",
+    "code-generation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955452+00:00"
+}

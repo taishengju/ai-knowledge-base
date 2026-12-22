@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-017",
+  "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31696",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993449+00:00",
+  "collected_at": "2026-12-22T15:41:34.993449+00:00",
+  "summary": "Diana 针对微调大语言模型的成员推断问题，提出按 token 校准零假设基线信号，以更准确地区分训练成员样本与非成员样本。其核心价值在于降低 token 级似然或损失分布偏差带来的误判，为微调数据泄露风险审计和模型隐私安全评估提供更可靠的工具。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "security",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955494+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-062",
+  "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32345",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993619+00:00",
+  "collected_at": "2026-12-22T15:41:34.993619+00:00",
+  "summary": "MUSEA 探索算法合成中的样本高效递归自我改进，目标是通过迭代生成、评估与改进算法候选，让系统在较少采样或评估成本下持续提升算法发现能力。其核心价值在于降低自动算法设计对大规模试验的依赖，并为自改进 agent、代码/算法生成与推理系统的研究提供方法参考。",
+  "score": 7,
+  "tags": [
+    "code-generation",
+    "reasoning",
+    "agent",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955607+00:00"
+}

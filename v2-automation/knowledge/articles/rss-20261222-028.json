@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261222-028",
+  "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31832",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993492+00:00",
+  "collected_at": "2026-12-22T15:41:34.993492+00:00",
+  "summary": "该工作围绕 LLM 推理吞吐量的自主优化，提出由智能体生成优化候选、再由代码化门控与评测机制裁决的框架。其核心价值在于把推理部署中的配置或实现搜索自动化，同时通过 gate-guarded 验证降低性能回退和不可靠改动风险，减少人工调参与工程试错成本。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "deployment",
+    "evaluation",
+    "code-generation",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955521+00:00"
+}

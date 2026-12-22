@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-047",
+  "title": "ChipSeer: Bringing Visual Intelligence to Chip Physical Design",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32115",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993564+00:00",
+  "collected_at": "2026-12-22T15:41:34.993564+00:00",
+  "summary": "ChipSeer 探索将视觉智能引入芯片物理设计，通过对版图、布局和设计图像的多模态理解来辅助分析、推理与优化决策。其核心价值是把视觉/视觉语言模型能力与 EDA 工作流结合，提升复杂布局布线问题的可解释性、自动化程度和工程效率。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955571+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-076",
+  "title": "GainMasque: Auditing Masked Retrieval Gains and Repairing Evidence Integration",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32568",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993673+00:00",
+  "collected_at": "2026-12-22T15:41:34.993673+00:00",
+  "summary": "该工作围绕 RAG/检索增强推理中的“检索增益被掩盖”问题，提出 GainMasque 用于审计模型是否真正从检索证据中获益，并定位证据整合失败环节。其价值在于把检索效果评估从最终答案准确率推进到证据利用与融合机制诊断，并给出修复证据整合的思路，有助于提升 LLM 使用外部知识时的可靠性和可解释性。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955643+00:00"
+}

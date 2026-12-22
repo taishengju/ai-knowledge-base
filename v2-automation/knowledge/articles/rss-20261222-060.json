@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261222-060",
+  "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32326",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993611+00:00",
+  "collected_at": "2026-12-22T15:41:34.993611+00:00",
+  "summary": "MiaodaBench 是一个面向端到端应用构建能力的评测基准，关注 AI/LLM agent 能否从需求出发完成规划、代码生成、工具调用与系统集成，形成可运行应用。其价值在于为应用级代码智能体和自动化软件构建提供统一、可复现的评估框架，推动评测从单任务代码生成走向真实工程交付能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "code-generation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955602+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-059",
+  "title": "GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32310",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993608+00:00",
+  "collected_at": "2026-12-22T15:41:34.993608+00:00",
+  "summary": "该论文围绕 GEAR 框架，探索让 grounded VLM agents 与 environment-aligned rubrics 共同进化，使智能体策略和环境反馈下的评价标准相互校准。核心价值是用更贴近环境动态的评价信号改善视觉语言智能体的 grounding、决策与迭代优化，降低对固定人工 rubric 或稀疏奖励的依赖。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955600+00:00"
+}

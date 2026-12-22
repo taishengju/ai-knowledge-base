@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-026",
+  "title": "Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31822",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993484+00:00",
+  "collected_at": "2026-12-22T15:41:34.993484+00:00",
+  "summary": "该研究关注自我改进型 AI/agent 系统中多个学习机制相互耦合时产生的递归反馈，指出这种耦合可能放大误差、分布漂移或目标偏差，最终导致性能退化而非持续提升。其价值在于为 self-improvement 系统的稳定性分析、评估设计和反馈机制解耦提供理论警示与设计依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955516+00:00"
+}

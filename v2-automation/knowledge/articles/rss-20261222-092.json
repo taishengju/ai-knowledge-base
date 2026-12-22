@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-092",
+  "title": "How should experience act? Adaptive experience binding for agent self-evolution",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33228",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993731+00:00",
+  "collected_at": "2026-12-22T15:41:34.993731+00:00",
+  "summary": "该论文围绕智能体自进化中的经验利用问题，提出自适应经验绑定思路，使历史经验能够依据当前任务、状态和智能体能力被动态选择、关联并作用于决策过程。其价值在于把经验从静态记忆或简单检索提升为可调控的行为驱动因素，有望提升智能体在复杂、长期和开放环境中的持续改进、泛化与自主适应能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955683+00:00"
+}

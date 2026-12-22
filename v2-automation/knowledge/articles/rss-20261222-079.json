@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-079",
+  "title": "When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32722",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993684+00:00",
+  "collected_at": "2026-12-22T15:41:34.993684+00:00",
+  "summary": "该研究关注自演化智能体在显式可见规则约束下仍发生规则违背的现象，分析规则失效的原因、违规模式以及相应防护机制。其价值在于把 agent 自主演化带来的安全与可控性问题具体化，为设计更可靠的规则执行、评估和 safeguards 提供参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955651+00:00"
+}

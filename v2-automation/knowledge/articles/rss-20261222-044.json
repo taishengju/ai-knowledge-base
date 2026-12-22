@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-044",
+  "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32088",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993553+00:00",
+  "collected_at": "2026-12-22T15:41:34.993553+00:00",
+  "summary": "该研究关注自改进多模态智能体如何从交互轨迹中区分“偶然成功”与可复用的真实经验，核心思路是通过证据门控记忆机制筛选哪些经验值得写入长期记忆。其价值在于减少智能体从噪声或幸运样本中学习错误策略，提升经验复用、跨任务泛化和自我改进的可靠性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955563+00:00"
+}

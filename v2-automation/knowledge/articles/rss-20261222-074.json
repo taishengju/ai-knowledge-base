@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-074",
+  "title": "Modeling Temporal and Semantic Contradictions in Bangla YouTube Clickbait",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32483",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993666+00:00",
+  "collected_at": "2026-12-22T15:41:34.993666+00:00",
+  "summary": "该研究围绕孟加拉语 YouTube 点击诱饵检测，重点建模点击诱饵中的时间矛盾与语义矛盾，以捕捉传统文本分类难以识别的不一致线索。其价值在于为低资源语言场景下的 clickbait 识别提供更细粒度的推理特征与评估视角，并有助于提升内容审核、推荐质量和用户信任。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955638+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-086",
+  "title": "Sader at FinReason Cup 2026: Exact Financial Computation and Audit Verification from Structured Evidence",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.33034",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993710+00:00",
+  "collected_at": "2026-12-22T15:41:34.993710+00:00",
+  "summary": "该报告介绍 Sader 系统在 FinReason Cup 2026 中面向金融推理任务的方法，重点从结构化证据出发完成精确财务计算并支持审计式验证。核心价值在于把证据约束、数值准确性和可核验推理结合起来，为高风险金融问答、报表分析和相关评测/系统设计提供参考。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "tool-use",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955668+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-085",
+  "title": "RadarAgent: Agentic Tool Utilization for Radar-to-Language Understanding",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32980",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993706+00:00",
+  "collected_at": "2026-12-22T15:41:34.993706+00:00",
+  "summary": "RadarAgent 围绕 agentic tool utilization，研究让智能体规划并调用专用工具，把雷达信号或感知结果转化为语言模型可理解与生成的语义描述。其价值在于为雷达这类非文本传感器数据接入 LLM 提供可解释的工具化路径，面向场景理解与语言化解释等雷达到语言任务。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955666+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261222-019",
+  "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31742",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993456+00:00",
+  "collected_at": "2026-12-22T15:41:34.993456+00:00",
+  "summary": "RIPPLE 提出一种无监督的递归参数改进框架，将 proposing、learning 和 judging 三个环节组成闭环，使模型能够在没有人工标注监督的情况下持续生成改进信号并更新自身参数。其核心价值在于把自生成任务、参数学习和质量判别统一到可扩展的迭代流程中，为 LLM/agent 的自我改进、推理增强和自动评估提供了新路径。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "fine-tuning",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955499+00:00"
+}

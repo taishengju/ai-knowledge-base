@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261222-083",
+  "title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32926",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993698+00:00",
+  "collected_at": "2026-12-22T15:41:34.993698+00:00",
+  "summary": "该工作围绕遥感多模态智能体的领域技能，构建 GeoSkill 基准用于系统评测其在地理空间视觉理解、推理与工具使用等能力上的表现，并探索技能演化机制以提升任务适配能力。其价值在于把通用多模态 Agent 的能力评估推进到遥感专业场景，为复杂地学任务中的技能评测、优化闭环和智能体能力进化提供可复用框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "vision",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955661+00:00"
+}

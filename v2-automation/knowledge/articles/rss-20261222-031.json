@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-031",
+  "title": "Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31884",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993503+00:00",
+  "collected_at": "2026-12-22T15:41:34.993503+00:00",
+  "summary": "该研究针对 LLM Agent 自动分析或决定 A/B 测试时的“偷看”问题，提出计划锁定的统计护栏：在执行前固定实验决策规则、查看时点和停止条件，限制智能体根据中间结果反复调整结论。其价值在于把统计有效性约束嵌入 Agent 工作流，降低 p-hacking、假阳性膨胀和不可复现决策风险，为可信的自动化实验分析与部署提供治理机制。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955528+00:00"
+}

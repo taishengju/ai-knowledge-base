@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-003",
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-22T15:41:34.787648+00:00",
+  "collected_at": "2026-12-22T15:41:34.787648+00:00",
+  "summary": "该内容报道 Anthropic 计划禁止将 Claude 或其输出用于预训练新的 AI 模型，核心是限制把商业大模型生成内容作为训练语料或蒸馏来源。其价值在于凸显 LLM 厂商对数据使用权、模型蒸馏和竞争壁垒的治理，对依赖合成数据或第三方模型输出构建模型的团队有直接合规与架构影响。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955460+00:00"
+}

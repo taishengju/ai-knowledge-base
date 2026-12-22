@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-078",
+  "title": "AuditTraceBench: What Evidence Does an Auditor Need from an Agent Trace?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32716",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993680+00:00",
+  "collected_at": "2026-12-22T15:41:34.993680+00:00",
+  "summary": "AuditTraceBench 关注智能体轨迹的审计证据问题，研究审计者在判断 agent 行为、决策依据和合规性时，需要从执行轨迹中获得哪些可验证信息。其核心价值是把 agent trace 的可观测性、证据充分性与审计需求转化为可评测的基准，推动更透明、可追责的 agent 系统设计。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955648+00:00"
+}

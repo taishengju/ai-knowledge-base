@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-043",
+  "title": "FoRSE: Foreground-Guided Residual Spatiotemporal Enhancement for Mitigating Temporal Hallucinations in Video-LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32055",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993550+00:00",
+  "collected_at": "2026-12-22T15:41:34.993550+00:00",
+  "summary": "FoRSE 面向 Video-LLMs 的时间幻觉问题，提出以前景引导的残差时空增强机制，强化视频关键前景区域在时间和空间维度上的一致表征。其价值在于提升视频描述、问答等任务对事件顺序和动态变化的事实对齐能力，为多模态大模型的时序可靠性优化提供方法参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955561+00:00"
+}

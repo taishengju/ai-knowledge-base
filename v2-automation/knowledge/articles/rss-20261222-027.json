@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-027",
+  "title": "What Language Models Forget When They Train on Themselves",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31826",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993488+00:00",
+  "collected_at": "2026-12-22T15:41:34.993488+00:00",
+  "summary": "该研究关注语言模型在基于自身生成数据或递归自训练时，哪些知识、能力或数据分布特征会被削弱甚至遗忘，并分析由此引发的模型坍缩与性能退化风险。其价值在于为合成数据闭环、自训练管线设计和模型能力评估提供诊断视角，帮助识别长尾知识丢失与分布漂移问题。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955518+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-075",
+  "title": "Interactive effects of seasonal-demand characteristics on manufacturing systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32512",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993670+00:00",
+  "collected_at": "2026-12-22T15:41:34.993670+00:00",
+  "summary": "从标题看，该研究关注季节性需求特征（如波动幅度、周期性与峰值结构）如何共同影响制造系统的产能、库存、排程与整体绩效，重点在交互效应而非单一因素。其价值在于为制造系统仿真评估、需求建模和鲁棒生产决策提供依据，但内容更偏运筹/制造系统分析，AI 技术创新性不明确。",
+  "score": 5,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955641+00:00"
+}

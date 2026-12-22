@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261222-070",
+  "title": "Lifted Goal-Directed Causal Reasoning over Relational Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.32433",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:41:34.993651+00:00",
+  "collected_at": "2026-12-22T15:41:34.993651+00:00",
+  "summary": "该工作研究关系模型上的提升式、目标导向因果推理，将 lifted inference 的关系级聚合与面向查询的因果计算结合，以高效处理目标相关的因果查询。其核心价值是避免对具体实体逐一展开全局推理，在包含大量对象和关系依赖的领域中提升因果推理的可扩展性与决策相关性。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T18:14:29.955627+00:00"
+}
