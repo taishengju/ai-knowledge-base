@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-091",
+  "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40894",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000691+00:00",
+  "collected_at": "2026-12-25T15:35:24.000691+00:00",
+  "summary": "Digital Tycho 提出以主动望远镜观测为核心的 AI 科学发现基准，要求系统在有限观测预算下选择观测目标、解释数据并迭代形成科学结论。其价值在于把评测从静态问答或离线推理扩展到观测闭环中的 agent 决策、工具使用和推理能力，为比较自主科研智能体提供可量化框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989290+00:00"
+}

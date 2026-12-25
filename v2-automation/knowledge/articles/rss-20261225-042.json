@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-042",
+  "title": "Do What You Say: Towards Verifiable Reasoning for Scientific Editing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40379",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000468+00:00",
+  "collected_at": "2026-12-25T15:35:24.000468+00:00",
+  "summary": "该工作面向科学编辑任务，探索让模型“说到做到”的可验证推理机制，使编辑建议、修改理由与实际文本改动之间能够被一致性地检查和评估。其核心价值在于把 LLM 在论文修订/审稿意见落实中的推理过程从不可见的自述转化为可验证证据，提升科学写作辅助的可靠性、透明度和可复现性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989143+00:00"
+}

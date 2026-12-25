@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-021",
+  "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40152",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000370+00:00",
+  "collected_at": "2026-12-25T15:35:24.000370+00:00",
+  "summary": "该论文探讨 Chain-of-Thought 推理如何帮助多模态大语言模型在退化图像条件下保持视觉理解能力，重点分析分步推理对模糊、噪声或低质量视觉输入中感知缺陷的补偿作用。其价值在于揭示语言推理与视觉感知的协同机制，并为提升真实低质图像场景下 MLLM 的鲁棒性、提示策略和评测方法提供参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "vision",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989081+00:00"
+}

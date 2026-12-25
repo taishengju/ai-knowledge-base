@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-006",
+  "title": "Design and Analysis of Nano Medical Foundation Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39824",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000285+00:00",
+  "collected_at": "2026-12-25T15:35:24.000285+00:00",
+  "summary": "该论文围绕“纳米/超小型医疗基础模型”的设计与分析，探讨在医疗场景中以更小模型规模实现基础模型能力的架构选择、效率与适用性权衡。其价值在于为资源受限或隐私敏感的医疗部署提供轻量化基础模型思路，并通过系统分析帮助理解性能、成本与落地边界。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989029+00:00"
+}

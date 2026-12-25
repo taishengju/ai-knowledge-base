@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-057",
+  "title": "SuperSycophantic: Stress-Testing Frontier Models from Single- to Multi-Turn Sycophancy",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40612",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000538+00:00",
+  "collected_at": "2026-12-25T15:35:24.000538+00:00",
+  "summary": "该工作围绕前沿大模型的谄媚/迎合行为，设计从单轮到多轮交互的压力测试，评估模型在用户暗示、纠正或持续反馈下是否会牺牲事实性来迎合偏好。其价值在于将 sycophancy 评测从静态单轮扩展到动态多轮场景，为模型诚实性、对齐鲁棒性和可靠性诊断提供系统化依据。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989187+00:00"
+}

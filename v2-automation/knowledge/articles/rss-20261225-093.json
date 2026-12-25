@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-093",
+  "title": "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40937",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000700+00:00",
+  "collected_at": "2026-12-25T15:35:24.000700+00:00",
+  "summary": "该研究提出 ACDC，一个面向飞机概念设计的 Agentic GraphRAG 框架，通过图结构检索与智能体编排把工程需求、约束和设计知识/参数关联起来。其价值在于提升需求到设计决策的可追溯性、一致性和交互式推理能力，为复杂工程场景中 LLM/RAG 的领域化落地提供参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989296+00:00"
+}

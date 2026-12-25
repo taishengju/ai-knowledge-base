@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-058",
+  "title": "NetScribe: Learning to Write Robot Policy Networks from Expert Networks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40615",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000542+00:00",
+  "collected_at": "2026-12-25T15:35:24.000542+00:00",
+  "summary": "NetScribe 研究如何从专家网络学习自动编写机器人策略网络，将已有专家策略中的结构与行为知识转化为可生成的策略模型。其核心价值在于减少手工设计机器人控制网络的成本，并探索网络生成、策略迁移与机器人智能体构建之间的结合。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "code-generation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989190+00:00"
+}

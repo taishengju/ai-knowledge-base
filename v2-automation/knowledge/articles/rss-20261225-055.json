@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261225-055",
+  "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40577",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000529+00:00",
+  "collected_at": "2026-12-25T15:35:24.000529+00:00",
+  "summary": "该工作提出将编码智能体视为“任务编译器”，把高层规格说明转化为以状态表示为核心的视觉控制专家或可执行控制程序。其价值在于利用 LLM/agent 的代码生成与推理能力，将抽象任务规范自动落地为专门化控制逻辑，降低复杂视觉交互与控制系统的构建成本。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "code-generation",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989181+00:00"
+}

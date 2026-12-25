@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-065",
+  "title": "Do LLMs Transfer Structural Knowledge? Probing Structural Inference as a Cognitive Capability in LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40670",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000576+00:00",
+  "collected_at": "2026-12-25T15:35:24.000576+00:00",
+  "summary": "该研究探讨大语言模型是否能够迁移结构化知识，并将结构推理作为一种认知能力进行 probing 评估。其价值在于揭示 LLM 在结构泛化、关系推断与跨任务迁移方面的能力边界，为模型评估和推理能力研究提供实证视角。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989211+00:00"
+}

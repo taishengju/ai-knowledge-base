@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-072",
+  "title": "Loop or Ask? Where Decision Models Should Spend Extra Compute",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40766",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000609+00:00",
+  "collected_at": "2026-12-25T15:35:24.000609+00:00",
+  "summary": "该研究关注决策模型在测试或推理阶段如何分配额外计算预算：是进行多轮内部循环推理（Loop），还是主动发起询问或获取外部信息（Ask）。其价值在于为 LLM/agent 决策系统提供计算成本、信息收益与决策准确性之间的权衡框架，帮助选择更高效的推理策略。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989231+00:00"
+}

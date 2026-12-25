@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-081",
+  "title": "Manushya-7B: Full-Duplex Spoken Dialogue in Hindi",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40799",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000647+00:00",
+  "collected_at": "2026-12-25T15:35:24.000647+00:00",
+  "summary": "该工作介绍 Manushya-7B，一个面向印地语的全双工口语对话模型，重点在于让模型在实时语音交互中同时处理听与说、轮流发言和打断等自然对话行为。其价值在于将 7B 级语音对话建模能力扩展到印地语场景，为低延迟语音助手和非英语语音交互研究提供参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "audio"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989259+00:00"
+}

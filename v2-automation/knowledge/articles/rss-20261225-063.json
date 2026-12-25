@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-063",
+  "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40646",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000566+00:00",
+  "collected_at": "2026-12-25T15:35:24.000566+00:00",
+  "summary": "该内容围绕 Text-to-SQL 与语义解析，关注如何结合 Chain-of-Thought 和基于图的推理将自然语言问题映射为结构化 SQL 查询。其价值在于利用显式推理、结构约束和语义表示提升复杂查询生成的准确性与可解释性，是 LLM 推理与结构化数据交互方向的技术参考。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "code-generation",
+    "llm",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989205+00:00"
+}

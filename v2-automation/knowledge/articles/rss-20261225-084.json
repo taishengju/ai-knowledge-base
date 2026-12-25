@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261225-084",
+  "title": "Are Images Necessary for Visual Safety Alignment?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40825",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000660+00:00",
+  "collected_at": "2026-12-25T15:35:24.000660+00:00",
+  "summary": "该工作围绕视觉安全对齐是否必须依赖图像数据展开，评估图像输入/视觉样本在对齐多模态模型安全行为中的作用，并探索用文本或替代信号完成安全对齐的可能性。其价值在于澄清视觉安全训练的数据与模态需求，为降低数据构建成本、改进多模态 LLM 安全评估和微调策略提供依据。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "security",
+    "llm",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989268+00:00"
+}

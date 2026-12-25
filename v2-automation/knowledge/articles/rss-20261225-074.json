@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261225-074",
+  "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40776",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000618+00:00",
+  "collected_at": "2026-12-25T15:35:24.000618+00:00",
+  "summary": "该研究围绕企业 LLM Agent 评测的“本体边界”，旨在衡量评测体系能够观测和检测哪些行为、能力或失败模式，以及哪些风险会落在覆盖范围之外。其价值在于为理解企业级智能体评测的盲区、覆盖度和可判定性提供度量框架，从而指导更可靠的评估设计与部署前验证。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989237+00:00"
+}

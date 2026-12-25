@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-085",
+  "title": "A Spectral Theory of Explanations: Connecting SHAP Values with Formal Explanations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40833",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000664+00:00",
+  "collected_at": "2026-12-25T15:35:24.000664+00:00",
+  "summary": "该论文提出一种解释的谱理论框架，将 SHAP 值这类特征归因方法与形式解释（formal explanations）建立数学联系。其价值在于为解释方法的正确性、一致性和可验证性提供理论基础，并推动可解释 AI 从经验归因走向更严格的形式化分析。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989271+00:00"
+}

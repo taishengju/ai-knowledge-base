@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-047",
+  "title": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40454",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000491+00:00",
+  "collected_at": "2026-12-25T15:35:24.000491+00:00",
+  "summary": "InstructCD 提出一个面向遥感变化检测的统一指令跟随框架，将变化区域识别、任务描述或不同检测需求转化为可由模型理解和执行的指令化范式。其核心价值在于把传统专用变化检测流程升级为更通用、可交互的视觉/视觉语言任务接口，便于多任务适配、指令微调和后续扩展。由于当前仅有标题与来源信息，缺少方法细节、数据集和实验结果，技术贡献的实际突破程度仍需论文全文验证。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "fine-tuning",
+    "llm",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989158+00:00"
+}

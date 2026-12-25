@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261225-053",
+  "title": "An Agentic Framework with Band-Targeted Conditional Diffusion Augmentation for Predicting Episodic Peak Aquifer Recharge Events Critical for Groundwater Sustainability",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40568",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000520+00:00",
+  "collected_at": "2026-12-25T15:35:24.000520+00:00",
+  "summary": "该研究提出一个 agentic 框架，结合 band-targeted 条件扩散数据增强，针对含水层补给中偶发峰值事件样本稀缺、分布不均衡的问题进行预测建模。其核心价值在于用生成式增强聚焦关键频段或事件带，提高极端补给事件识别能力，为地下水可持续性评估和管理提供更可靠的数据驱动支持。",
+  "score": 7,
+  "tags": [
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989175+00:00"
+}

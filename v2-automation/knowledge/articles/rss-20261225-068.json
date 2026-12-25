@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-068",
+  "title": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40730",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000591+00:00",
+  "collected_at": "2026-12-25T15:35:24.000591+00:00",
+  "summary": "该研究关注视觉编码器的特征表征如何影响模型对歧义图形的解释与判断，分析不同视觉特征带来的感知偏好和语义偏置。其价值在于为视觉/多模态系统的可解释性、鲁棒性评估以及视觉编码器选择提供依据，帮助理解模型为何产生特定解释。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989220+00:00"
+}

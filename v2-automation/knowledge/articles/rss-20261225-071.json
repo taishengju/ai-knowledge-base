@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-071",
+  "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40763",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000604+00:00",
+  "collected_at": "2026-12-25T15:35:24.000604+00:00",
+  "summary": "该研究提出一种面向 LLM Agent 演化的树式自适应动作预判与分配框架，通过树结构组织候选动作或决策路径，并动态分配探索与执行资源来改进多步任务中的规划与决策。其核心价值在于把动作预判、资源调度和 agent 自我改进结合起来，为复杂推理与长期决策提供更系统化的优化机制。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989229+00:00"
+}

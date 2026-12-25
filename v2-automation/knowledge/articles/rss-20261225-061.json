@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-061",
+  "title": "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40621",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000557+00:00",
+  "collected_at": "2026-12-25T15:35:24.000557+00:00",
+  "summary": "该论文旨在针对 Text-to-SQL 中的拓扑幻觉问题，即模型生成 SQL 时出现错误的 schema 连接、join 路径或查询结构，提出 Structural Risk Preference Optimization，将结构风险纳入偏好优化目标。其价值在于把 SQL 生成从单纯答案或字符串正确性推进到结构一致性与可执行可靠性优化，为降低复杂数据库查询中的幻觉和提升 LLM 结构化生成可信度提供方法。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "code-generation",
+    "fine-tuning",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989199+00:00"
+}

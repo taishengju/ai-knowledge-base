@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-022",
+  "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40172",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000374+00:00",
+  "collected_at": "2026-12-25T15:35:24.000374+00:00",
+  "summary": "该研究关注基于模型内部激活的安全监控器在语言模型版本更新后因表示漂移而失效的问题，核心观点是利用记录的监控分数来维持或迁移监控能力。其价值在于减少每次模型更新后重新训练或校准安全检测器的成本，提升 LLM 安全评估与线上部署监控的连续性和可维护性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989084+00:00"
+}

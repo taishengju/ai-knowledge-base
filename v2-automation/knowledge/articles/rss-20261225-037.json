@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-037",
+  "title": "MOSAIC: Multi-task Orchestration via Sparse Atomic Interpolated Control",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40343",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000445+00:00",
+  "collected_at": "2026-12-25T15:35:24.000445+00:00",
+  "summary": "MOSAIC 提出一种面向多任务编排的控制框架，可能通过稀疏的原子化控制组件及其插值组合，在不同任务或能力之间实现更细粒度、可复用的协调。其价值在于降低多任务切换或组合时的干扰与开销，为 agent/多智能体系统的任务调度和推理控制提供模块化机制；由于描述缺失，具体模型、实验与效果仍需进一步确认。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989129+00:00"
+}

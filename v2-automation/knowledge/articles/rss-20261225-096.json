@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-096",
+  "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40980",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000714+00:00",
+  "collected_at": "2026-12-25T15:35:24.000714+00:00",
+  "summary": "该论文提出 SURCO，用于 State Space Models 的递归状态剪枝，通过对保留状态进行“幸存者补偿”来抵消被剪状态带来的信息损失。其目标是在减少循环状态维度、内存和推理开销的同时尽量保持长序列建模能力，对 SSM/长上下文模型的高效部署有实用价值。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989305+00:00"
+}

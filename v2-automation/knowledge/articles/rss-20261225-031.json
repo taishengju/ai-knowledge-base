@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-031",
+  "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40308",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000415+00:00",
+  "collected_at": "2026-12-25T15:35:24.000415+00:00",
+  "summary": "该内容围绕 Agentic AI 系统的持续合规与自动化保障，关注在自主规划与执行过程中进行运行时监控、策略校验、审计证据生成与风险评估。其价值在于将合规从一次性审查转化为可持续验证，提升智能体系统部署中的安全性、可审计性与治理可控性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989111+00:00"
+}

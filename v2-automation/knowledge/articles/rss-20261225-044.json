@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-044",
+  "title": "DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40394",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000477+00:00",
+  "collected_at": "2026-12-25T15:35:24.000477+00:00",
+  "summary": "该论文提出 DECANT，通过漂移引导的 adapter 剪枝，在模型蒸馏后识别并移除被迁移的隐性特征，且无需预先指定具体 trait。其价值在于为蒸馏模型提供更通用的安全清理与可控性手段，降低隐藏属性或不良行为特征随蒸馏传播的风险。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989149+00:00"
+}

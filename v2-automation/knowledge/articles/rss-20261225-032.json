@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-032",
+  "title": "The additive illusion of artificial intelligence in scientific discovery",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40334",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000420+00:00",
+  "collected_at": "2026-12-25T15:35:24.000420+00:00",
+  "summary": "该内容讨论 AI 在科学发现中被称为“附加性幻觉”的现象：把 AI 的贡献理解为对既有科研流程的线性叠加或增量工具，可能掩盖其对问题设定、推理路径、验证标准和知识生产方式的深层影响。其价值在于为 AI4Science 的评估与系统设计提供更审慎的框架，提醒研究者不要只用效率提升或产出数量衡量 AI 的科学发现能力。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989114+00:00"
+}

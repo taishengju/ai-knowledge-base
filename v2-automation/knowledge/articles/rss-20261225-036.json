@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-036",
+  "title": "Semantically aligned fault diagnosis from PFMEA to sensor observations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40341",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000440+00:00",
+  "collected_at": "2026-12-25T15:35:24.000440+00:00",
+  "summary": "该研究关注将 PFMEA 中结构化的失效模式、原因与影响等语义知识，与设备/产线传感器观测进行语义对齐，以支持可解释的故障诊断。其价值在于把工程经验文档转化为可计算、可追溯的诊断线索，提升工业场景下故障识别与根因分析的自动化和一致性。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989126+00:00"
+}

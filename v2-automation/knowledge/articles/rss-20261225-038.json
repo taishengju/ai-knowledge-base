@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-038",
+  "title": "Fast Touch Processing via Tactile Token Pruning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40345",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000449+00:00",
+  "collected_at": "2026-12-25T15:35:24.000449+00:00",
+  "summary": "该工作围绕触觉/触摸信号的高效建模，提出通过 Tactile Token Pruning 删除冗余或低价值触觉 token，以减少序列长度和计算开销。其目标是在尽量保持触觉感知性能的同时提升实时处理速度，适用于机器人触觉、具身智能或多模态感知模型的部署优化。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989131+00:00"
+}

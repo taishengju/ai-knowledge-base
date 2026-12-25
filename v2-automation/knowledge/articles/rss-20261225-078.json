@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261225-078",
+  "title": "Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40786",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000635+00:00",
+  "collected_at": "2026-12-25T15:35:24.000635+00:00",
+  "summary": "该条目标题为 Large Language Models，来源为 arXiv cs.AI，指向大语言模型相关研究，但描述为空，无法确认具体方法、实验或创新点。其价值主要在于标识一个 LLM 主题条目，可作为后续检索或分类线索，技术信息量和可操作性有限。",
+  "score": 3,
+  "tags": [
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989250+00:00"
+}

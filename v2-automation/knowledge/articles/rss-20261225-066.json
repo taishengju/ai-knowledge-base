@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-066",
+  "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40671",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000581+00:00",
+  "collected_at": "2026-12-25T15:35:24.000581+00:00",
+  "summary": "该工作提出一种自编程 Agent 框架，核心是让 Agent 将可复用过程或技能以带作用域的过程性记忆进行生成、存储和调用，从而在任务中动态扩展自身能力。其价值在于通过作用域隔离与程序化记忆复用，提升长期任务中的推理、代码化技能积累和流程执行一致性，为构建可持续演化的 LLM Agent 提供架构参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "code-generation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989214+00:00"
+}

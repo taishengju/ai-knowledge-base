@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-013",
+  "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39937",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000320+00:00",
+  "collected_at": "2026-12-25T15:35:24.000320+00:00",
+  "summary": "该研究提出一种策略驱动的自动化红队框架，将安全策略或合规要求转化为可执行的测试用例与攻击提示，系统性探测大语言模型的越狱、违规输出和边界失效问题。其价值在于提升 LLM 安全评估的可复现性、覆盖率和规模化能力，为模型上线前审计、风险发现和策略对齐提供工程化支撑。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989055+00:00"
+}

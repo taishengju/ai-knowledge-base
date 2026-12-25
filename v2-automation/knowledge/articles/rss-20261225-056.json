@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-056",
+  "title": "MMedVLM-GR: A Task-Aware Group-Relative Optimization Framework for Medical Visual Question Answering and Radiology Report Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40579",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000533+00:00",
+  "collected_at": "2026-12-25T15:35:24.000533+00:00",
+  "summary": "该工作提出 MMedVLM-GR，一个面向医学视觉语言模型的任务感知组相对优化框架，用于改进医学视觉问答与放射报告生成。其核心价值是针对不同医学多模态任务的输出结构和评价目标进行更适配的优化，从而提升医学图像理解、临床语义生成与任务对齐能力。",
+  "score": 8,
+  "tags": [
+    "vision",
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989184+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-035",
+  "title": "Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40340",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000435+00:00",
+  "collected_at": "2026-12-25T15:35:24.000435+00:00",
+  "summary": "该研究围绕智能体系统的递归自我改进机制，探索其在航天器交会轨迹设计中的方案生成、推理规划、评估反馈与迭代优化。其价值在于将 agentic AI 的自改进能力引入高约束、高可靠性的航天任务优化场景，为自动化轨迹设计和复杂工程决策支持提供新的方法路径。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "reasoning",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989123+00:00"
+}

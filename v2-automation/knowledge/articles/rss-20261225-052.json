@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-052",
+  "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40565",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000514+00:00",
+  "collected_at": "2026-12-25T15:35:24.000514+00:00",
+  "summary": "MAC-Nav 提出一种多智能体协作导航框架，通过让各智能体共享文本化的推理轨迹来交换观察、推断和行动意图，而不是只依赖隐式状态或低层感知信息。该机制有望提升复杂环境中的协同探索、路径决策与可解释性，为 LLM/agent 驱动的导航任务提供轻量且可审计的通信方式。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989172+00:00"
+}

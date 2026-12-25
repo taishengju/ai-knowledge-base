@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-090",
+  "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40874",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000687+00:00",
+  "collected_at": "2026-12-25T15:35:24.000687+00:00",
+  "summary": "该内容探讨利用基于 KVM（键盘、视频、鼠标）的 computer-use agents，通过屏幕观察和 GUI 操作来控制既有实验室仪器，使其接入自驱动实验室工作流。核心价值在于绕开专用 API/硬件改造，以较低集成成本复用存量设备；作为 first look，重点可能在可行性、架构与局限，而非成熟系统突破。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "vision",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989286+00:00"
+}

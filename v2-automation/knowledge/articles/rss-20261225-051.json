@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-051",
+  "title": "The Xu-TGR Criteria for Artificial General Intelligence: From the Concept of Generality to a Minimal Benchmark Design for Quasi-AGI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40545",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000509+00:00",
+  "collected_at": "2026-12-25T15:35:24.000509+00:00",
+  "summary": "该论文提出 Xu-TGR 准则，尝试从通用性概念出发，为 AGI 与准 AGI 建立可操作的判定框架，并设计一个最小基准来检验系统是否具备准 AGI 能力。其价值在于把模糊的 AGI 定义转化为可评测的能力标准，为通用智能系统的比较、评估和后续基准设计提供理论基础。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989169+00:00"
+}

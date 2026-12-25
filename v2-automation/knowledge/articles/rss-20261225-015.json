@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-015",
+  "title": "Inference-Time Attention Manipulation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39943",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000329+00:00",
+  "collected_at": "2026-12-25T15:35:24.000329+00:00",
+  "summary": "该内容围绕推理阶段对 Transformer/LLM 注意力机制进行干预，探索无需重新训练即可改变模型关注对象、推理路径或输出行为的方法。其价值在于提供一种轻量、可控的模型行为调节视角，可用于提升推理表现、机制分析以及部署阶段的风险评估；由于描述为空，具体方法和实验效果仍需结合原文确认。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989061+00:00"
+}

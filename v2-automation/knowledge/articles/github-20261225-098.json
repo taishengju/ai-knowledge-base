@@ -1,0 +1,19 @@
+{
+  "id": "github-20261225-098",
+  "title": "QingYunA/answer-me-with-html",
+  "source": "github",
+  "source_url": "https://github.com/QingYunA/answer-me-with-html",
+  "author": "QingYunA",
+  "published_at": "2026-12-24T12:05:15Z",
+  "collected_at": "2026-12-25T15:35:21.222878+00:00",
+  "summary": "该项目是一个面向 AI Agent 的技能/提示工程实践，要求模型在回答复杂问题时生成结构清晰的一页 HTML，而不是长篇纯文本。其价值在于把答案组织、信息层级和轻量可视化呈现结合起来，提升复杂回答的可读性、可浏览性和交付感，适合作为 agent 输出格式与交互设计的实用方案。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "prompt-engineering",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.988985+00:00"
+}

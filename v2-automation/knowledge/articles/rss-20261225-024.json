@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-024",
+  "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40235",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000383+00:00",
+  "collected_at": "2026-12-25T15:35:24.000383+00:00",
+  "summary": "AAC-BENCH 提出面向主动式语音智能体的评测基准，重点考察模型能否把连续音频信号作为上下文来理解环境、用户状态和交互时机，并据此主动发起或调整语音响应。其价值在于补齐传统语音/LLM Agent 评测偏重文本指令和任务完成的不足，为音频上下文感知、主动交互决策和端到端语音代理能力提供可比较的评估框架。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989090+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-073",
+  "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40769",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000614+00:00",
+  "collected_at": "2026-12-25T15:35:24.000614+00:00",
+  "summary": "该内容分析用于早期产品创新的 LLM 引擎中自动化检查/质量门能捕捉的错误，以及“全绿”状态下仍可能漏掉的质量、推理或产品适配问题。其价值在于揭示 LLM 应用评估体系的覆盖边界，提醒将自动检查与人工评审、任务级指标和部署反馈结合，以提升生成式产品创新流程的可靠性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989234+00:00"
+}

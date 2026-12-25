@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-049",
+  "title": "Does the Denoising Trajectory Reveal the Source of Uncertainty in Diffusion Language Models?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40478",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000500+00:00",
+  "collected_at": "2026-12-25T15:35:24.000500+00:00",
+  "summary": "该工作围绕扩散语言模型中的不确定性来源展开，考察去噪轨迹是否能够暴露生成过程中不确定性的形成与演化。其价值在于为扩散式文本生成的置信度估计、错误诊断和可解释性提供过程级分析视角，有助于改进模型评估与可靠性研究。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989164+00:00"
+}

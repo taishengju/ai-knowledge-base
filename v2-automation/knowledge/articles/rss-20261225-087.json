@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-087",
+  "title": "When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40841",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000673+00:00",
+  "collected_at": "2026-12-25T15:35:24.000673+00:00",
+  "summary": "该研究关注多机构医学影像数据聚合评估中的盲点：合并后的整体性能可能掩盖基础模型对机构特定伪相关、采集协议或数据偏差的捷径式依赖。其价值在于提醒研究者在医学影像基础模型评估中进行分机构、分数据源的鲁棒性与泛化分析，避免被聚合指标误导并提升临床可信度。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989277+00:00"
+}

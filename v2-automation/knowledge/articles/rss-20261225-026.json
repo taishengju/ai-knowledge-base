@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-026",
+  "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40254",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000392+00:00",
+  "collected_at": "2026-12-25T15:35:24.000392+00:00",
+  "summary": "该工作针对量化 MoE 模型在投机解码中因精度损失导致的草稿/目标分布不一致与接受率下降问题，提出运行时在线误差补偿和动态精度机制。通过在推理过程中自适应调整计算精度并补偿量化误差，目标是在保持生成质量的同时提升 MoE 投机解码的吞吐与部署效率。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989096+00:00"
+}

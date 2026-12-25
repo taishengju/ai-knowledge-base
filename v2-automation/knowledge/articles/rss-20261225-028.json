@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-028",
+  "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40269",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000401+00:00",
+  "collected_at": "2026-12-25T15:35:24.000401+00:00",
+  "summary": "该工作围绕在可执行环境中自动合成并验证智能体轨迹，利用环境执行反馈来筛选或校验轨迹的可用性与正确性。其价值在于为 agent 训练、评测和工具使用能力研究提供更可靠的数据生成与验证流程，减少仅依赖文本标注或人工构造轨迹带来的噪声。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989102+00:00"
+}

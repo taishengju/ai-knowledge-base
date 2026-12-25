@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261225-079",
+  "title": "Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40789",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000639+00:00",
+  "collected_at": "2026-12-25T15:35:24.000639+00:00",
+  "summary": "该研究聚焦检索增强代理中的查询重写机制，分析其如何扩大攻击面并放大从外部知识库或检索链路中提取敏感知识的能力。其价值在于把查询重写从检索优化手段重新审视为一种安全威胁向量，为 RAG/agent 系统的隐私防护、访问控制与攻击评估提供依据。",
+  "score": 8,
+  "tags": [
+    "rag",
+    "agent",
+    "security",
+    "llm",
+    "prompt-engineering"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989253+00:00"
+}

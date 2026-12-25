@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261225-040",
+  "title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40356",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000459+00:00",
+  "collected_at": "2026-12-25T15:35:24.000459+00:00",
+  "summary": "该研究围绕生产级对话式旅行 Agent 的确定性设计，探讨如何在 LLM 驱动的自然语言交互中通过可控流程、工具调用与约束机制降低不确定性，并构建可复现、可评估的系统行为。其价值在于把 Agent 从演示原型推进到可部署、可量化评估的生产场景，为可靠性优先的对话系统提供工程与评测参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989137+00:00"
+}

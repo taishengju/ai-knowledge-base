@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-003",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-25T15:35:23.602454+00:00",
+  "collected_at": "2026-12-25T15:35:23.602454+00:00",
+  "summary": "该项目通过跟踪 Hacker News 上关于不同 AI 实验室及其模型的讨论，进行情感/舆情分析并呈现社区态度随时间的变化。其价值在于把分散评论转化为可比较的口碑与趋势指标，帮助观察模型发布、实验室声誉和社区反馈，属于数据抓取、LLM/NLP 分类与可视化的应用实践。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989019+00:00"
+}

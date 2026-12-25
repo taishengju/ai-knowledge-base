@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261225-095",
+  "title": "ReTBiLa: A Novel Resting-to-Task EEG Signals Prediction Framework with Bidirectional Decoupling and Latent Guiding for Early Detection of Subclinical Depression",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40970",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000709+00:00",
+  "collected_at": "2026-12-25T15:35:24.000709+00:00",
+  "summary": "ReTBiLa 提出一种从静息态 EEG 预测任务态 EEG 信号的框架，通过双向解耦分离状态相关与状态无关表征，并引入潜在引导提升跨状态预测与表征一致性。其价值在于降低任务态脑电采集依赖，为亚临床抑郁的早期筛查提供可迁移的脑电建模思路，具有医疗 AI 与神经信号分析交叉应用意义。",
+  "score": 8,
+  "tags": [
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989302+00:00"
+}

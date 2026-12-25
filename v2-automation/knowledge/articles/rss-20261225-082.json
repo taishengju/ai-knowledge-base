@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-082",
+  "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40806",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000652+00:00",
+  "collected_at": "2026-12-25T15:35:24.000652+00:00",
+  "summary": "该研究围绕大语言模型中的元认知式思考机制，尝试通过自我监控与策略调节重新平衡探索与利用，改善模型在复杂推理、决策或搜索任务中的表现。其价值在于把元认知和 exploration-exploitation 思路引入 LLM 推理过程，为提升自适应推理与 agent 决策提供新框架。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989262+00:00"
+}

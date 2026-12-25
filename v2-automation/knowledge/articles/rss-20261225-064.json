@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261225-064",
+  "title": "Experimental design and scoring shape model rankings across biological AI benchmarks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40659",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000571+00:00",
+  "collected_at": "2026-12-25T15:35:24.000571+00:00",
+  "summary": "这篇 arXiv 论文关注生物 AI 基准中的评测方法学，分析实验设计、评分函数与指标选择如何改变模型排行榜和结论。其价值在于提醒研究者和实践者评估模型时应关注基准鲁棒性、可复现性和评分偏差，而不是只依赖单一排名。",
+  "score": 7,
+  "tags": [
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989208+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-016",
+  "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40053",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000333+00:00",
+  "collected_at": "2026-12-25T15:35:24.000333+00:00",
+  "summary": "该工作围绕 Iris 安全评估，通过基准测试系统比较模型在不同内容危害类别下的拒绝行为，关注有害请求是否被正确拒答以及是否存在过度拒绝。其价值在于将 LLM 安全对齐中的拒绝质量、漏拒风险和类别差异转化为可量化评测，为模型安全迭代与上线前评估提供依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989064+00:00"
+}

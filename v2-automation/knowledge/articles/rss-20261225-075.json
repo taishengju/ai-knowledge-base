@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-075",
+  "title": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40778",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000622+00:00",
+  "collected_at": "2026-12-25T15:35:24.000622+00:00",
+  "summary": "该研究关注提示措辞或问题改写如何改变大语言模型在商业判断场景中的结论，揭示 LLM 决策对输入表述的敏感性与潜在偏差。其价值在于为业务决策类 LLM 应用的提示设计、鲁棒性评估和结果可靠性验证提供依据，提醒不能把单一问法下的输出视为稳定判断。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989240+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-100",
+  "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41022",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000732+00:00",
+  "collected_at": "2026-12-25T15:35:24.000732+00:00",
+  "summary": "该内容提出 Self Decision Distillation，尝试把 LLM 的逐 token 预测转化为 Jev-Like 的类型化决策过程，通过自蒸馏学习结构化决策而非仅模仿文本分布。其价值在于为推理和 agent 场景提供更可控、可验证的决策表示，并可能改善模型在复杂任务中的一致性与泛化。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "fine-tuning",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989317+00:00"
+}

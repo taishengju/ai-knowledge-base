@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-010",
+  "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39856",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000306+00:00",
+  "collected_at": "2026-12-25T15:35:24.000306+00:00",
+  "summary": "该工作围绕 BV-SALA Savings Layer，提出面向大语言模型应用的成本节省可验证测量层，核心关注如何对应用运行中的节省效果进行可审计、可复核的量化。其价值在于为成本优化策略、部署方案和运营决策提供可信评估依据，减少仅凭估计或厂商声明判断降本效果的风险。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989041+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261225-029",
+  "title": "Improving Attacks on Agents with Adversarial Decision Support",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40277",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000406+00:00",
+  "collected_at": "2026-12-25T15:35:24.000406+00:00",
+  "summary": "该研究围绕如何提升对 AI 智能体的对抗攻击效果，通过对抗性决策支持辅助攻击策略选择、规划与执行，暴露 LLM 驱动 agent 在多步推理、工具调用和任务执行中的安全脆弱性。其价值在于为 agent 红队测试、攻击效果评估和后续防御设计提供更系统的方法与基准，帮助理解智能体系统在真实部署中的风险面。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "llm",
+    "tool-use",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989105+00:00"
+}

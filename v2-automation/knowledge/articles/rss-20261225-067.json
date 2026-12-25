@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-067",
+  "title": "A Comparison of Human and AI-Generated Formalisations of Hochster's Theorem",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40714",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000586+00:00",
+  "collected_at": "2026-12-25T15:35:24.000586+00:00",
+  "summary": "该研究围绕 Hochster 定理的形式化，比较人类专家与 AI 生成的形式化表述或证明在机器可验证数学场景中的差异与局限。其价值在于为评估生成式 AI 在定理证明、形式化代码生成和复杂推理任务中的能力边界提供经验参考，并推动 AI 辅助形式化数学的方法改进。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "code-generation",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989217+00:00"
+}

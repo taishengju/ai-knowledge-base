@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-043",
+  "title": "From Model Performance to Clinical Value in Medical Artificial Intelligence",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40391",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000472+00:00",
+  "collected_at": "2026-12-25T15:35:24.000472+00:00",
+  "summary": "该内容聚焦医疗 AI 从离线模型性能指标走向真实临床价值的评估与实践转化，强调 AUC、准确率等指标无法充分反映患者结局、临床决策改变、工作流适配和成本/风险。其价值在于为研究者和部署方提供以临床影响、验证与治理为核心的评估视角，推动模型从基准测试走向可负责任落地的医疗系统。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989146+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-080",
+  "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40796",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000643+00:00",
+  "collected_at": "2026-12-25T15:35:24.000643+00:00",
+  "summary": "ORIGIN-0 围绕“以行动为中心”的物理 AI 预训练，主张将具身智能/机器人学习的预训练目标从被动感知或语言表征转向可执行的动作、交互与控制能力。其核心价值是探索面向感知—决策—行动闭环的通用物理智能基础模型范式，为动作策略迁移和真实世界交互提供更直接的预训练路径。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989256+00:00"
+}

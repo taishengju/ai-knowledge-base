@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-017",
+  "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40074",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000338+00:00",
+  "collected_at": "2026-12-25T15:35:24.000338+00:00",
+  "summary": "该研究围绕大语言模型中的“潜意识痕迹”如何承载行为特质语义展开，以“喜欢大象”这一特质会让模型写出更大数字为例，指出看似无关的生成数据中可能存在可传递特质语义的细微统计痕迹。其价值在于为理解微调/蒸馏数据中的隐性行为传播、模型评估与对齐风险提供新视角，并提示仅依赖语义过滤可能无法阻断特质迁移。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989067+00:00"
+}

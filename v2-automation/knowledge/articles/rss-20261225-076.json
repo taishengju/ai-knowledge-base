@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261225-076",
+  "title": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40781",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000626+00:00",
+  "collected_at": "2026-12-25T15:35:24.000626+00:00",
+  "summary": "PlayForge 围绕端到端游戏创建，提出利用测试时训练增强多模态智能体，使其在具体任务执行阶段根据生成结果、环境反馈或任务特定信号进行适配，而非仅依赖静态预训练能力。其价值在于把需求理解、代码与视觉资产生成、交互验证和迭代改进串成闭环，提升复杂长程创作任务的一致性、可玩性和自动化程度。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "fine-tuning",
+    "code-generation",
+    "vision",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989243+00:00"
+}

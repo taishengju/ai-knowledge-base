@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-089",
+  "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40869",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000682+00:00",
+  "collected_at": "2026-12-25T15:35:24.000682+00:00",
+  "summary": "DuplexOne 提出用单一全双工策略统一驱动实时工具调用与计算机操作，使 agent 能在连续交互中同时感知环境、生成动作并调用工具，而非依赖回合式或多模块流水线。其价值在于降低延迟、简化系统架构，并提升 GUI/工具自动化在动态环境中的响应性和一致性。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "tool-use",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989283+00:00"
+}

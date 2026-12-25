@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-094",
+  "title": "CCV: Compositional Consensus Verification for Multimodal Geometry Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40941",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000705+00:00",
+  "collected_at": "2026-12-25T15:35:24.000705+00:00",
+  "summary": "该论文提出 CCV（Compositional Consensus Verification），面向多模态几何推理，将复杂图形与约束关系分解为可验证的组成单元，并通过共识验证检查不同推理证据或解路径的一致性。其价值在于为减少视觉-语言模型在图形理解、约束组合和推理链中的错误累积提供更可靠的验证与评估框架。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "vision",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989299+00:00"
+}

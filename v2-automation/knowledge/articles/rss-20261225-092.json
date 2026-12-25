@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-092",
+  "title": "Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40912",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000695+00:00",
+  "collected_at": "2026-12-25T15:35:24.000695+00:00",
+  "summary": "该工作围绕扩散式多智能体强化学习中的协作不稳定问题，研究协调去噪机制，使多个智能体在扩散策略的迭代去噪或联合动作生成过程中保持一致性。其价值在于缓解独立去噪带来的协同偏差，提升合作策略训练的稳定性与协调性，为扩散模型用于多智能体决策提供方法参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989293+00:00"
+}

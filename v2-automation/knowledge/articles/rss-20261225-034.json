@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261225-034",
+  "title": "A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40338",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000430+00:00",
+  "collected_at": "2026-12-25T15:35:24.000430+00:00",
+  "summary": "该研究提出一种多智能体方法，用于自动检测并验证建筑规范中的技术缺陷以及偏离规范制定意图的表述。通过围绕规范理解、缺陷发现与验证推理组织多 agent 协作，目标是提升复杂法规/标准文本审查的可靠性、可解释性和覆盖率，为建筑规范质量控制提供 AI 辅助方案。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "agent",
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989120+00:00"
+}

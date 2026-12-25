@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261225-088",
+  "title": "OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40861",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000678+00:00",
+  "collected_at": "2026-12-25T15:35:24.000678+00:00",
+  "summary": "OphENV 是一个面向眼科诊断的 VLM 智能体评估环境，旨在测试模型在真实但不完美的诊断工具面前是否会选择性调用、采信或规避工具输出。其价值在于把工具使用、视觉诊断推理和信任校准放到更贴近临床实际的条件下评估，为医疗 AI 智能体的鲁棒性与可靠性研究提供基准。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "evaluation",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989280+00:00"
+}

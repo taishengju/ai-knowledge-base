@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261225-033",
+  "title": "Feedback in International AI Research: Blow-up, Coexistence and Exclusion in Two Models of AI Capacity",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40335",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000425+00:00",
+  "collected_at": "2026-12-25T15:35:24.000425+00:00",
+  "summary": "该研究围绕国际 AI 研究能力中的反馈机制，提出两类 AI 容量模型，并分析系统在不同反馈条件下出现的爆炸式增长、共存与竞争排斥等动力学状态。其价值在于用形式化模型刻画 AI 研发主体之间的非线性互动，为理解国际 AI 能力分布、竞争/合作格局及潜在策略干预提供理论框架。",
+  "score": 7,
+  "tags": [
+    "multi-agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989117+00:00"
+}

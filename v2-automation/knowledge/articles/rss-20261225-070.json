@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-070",
+  "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40749",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000599+00:00",
+  "collected_at": "2026-12-25T15:35:24.000599+00:00",
+  "summary": "该工作分析 on-policy self-distillation 的有效来源，重点辨析训练时可用的特权信息与由不同知识状态产生的认知对比信号之间的作用差异。其核心价值在于把自蒸馏成功的机制从“额外信息”解释推进到“epistemic contrast”视角，为设计更有效的推理训练、数据构造和机制消融提供理论或实证依据。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989226+00:00"
+}

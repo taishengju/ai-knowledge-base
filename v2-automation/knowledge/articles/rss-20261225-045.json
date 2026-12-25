@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-045",
+  "title": "Robust LLM Unlearning against Multi-Turn Attacks via Test-Time Adaptation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40435",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000481+00:00",
+  "collected_at": "2026-12-25T15:35:24.000481+00:00",
+  "summary": "该研究关注大语言模型遗忘（unlearning）在多轮对话攻击下的鲁棒性，指出传统遗忘方法可能在连续诱导、上下文累积或越狱式提问中重新暴露已删除知识。论文提出通过测试时自适应在推理/部署阶段动态调整模型行为，以增强对多轮攻击的防御，有望降低对重新训练的依赖并提升安全合规场景下的可靠性。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "security",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989152+00:00"
+}

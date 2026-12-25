@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-027",
+  "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40264",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000397+00:00",
+  "collected_at": "2026-12-25T15:35:24.000397+00:00",
+  "summary": "该工作围绕电子设计自动化中的网表到原理图转换，提出一个结合 AI 推理与 AI 原生工具的 CDK/工具链，利用智能体式工具调用将低层网表结构重构为可理解、可编辑的电路图表示。其价值在于把 AI 推理能力嵌入 EDA 工作流，降低电路理解、调试和设计复用成本，并为 AI-native CAD/EDA 工具开发提供可复用范式。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "tool-use",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989099+00:00"
+}

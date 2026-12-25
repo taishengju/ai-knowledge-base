@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-023",
+  "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40230",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000379+00:00",
+  "collected_at": "2026-12-25T15:35:24.000379+00:00",
+  "summary": "该研究围绕有界预算下的多智能体恢复问题，构建精确信息状态，用于表示在有限预算约束下支撑决策与恢复的关键信息。并据此进行故障支持归因，定位导致失效或影响恢复的支持因素，从而提升资源受限多智能体系统的可诊断性、可解释性与恢复效率。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989087+00:00"
+}

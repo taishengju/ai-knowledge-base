@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261225-099",
+  "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41020",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000727+00:00",
+  "collected_at": "2026-12-25T15:35:24.000727+00:00",
+  "summary": "该研究围绕上下文选择中的可约简不确定性，比较 surface、pairwise 和 joint 三类策略，并分析何时值得从低成本的局部判断升级到更复杂的成对或联合选择。其价值在于为 LLM/RAG/agent 系统在检索上下文、评估候选证据和分配计算预算时提供成本—收益决策依据，从而提升选择可靠性并避免不必要的推理开销。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "agent",
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989314+00:00"
+}

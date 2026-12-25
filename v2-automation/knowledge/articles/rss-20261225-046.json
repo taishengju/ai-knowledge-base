@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-046",
+  "title": "Titrate: Evaluating LLM agents with fewer executions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40453",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000486+00:00",
+  "collected_at": "2026-12-25T15:35:24.000486+00:00",
+  "summary": "Titrate 关注 LLM agent 评测中每次执行成本高的问题，旨在用更少的环境交互或 agent 执行次数来估计、比较 agent 表现。其核心价值是降低多轮推理、工具调用和环境交互轨迹带来的时间与 API 成本，同时尽量保持评测结论的可靠性，适合用于 agent 开发迭代和基准评估。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989155+00:00"
+}

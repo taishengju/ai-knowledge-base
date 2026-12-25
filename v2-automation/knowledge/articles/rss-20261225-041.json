@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261225-041",
+  "title": "Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40372",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000463+00:00",
+  "collected_at": "2026-12-25T15:35:24.000463+00:00",
+  "summary": "该研究提出一种 LLM 增强的企业分析框架，面向混合企业数据生成可执行洞察，并强调在生产规模下的落地能力。其核心价值在于将大模型语义理解、检索增强与工具调用式分析流程结合，降低从复杂异构数据到业务决策的转化成本，同时关注可扩展部署与实用性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "rag",
+    "deployment",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989140+00:00"
+}

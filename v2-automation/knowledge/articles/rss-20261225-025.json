@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-025",
+  "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40251",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000388+00:00",
+  "collected_at": "2026-12-25T15:35:24.000388+00:00",
+  "summary": "InteractionGym 面向实时 Omni Agents，围绕闭环仿真构建可交互环境，使智能体在动态反馈中完成感知、决策与行动，而不是依赖静态离线评测。其价值在于为低延迟交互、环境/工具反馈和复杂任务流程提供可复现的评估与迭代框架，帮助检验智能体在真实交互场景中的鲁棒性和响应能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989093+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "github-20261225-099",
+  "title": "TokenRhythm/opensquilla",
+  "source": "github",
+  "source_url": "https://github.com/TokenRhythm/opensquilla",
+  "author": "TokenRhythm",
+  "published_at": "2026-12-20T19:16:59Z",
+  "collected_at": "2026-12-25T15:35:21.222882+00:00",
+  "summary": "OpenSquilla 定位为一个面向 token 效率优化的 AI Agent 项目，目标是在相同 token/成本预算下提升单位上下文与推理开销的有效智能密度。其核心价值是减少 LLM Agent 的上下文浪费、提升成本可控性，并为关注提示压缩、推理资源分配和高效 agent 架构的团队提供实践方向。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "llm",
+    "prompt-engineering",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989004+00:00"
+}

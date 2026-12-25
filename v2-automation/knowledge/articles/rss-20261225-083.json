@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-083",
+  "title": "Do LLMs Open Negotiations Like Humans? Opening Behavior, Anchoring, and Debiasing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40817",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000656+00:00",
+  "collected_at": "2026-12-25T15:35:24.000656+00:00",
+  "summary": "该研究考察大语言模型在谈判开局阶段是否会表现出类似人类的开价行为与锚定效应，并分析这些偏差如何影响后续谈判决策。通过比较 LLM 与人类行为并探索去偏策略，工作为谈判型 LLM Agent 的行为评估、偏差诊断和缓解提供了方法参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989265+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-098",
+  "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41017",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000723+00:00",
+  "collected_at": "2026-12-25T15:35:24.000723+00:00",
+  "summary": "该工作围绕 LLM 多智能体辩论中的冲突定位问题，提出以图结构建模智能体观点、论据或推理依赖，并用图引导方法识别关键争议节点。其价值在于把讨论中的不一致从文本层面提升到结构化定位，有助于提升辩论收敛、错误诊断与结果可解释性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "multi-agent",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989311+00:00"
+}

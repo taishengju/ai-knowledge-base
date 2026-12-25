@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-059",
+  "title": "Can a Discovery Improve the Next Improver?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40618",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000547+00:00",
+  "collected_at": "2026-12-25T15:35:24.000547+00:00",
+  "summary": "该内容围绕“一次发现能否改进下一代改进器”这一问题，关注自动发现、迭代自我改进与改进器之间的反馈闭环。其价值在于评估发现结果能否迁移为后续 agent 或优化流程的能力提升，为构建可持续自我改进的 AI 系统和相关评测方法提供研究线索。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989193+00:00"
+}

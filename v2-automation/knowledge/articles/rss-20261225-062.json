@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-062",
+  "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40629",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000561+00:00",
+  "collected_at": "2026-12-25T15:35:24.000561+00:00",
+  "summary": "这项 arXiv 工作聚焦由 Agent 长期记忆驱动的工具调用安全问题，核心观点是记忆中保存的信息不能被视为执行权限，工具调用应经过独立的授权、策略校验或防护机制。其价值在于指出长期记忆污染、错误召回或历史上下文误用可能导致越权工具调用，并为构建更安全的 LLM Agent 工具使用链路提供设计原则。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "security",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989202+00:00"
+}

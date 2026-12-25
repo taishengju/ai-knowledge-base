@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-048",
+  "title": "KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40477",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000496+00:00",
+  "collected_at": "2026-12-25T15:35:24.000496+00:00",
+  "summary": "KVSteer 面向稀疏 MoE 大模型推理中的 KV cache 成本问题，提出配置感知的混合精度分配方法，根据模型与服务配置选择更合适的缓存精度和资源预算。其核心价值是在尽量控制精度损失的同时降低显存与带宽开销，提升大规模 MoE 模型部署效率和推理吞吐。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989161+00:00"
+}

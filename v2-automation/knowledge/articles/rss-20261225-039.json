@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-039",
+  "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40347",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000454+00:00",
+  "collected_at": "2026-12-25T15:35:24.000454+00:00",
+  "summary": "该工作围绕 Physical AI 在真实物理环境中面临的风险边界展开，重点讨论决策歧义与模型不完备性如何限制系统对行为后果的可靠预测。其价值在于为具身或自主系统的安全评估、部署约束和风险沟通提供理论视角，帮助识别仅靠模型优化难以消除的根本不确定性。",
+  "score": 7,
+  "tags": [
+    "security",
+    "evaluation",
+    "deployment",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989134+00:00"
+}

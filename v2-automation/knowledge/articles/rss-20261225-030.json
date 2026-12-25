@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-030",
+  "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40302",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000410+00:00",
+  "collected_at": "2026-12-25T15:35:24.000410+00:00",
+  "summary": "SQCAD 面向长期运行智能体的持久记忆管理，强调以作用域限定记忆，并在记忆生命周期各阶段进行授权控制。其价值在于把 agent memory 从单纯检索/存储问题扩展为安全治理问题，减少越权访问、记忆污染和隐私泄漏风险，提升长期智能体的可控性与可审计性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989108+00:00"
+}

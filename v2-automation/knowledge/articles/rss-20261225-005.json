@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261225-005",
+  "title": "Safe Automated Research",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39815",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000275+00:00",
+  "collected_at": "2026-12-25T15:35:24.000275+00:00",
+  "summary": "从标题推断，该内容关注在自动化研究流程中引入安全约束，可能涉及由 AI agent/LLM 驱动的研究任务规划、工具调用、实验执行与结果评估的风险控制。其核心价值在于为自动化科研或智能体系统提供安全边界、评估机制和治理思路；但由于描述为空，无法确认具体方法、实验或创新程度。",
+  "score": 5,
+  "tags": [
+    "agent",
+    "security",
+    "evaluation",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989026+00:00"
+}

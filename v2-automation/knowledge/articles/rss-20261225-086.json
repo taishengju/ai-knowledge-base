@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-086",
+  "title": "Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40837",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000669+00:00",
+  "collected_at": "2026-12-25T15:35:24.000669+00:00",
+  "summary": "该研究围绕大规模交通速度预测，提出信息保留的子图学习框架，并结合 Mamba 状态空间模型建模长程时空依赖，以降低全图计算带来的扩展瓶颈。其核心价值是在尽量不丢失路网结构与时序信息的前提下提升预测效率和可扩展性，为大规模智能交通场景提供更具实用性的建模思路。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989274+00:00"
+}

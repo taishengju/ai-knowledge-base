@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-054",
+  "title": "Evidence-Driven AI Decision-Making Under Uncertainty",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40569",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000524+00:00",
+  "collected_at": "2026-12-25T15:35:24.000524+00:00",
+  "summary": "该内容围绕在不确定环境下利用证据进行 AI 决策，核心关注证据表示、置信度或不确定性建模，以及如何将证据转化为可解释的决策依据。其价值在于提升 AI 系统在信息不完整、噪声或冲突证据场景下的可靠性与可审计性，适合用于推理、评估和智能体决策相关研究。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989178+00:00"
+}

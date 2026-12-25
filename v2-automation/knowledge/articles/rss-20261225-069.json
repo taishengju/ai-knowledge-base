@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261225-069",
+  "title": "Authorization-Preserving Context for AI Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40743",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000595+00:00",
+  "collected_at": "2026-12-25T15:35:24.000595+00:00",
+  "summary": "该工作围绕 AI Agent 在上下文传递、工具调用和任务委派中的授权保持问题，强调上下文应携带并维持可验证的权限、来源和访问约束，以避免检索内容或工具能力被越权使用。其价值在于为 RAG、tool-use 与多代理协作场景提供安全上下文治理基础，降低权限泄露和 confused deputy 风险。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "tool-use",
+    "rag",
+    "multi-agent",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989223+00:00"
+}

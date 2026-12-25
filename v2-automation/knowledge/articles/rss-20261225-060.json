@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261225-060",
+  "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40619",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000552+00:00",
+  "collected_at": "2026-12-25T15:35:24.000552+00:00",
+  "summary": "该内容讨论将 AI Agent 风险研究从以攻击者为中心的传统 security 问题，扩展到非对抗性的 safety 风险，关注代理在自主规划、工具调用和真实环境交互中因目标偏差、误判或系统复杂性导致的意外危害。其价值在于提醒评估与部署不能只覆盖提示注入、越狱等对抗威胁，还需建立面向长程任务、副作用和可靠性的安全评测与治理视角。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "evaluation",
+    "deployment",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989196+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-077",
+  "title": "AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40784",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000631+00:00",
+  "collected_at": "2026-12-25T15:35:24.000631+00:00",
+  "summary": "该研究提出 AHR-MBConv-UNet，用于乳腺病灶的多任务分割与分类，结合自适应预处理、MBConv/UNet 架构以及 HRM-GAN 合成来增强数据与特征表示。其价值在于同时改善病灶定位、边界刻画和类别判别，面向医学影像辅助诊断中数据稀缺、图像质量差异和任务协同优化等问题。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989246+00:00"
+}

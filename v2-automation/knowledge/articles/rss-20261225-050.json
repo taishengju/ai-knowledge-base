@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-050",
+  "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40487",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000505+00:00",
+  "collected_at": "2026-12-25T15:35:24.000505+00:00",
+  "summary": "该工作关注智能体成功轨迹的审计问题，指出相同的执行轨迹在反事实工具或环境条件下可能导致相反结果，因此仅凭最终成功无法判断决策质量。通过反事实工具对轨迹进行扰动和复核，可以识别脆弱成功、工具依赖偏差和隐藏因果因素，从而提升 agent 评估与工具使用的可靠性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989166+00:00"
+}

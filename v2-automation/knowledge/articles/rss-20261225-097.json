@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-097",
+  "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40984",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:35:24.000719+00:00",
+  "collected_at": "2026-12-25T15:35:24.000719+00:00",
+  "summary": "OneCritic 提出面向视频生成的统一评价框架，将自演化评测 harness 与可验证强化学习结合，训练能够持续适应新生成模型、并给出可核查判断的 critic。其价值在于旨在降低传统人工或固定指标评价的主观性与脆弱性，提升视频质量、文本对齐、时序一致性等维度评估的鲁棒性和可扩展性，并为生成模型优化提供更可靠的奖励信号。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T18:07:30.989308+00:00"
+}
