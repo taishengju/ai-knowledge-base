@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261228-010",
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-28T18:48:22.076476+00:00",
+  "collected_at": "2026-12-28T18:48:22.076476+00:00",
+  "summary": "该内容介绍 Ash 在仅 8GB 内存的 Jetson 边缘设备上运行学习到的技能，直接驱动真实机械臂，并将仿真中训练得到的技能迁移到现实环境。其价值在于展示低成本边缘硬件上的具身智能部署、sim-to-real 迁移和机器人控制工程实践，为机器人学习从实验走向真实应用提供参考。",
+  "score": 8,
+  "tags": [
+    "deployment",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-28T21:02:00.244316+00:00"
+}

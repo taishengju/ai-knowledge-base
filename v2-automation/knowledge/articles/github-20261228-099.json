@@ -1,0 +1,19 @@
+{
+  "id": "github-20261228-099",
+  "title": "olimorris/codecompanion.nvim",
+  "source": "github",
+  "source_url": "https://github.com/olimorris/codecompanion.nvim",
+  "author": "olimorris",
+  "published_at": "2026-12-25T09:19:12Z",
+  "collected_at": "2026-12-28T18:47:58.710233+00:00",
+  "summary": "olimorris/codecompanion.nvim 是一个面向 Neovim 的 AI 编码辅助插件，将 LLM 能力以 Vim 风格集成到编辑器工作流中。其核心价值是让开发者无需离开终端/编辑器即可进行代码生成、上下文交互和 AI 辅助编辑，提升日常编码效率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-28T21:02:00.244287+00:00"
+}

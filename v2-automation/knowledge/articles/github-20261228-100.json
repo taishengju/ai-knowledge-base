@@ -1,0 +1,20 @@
+{
+  "id": "github-20261228-100",
+  "title": "PenglongHuang/chinese-novelist-skill",
+  "source": "github",
+  "source_url": "https://github.com/PenglongHuang/chinese-novelist-skill",
+  "author": "PenglongHuang",
+  "published_at": "2026-12-27T06:21:33Z",
+  "collected_at": "2026-12-28T18:47:58.710237+00:00",
+  "summary": "这是一个开源的中文长篇小说生成 agent skill，围绕 LLM 组织三层问答、创作记忆、悬念钩子与自动校验流程，支持从零生成 10-50 章完整中文小说。其核心价值在于提升长篇网文创作中的情节一致性、连载可控性和质量校验能力，并可适配主流 agent harness 便于集成复用。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "prompt-engineering",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-28T21:02:00.244290+00:00"
+}

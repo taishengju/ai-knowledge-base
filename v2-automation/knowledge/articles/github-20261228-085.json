@@ -1,0 +1,18 @@
+{
+  "id": "github-20261228-085",
+  "title": "yzhao062/anomaly-detection-resources",
+  "source": "github",
+  "source_url": "https://github.com/yzhao062/anomaly-detection-resources",
+  "author": "yzhao062",
+  "published_at": "2026-12-26T06:42:52Z",
+  "collected_at": "2026-12-28T18:47:58.710185+00:00",
+  "summary": "该 GitHub 仓库系统整理异常检测学习资源，涵盖书籍、课程、论文、数据集与软件工具，并扩展到大语言模型和 AI agents 相关方向。其价值在于为传统异常检测、LLM/智能体交叉研究和实践选型提供结构化知识入口，便于快速建立学习路径和追踪资料。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-28T21:02:00.244269+00:00"
+}
