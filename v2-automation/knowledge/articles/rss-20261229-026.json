@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-026",
+  "title": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41873",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044936+00:00",
+  "collected_at": "2026-12-29T16:21:02.044936+00:00",
+  "summary": "该 arXiv 工作从标题看提出 APUS-Reflex4-10M 统一基础架构，面向无需显式链式思维（Zero-CoT）的多模态决策建模，并强调 10M-token 级别的长上下文规模。其价值在于把长序列建模、多模态感知与直接决策推理整合到同一框架中，可能为 agent/决策系统在超长上下文下的高效推理提供架构参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "vision",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469331+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-095",
+  "title": "Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43545",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045163+00:00",
+  "collected_at": "2026-12-29T16:21:02.045163+00:00",
+  "summary": "该研究针对端到端 LLM 求解组合优化时容易违反硬约束的问题，提出“可行性先于最优性”的可行性对齐策略优化，将约束满足作为策略学习/优化的关键信号。其价值在于先提高可行解生成率与训练稳定性，再追求目标函数最优，从而提升 LLM 在约束复杂优化任务中的可靠性和实用性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469467+00:00"
+}

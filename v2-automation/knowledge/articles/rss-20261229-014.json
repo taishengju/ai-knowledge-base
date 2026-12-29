@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-014",
+  "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41656",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044897+00:00",
+  "collected_at": "2026-12-29T16:21:02.044897+00:00",
+  "summary": "这篇教程系统梳理能量模型的发展脉络，从 Hopfield 网络的能量函数与联想记忆出发，连接到现代基于联合嵌入预测的 JEPA 架构。其价值在于把 EBM 的训练目标、表示学习和自监督预测范式放在统一框架下，帮助读者理解非生成式世界模型/表示学习路线及其与经典神经网络的联系。",
+  "score": 8,
+  "tags": [
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469308+00:00"
+}

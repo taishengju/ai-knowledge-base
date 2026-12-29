@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-063",
+  "title": "Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42588",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045046+00:00",
+  "collected_at": "2026-12-29T16:21:02.045046+00:00",
+  "summary": "该工作围绕动态开放词汇测试时适应，试图突破传统闭词表类别假设，让模型在测试/部署阶段面对新类别、类别集合变化或分布漂移时仍能在线自适应。其核心价值在于把开放词汇能力与测试时适应结合，提升真实开放环境中的泛化与鲁棒性，并减少对固定标签集和离线重新训练的依赖。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469401+00:00"
+}

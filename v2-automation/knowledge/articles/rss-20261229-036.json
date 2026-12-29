@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261229-036",
+  "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41976",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044964+00:00",
+  "collected_at": "2026-12-29T16:21:02.044964+00:00",
+  "summary": "该论文围绕实时计算机使用智能体，探索用非对称自博弈让不同角色或能力的智能体自动生成挑战并学习完成 GUI/桌面操作任务。其价值在于降低对人工任务设计和轨迹标注的依赖，同时提升智能体在动态、低延迟真实计算环境中的规划、视觉理解与工具操作能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "vision",
+    "reasoning",
+    "multi-agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469349+00:00"
+}

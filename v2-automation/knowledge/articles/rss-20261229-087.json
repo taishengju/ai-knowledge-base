@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-087",
+  "title": "When rubric scores hide critical failures in human-AI evaluation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43295",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045140+00:00",
+  "collected_at": "2026-12-29T16:21:02.045140+00:00",
+  "summary": "该内容关注 human-AI evaluation 中基于 rubric 的评分体系，指出汇总式分数可能掩盖模型在关键维度上的严重失败。其价值在于提醒评估设计不能只看平均分或总分，而应识别关键失败、分层报告结果并采用更稳健的失败敏感指标，以提升 AI/LLM 系统评测的可靠性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469451+00:00"
+}

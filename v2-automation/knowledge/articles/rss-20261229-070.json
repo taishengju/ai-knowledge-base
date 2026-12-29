@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-070",
+  "title": "Dissecting PEFT-Based Continual Learning: From Expert Training to Inference",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42732",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045085+00:00",
+  "collected_at": "2026-12-29T16:21:02.045085+00:00",
+  "summary": "该论文围绕基于 PEFT 的持续学习展开，系统拆解从专家或适配器训练到推理阶段专家选择、组合与效率权衡的关键环节，关注增量任务中缓解遗忘并保持参数高效性。其价值在于把训练策略与推理机制放在同一分析框架下审视，为设计可扩展、低成本的模型持续微调与部署方案提供依据。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469413+00:00"
+}

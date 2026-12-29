@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261229-031",
+  "title": "Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41938",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044950+00:00",
+  "collected_at": "2026-12-29T16:21:02.044950+00:00",
+  "summary": "该研究探索从心电图（ECG）生成心音图（PCG）的跨模态生理信号合成，采用基于 Latent Flow Matching 训练的 Diffusion Transformer 作为生成模型。其价值在于把流匹配训练目标与 Transformer 扩散架构引入心脏信号生成，潜在支持数据增强、模态补全和多模态医疗信号建模。",
+  "score": 7,
+  "tags": [
+    "audio"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469340+00:00"
+}

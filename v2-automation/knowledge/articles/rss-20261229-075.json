@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-075",
+  "title": "S-GAP: Saliency-Stratified Group Alignment via Permutations for Efficient LLM Prefill with N:M Activation Sparsity",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42805",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045100+00:00",
+  "collected_at": "2026-12-29T16:21:02.045100+00:00",
+  "summary": "S-GAP 面向 LLM prefill 阶段的计算效率优化，利用显著性分层与基于排列的组对齐，将激活对齐到 N:M 结构化稀疏模式，以减少无效计算并尽量保留重要激活。其核心价值在于把激活稀疏性与硬件友好的 N:M 稀疏约束结合起来，有望降低长上下文预填充的延迟和算力开销，同时缓解稀疏化带来的精度损失。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469426+00:00"
+}

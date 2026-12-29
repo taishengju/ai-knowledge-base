@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261229-023",
+  "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41831",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044926+00:00",
+  "collected_at": "2026-12-29T16:21:02.044926+00:00",
+  "summary": "该工作围绕面向 LLM 负载的加速器内核优化，提出基础设施层的递归自我改进思路，通过自动化生成、基准评测与迭代优化闭环改进底层 kernel 性能。其价值在于把 agent/代码生成与性能评估引入系统栈底层，降低手工内核调优成本，并为可扩展的 AI 基础设施自优化提供路径。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "agent",
+    "code-generation",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469325+00:00"
+}

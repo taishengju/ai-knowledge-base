@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-078",
+  "title": "AdMuse Playable: An Agent for Automated Interactive Ad Production",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42888",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045110+00:00",
+  "collected_at": "2026-12-29T16:21:02.045110+00:00",
+  "summary": "从标题看，AdMuse Playable 是一个面向可玩/互动广告自动化生产的智能体系统，可能将创意规划、素材/视觉生成、交互逻辑构建与工具调用编排为端到端流程。其核心价值在于降低 playable ad 的制作与迭代成本，并把 agent 技术落到多模态创意生产和代码/交互生成场景。由于描述为空，具体架构、评测与效果仍需以论文正文为准。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "code-generation",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469433+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-061",
+  "title": "FudeScript: A Drawing Language for AI Agents with Programmable and Shareable Brushes",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42543",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045040+00:00",
+  "collected_at": "2026-12-29T16:21:02.045040+00:00",
+  "summary": "FudeScript 提出一种面向 AI 智能体的绘图语言，将画笔抽象为可编程、可共享的组件，使智能体能够以结构化方式描述和执行绘图操作。其价值在于把视觉创作中的笔触与工具能力变成可复用、可组合、可传递的 agent 工具，提升绘图任务的可控性、复现性和协作扩展能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "code-generation",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469398+00:00"
+}

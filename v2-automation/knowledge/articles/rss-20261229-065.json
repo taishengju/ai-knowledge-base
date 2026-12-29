@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-065",
+  "title": "When to Use the Solution: Preserving Exploration in On-Policy Self-Distillation for Reasoning Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42611",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045051+00:00",
+  "collected_at": "2026-12-29T16:21:02.045051+00:00",
+  "summary": "该研究关注推理模型在 on-policy 自蒸馏中因过早或过度使用正确解而压缩策略探索空间的问题，提出围绕“何时使用解”的选择性蒸馏思路，在利用高质量解信号的同时保留多样化推理路径。其价值在于改善自蒸馏与后训练中的探索-利用平衡，降低模式坍缩风险，并为提升复杂推理任务的训练稳定性和泛化能力提供方法依据。",
+  "score": 8,
+  "tags": [
+    "reasoning",
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469405+00:00"
+}

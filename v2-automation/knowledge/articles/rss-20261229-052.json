@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-052",
+  "title": "Physically Constrained Operational-State Conditioned Reliability Modelling of Borehole Pumps in Decentralised Water Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42436",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045012+00:00",
+  "collected_at": "2026-12-29T16:21:02.045012+00:00",
+  "summary": "该研究面向分散式供水系统中的井用泵，探讨将物理约束与运行状态条件化结合的可靠性建模方法，用于刻画不同工况下的故障风险与退化行为。其价值在于提升数据稀疏、工况变化场景下可靠性估计的可解释性与泛化性，为维护决策和基础设施韧性提供支持。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469380+00:00"
+}

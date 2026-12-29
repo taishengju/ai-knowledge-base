@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-044",
+  "title": "Dr. Scout: Teaching Self-Evolving Search Agents Where to Search Next",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42089",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044989+00:00",
+  "collected_at": "2026-12-29T16:21:02.044989+00:00",
+  "summary": "该 arXiv 研究围绕 Dr. Scout，探索如何训练自进化搜索智能体判断“下一步该去哪里搜索”，将搜索路径选择与探索策略本身作为可学习能力。其价值在于提升 agent 在复杂信息空间中的自主规划、检索效率和工具使用效果，为可持续改进的搜索型智能体提供方法参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469365+00:00"
+}

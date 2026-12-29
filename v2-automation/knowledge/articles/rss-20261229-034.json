@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-034",
+  "title": "ReFrame: Elastic Expert-KV Memory Sharing for Mixture-of-Experts Serving",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41967",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044958+00:00",
+  "collected_at": "2026-12-29T16:21:02.044958+00:00",
+  "summary": "ReFrame 面向 MoE 大模型推理服务，提出弹性的 Expert-KV 内存共享机制，将专家相关的 KV cache/内存资源按动态负载在专家间复用与调度，缓解稀疏激活导致的显存浪费和碎片化。其价值在于提升服务吞吐与内存利用率、降低部署成本，并为大规模 MoE 模型的在线推理提供更高效的系统支撑。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469345+00:00"
+}

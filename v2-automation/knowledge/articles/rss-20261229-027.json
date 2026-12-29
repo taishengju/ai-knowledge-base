@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-027",
+  "title": "Scaling Physical Intelligence through Verifiable Experience",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41881",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044938+00:00",
+  "collected_at": "2026-12-29T16:21:02.044938+00:00",
+  "summary": "该内容围绕通过“可验证经验”规模化物理/具身智能，可能利用真实或仿真环境中的交互反馈构建可检验的训练与评估闭环。其价值在于提升智能体在物理任务中学习、泛化和评测的可靠性，为机器人等具身系统提供更可信的数据基础。由于描述为空，具体方法、实验结果与创新程度仍需进一步确认。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469333+00:00"
+}

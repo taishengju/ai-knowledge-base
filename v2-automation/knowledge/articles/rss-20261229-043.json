@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-043",
+  "title": "Event-Triggered Near-Optimal Tracking Control for Roll-to-Roll Slot Die Coating Systems via Disturbance Observer and Actor-Critic Learning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42086",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044986+00:00",
+  "collected_at": "2026-12-29T16:21:02.044986+00:00",
+  "summary": "该研究面向卷对卷狭缝涂布系统，提出事件触发的近优跟踪控制框架，将扰动观测器与 actor-critic 学习结合，以在未知扰动和模型不确定性下维持高精度跟踪。事件触发机制可降低控制更新、通信与计算开销，而 actor-critic 学习用于近似求解最优控制策略，其价值在于把自适应最优控制应用于连续制造装备的鲁棒、资源高效控制。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469363+00:00"
+}

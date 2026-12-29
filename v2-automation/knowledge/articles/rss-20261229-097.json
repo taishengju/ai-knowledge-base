@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-097",
+  "title": "Tool Marks: Tracing Distilled Models Through Their Tool Calls",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43650",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045169+00:00",
+  "collected_at": "2026-12-29T16:21:02.045169+00:00",
+  "summary": "该工作围绕利用 LLM 在工具调用中的行为痕迹来追踪蒸馏模型，关注学生模型是否继承教师模型的工具选择、调用模式或参数风格等可观测特征。其价值在于提供一种黑盒、行为层面的模型指纹/谱系分析方法，可服务于蒸馏检测、模型审计、版权与合规溯源，并拓展 tool-use 评估视角。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "tool-use",
+    "evaluation",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469471+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261229-051",
+  "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42406",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045009+00:00",
+  "collected_at": "2026-12-29T16:21:02.045009+00:00",
+  "summary": "从标题看，Spatial-RSI 提出一种递归 harness 演化方法，将智能体的提示、工具调用与评估反馈回路作为可迭代优化对象，以增强 agentic spatial reasoning。其价值在于不改模型权重也能系统性改进空间推理任务中的 agent 行为，为自动发现更有效的推理脚手架和工具使用策略提供框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "tool-use",
+    "evaluation",
+    "prompt-engineering"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469378+00:00"
+}

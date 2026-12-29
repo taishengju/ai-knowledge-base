@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-090",
+  "title": "FloodGate: Request Reordering and Throttled Admission for Offline LLM Batch Inference",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43420",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045149+00:00",
+  "collected_at": "2026-12-29T16:21:02.045149+00:00",
+  "summary": "FloodGate 面向离线 LLM 批量推理，提出通过请求重排序与节流准入来优化请求调度和资源接纳。其核心价值是提升批处理合并效率、GPU/内存利用率与吞吐稳定性，缓解大规模队列拥塞和资源过载，从而降低离线推理成本。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469457+00:00"
+}

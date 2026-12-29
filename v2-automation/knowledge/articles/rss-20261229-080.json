@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-080",
+  "title": "Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42942",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045116+00:00",
+  "collected_at": "2026-12-29T16:21:02.045116+00:00",
+  "summary": "该工作聚焦金融文档问答中的可靠答案选择，核心思想是利用领域与文档惯例的一致性（如口径、单位、表格结构和数值关系）来判别或重排候选答案，降低抽取错误与幻觉风险。其价值在于为金融 RAG/LLM QA 系统提供一种可解释的验证信号，提升答案在复杂表格和披露文本场景下的可信度。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469437+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-041",
+  "title": "A Spectral Perspective on Latent Diffusion Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42077",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044980+00:00",
+  "collected_at": "2026-12-29T16:21:02.044980+00:00",
+  "summary": "该工作从谱分析/频域视角研究潜在扩散语言模型，关注潜在表示、去噪过程或生成动态中的频谱结构与模型行为之间的关系。其价值在于为理解和改进扩散式语言生成提供可解释的分析工具，并可能启发噪声调度、表示空间设计和训练稳定性优化。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469359+00:00"
+}

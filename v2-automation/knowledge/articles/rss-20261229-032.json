@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-032",
+  "title": "Same Math, Different Paths? How Training Data Shapes Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41943",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044952+00:00",
+  "collected_at": "2026-12-29T16:21:02.044952+00:00",
+  "summary": "该 arXiv cs.AI 论文关注训练数据如何塑造模型在数学/推理任务中的解题路径，探讨即使面对相同数学问题，不同数据分布也可能诱导不同的推理策略与泛化行为。其核心价值在于把推理能力不仅归因于模型规模或提示方法，而是从数据构成与训练信号角度分析推理行为，为数据策划、模型评测和推理可解释性提供依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469342+00:00"
+}

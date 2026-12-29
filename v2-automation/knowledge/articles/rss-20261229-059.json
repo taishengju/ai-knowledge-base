@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-059",
+  "title": "Tangram Arena: Evaluating Constrained Visual Design via an Ancient Chinese Children's Puzzle",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42529",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045034+00:00",
+  "collected_at": "2026-12-29T16:21:02.045034+00:00",
+  "summary": "Tangram Arena 提出以七巧板为载体的受约束视觉设计评测框架，用有限几何块、目标图形和组合规则考察模型对空间结构、约束满足与视觉组合的理解。其价值在于把传统儿童拼图转化为可量化、可比较的 AI 基准，用于揭示多模态或视觉推理系统在生成、规划和设计任务中的能力边界。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469395+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "github-20261229-100",
+  "title": "genkit-ai/genkit",
+  "source": "github",
+  "source_url": "https://github.com/genkit-ai/genkit",
+  "author": "genkit-ai",
+  "published_at": "2026-12-29T02:36:56Z",
+  "collected_at": "2026-12-29T16:21:00.786919+00:00",
+  "summary": "Genkit 是 Google 开源并用于生产环境的 agentic 应用开发框架，支持 JavaScript、Go、Dart 和 Python 等多语言生态。它的核心价值在于为 LLM/智能体应用提供工程化开发基础，帮助开发者更可靠地构建、集成和部署生产级 AI 应用。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469272+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-046",
+  "title": "Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42206",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044995+00:00",
+  "collected_at": "2026-12-29T16:21:02.044995+00:00",
+  "summary": "Soccer4D 提出从单目足球比赛视频重建 4D 比赛动态，结合专用感知模块与视觉-语言推理来恢复比赛场景随时间的空间结构与语义信息。其价值在于把低层视觉估计与高层语义推理融合，缓解遮挡、尺度歧义和复杂多主体运动带来的重建困难，为比赛分析、战术理解和可视化提供统一框架。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469368+00:00"
+}

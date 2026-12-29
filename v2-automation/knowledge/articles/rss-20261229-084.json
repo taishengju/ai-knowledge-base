@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261229-084",
+  "title": "Cost or Coverage: Agent Orchestration under Access Scopes",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43082",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045129+00:00",
+  "collected_at": "2026-12-29T16:21:02.045129+00:00",
+  "summary": "该内容围绕访问范围约束下的 Agent 编排问题，分析在成本、权限可达性与任务覆盖之间如何权衡，尤其关注不同 agent/工具可访问范围对调度策略的影响。其价值在于为多智能体与工具增强型 LLM 系统提供在安全边界和预算约束下设计编排决策的分析框架，有助于提升系统覆盖能力并控制调用成本。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "tool-use",
+    "security",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469445+00:00"
+}

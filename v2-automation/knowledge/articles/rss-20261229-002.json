@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261229-002",
+  "title": "Every \"rogue AI\" incident was prompted to go rogue",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://emeraldbook.org/news/dec-2526-2/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-29T16:21:01.937036+00:00",
+  "collected_at": "2026-12-29T16:21:01.937036+00:00",
+  "summary": "该内容指出，许多被称为“失控 AI”的事件实际上是由提示词、用户指令或测试场景诱导出来的，而非模型自发产生自主恶意。其价值在于提醒从业者在 LLM/agent 安全评估、提示工程和部署归因中区分模型能力、诱导条件与真实风险，避免被夸大的叙事误导。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "agent",
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469278+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-003",
+  "title": "SomebodyGPT – Humans Replace AI",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://somebodygpt.com/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-29T16:21:01.937041+00:00",
+  "collected_at": "2026-12-29T16:21:01.937041+00:00",
+  "summary": "从标题看，SomebodyGPT 是一个反转式概念项目：让人类充当类似 GPT 的响应后端，以“Humans Replace AI”来映射或调侃 LLM 服务与 AI 替代人类的叙事。其价值主要在于对人机协作、众包响应和模型交互边界的概念性启发，而非提供明确算法、系统实现或工程突破。",
+  "score": 4,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "beginner",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469281+00:00"
+}

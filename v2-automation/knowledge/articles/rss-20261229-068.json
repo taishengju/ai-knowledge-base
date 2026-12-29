@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-068",
+  "title": "BIRD: On-Policy Reasoning Distillation for Efficient Embodied AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42716",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045078+00:00",
+  "collected_at": "2026-12-29T16:21:02.045078+00:00",
+  "summary": "BIRD 聚焦具身 AI 中的高效推理，通过 on-policy reasoning distillation 将更强的推理能力迁移到策略模型中，使训练分布更贴近智能体实际交互轨迹。其核心价值在于降低复杂推理带来的计算与部署开销，同时提升具身 agent 在决策和规划任务中的效率与可落地性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "fine-tuning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469410+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261229-072",
+  "title": "EEG-Council: Knowledge-Constrained and Audited Multi-Agent Systems for Trustworthy EEG Analysis",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42760",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045092+00:00",
+  "collected_at": "2026-12-29T16:21:02.045092+00:00",
+  "summary": "EEG-Council 提出一种面向脑电分析的知识约束与可审计多智能体框架，将领域知识、角色化智能体协作和审计追踪结合起来，约束推理过程并降低不可靠解释、越权推断和结论不一致风险。其核心价值是把 trustworthy AI 的验证、追溯和治理机制引入专业 EEG 信号分析，为科研或临床辅助场景提供更可信、可复核的分析流程。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "agent",
+    "reasoning",
+    "evaluation",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469417+00:00"
+}

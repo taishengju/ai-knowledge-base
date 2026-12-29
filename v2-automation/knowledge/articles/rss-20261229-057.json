@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261229-057",
+  "title": "Beyond Answer Correctness: Executable Derivation Faithfulness for Urban Spatial Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42497",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045028+00:00",
+  "collected_at": "2026-12-29T16:21:02.045028+00:00",
+  "summary": "该研究关注城市空间推理中仅以最终答案正确率评估模型的局限，提出可执行推导忠实度（Executable Derivation Faithfulness）来检验推理链是否能被程序化执行、验证并与答案一致。其价值在于为 LLM/智能体在地图、路径、方位和地理关系等任务中提供过程级可靠性评估，减少答案蒙对或伪推理造成的误判。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "code-generation",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469391+00:00"
+}

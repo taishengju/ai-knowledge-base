@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-007",
+  "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41541",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044874+00:00",
+  "collected_at": "2026-12-29T16:21:02.044874+00:00",
+  "summary": "该内容探讨 AI 辅助个性化瑜伽的技术与应用框架，通过感知用户动作或状态并提供定制化练习反馈，支持个体整体健康管理和公共健康干预。其价值在于系统梳理个性化健康助手在姿态识别、效果评估、规模化部署等方面的机会与挑战，为可评估、可落地的预防性健康 AI 提供路线图。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469292+00:00"
+}

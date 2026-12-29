@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-064",
+  "title": "From Solving to Understanding: An Empirical Study of a Solver-Connected Language Model in No-Limit Hold'em",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42608",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045048+00:00",
+  "collected_at": "2026-12-29T16:21:02.045048+00:00",
+  "summary": "该研究围绕将语言模型与无限注德州扑克求解器连接，考察模型在连接求解器后能否超越动作求解，形成对策略、理由和决策结构的理解。其价值在于以复杂不完全信息博弈为测试床，评估 LLM 在外部求解器辅助下的策略推理、解释与泛化能力，为工具增强推理和决策系统提供实证参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469403+00:00"
+}

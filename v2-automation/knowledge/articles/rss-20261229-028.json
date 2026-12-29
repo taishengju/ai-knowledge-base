@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-028",
+  "title": "Numerical Marginal Decoding for Video Temporal Grounding",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41914",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044941+00:00",
+  "collected_at": "2026-12-29T16:21:02.044941+00:00",
+  "summary": "该工作围绕视频时序定位任务，研究 Numerical Marginal Decoding，将时间边界/区间等数值输出通过边际化解码进行建模，以改善文本查询到视频片段的时间对齐。其价值在于提升视频中数值时间预测的稳定性和定位可靠性，并为多模态视觉-语言推理中的解码策略提供参考。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469335+00:00"
+}

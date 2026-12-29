@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-009",
+  "title": "A Tractable Circuit Zoo",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41599",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044881+00:00",
+  "collected_at": "2026-12-29T16:21:02.044881+00:00",
+  "summary": "该 arXiv cs.AI 条目围绕可处理电路（tractable circuits）的系统化整理与比较，聚焦概率/算术电路等表示在边际化、条件查询、模型计数等推理任务中的可处理性。其价值在于为不同电路类的结构约束、表达能力、复杂度权衡和适用场景提供统一视角，帮助研究者选择合适模型并开展后续评测或扩展。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469297+00:00"
+}

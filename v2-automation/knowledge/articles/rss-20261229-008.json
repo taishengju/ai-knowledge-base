@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-008",
+  "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41563",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044878+00:00",
+  "collected_at": "2026-12-29T16:21:02.044878+00:00",
+  "summary": "该研究提出一种面向非酒精性脂肪肝病系统文献筛选的多层集成学习框架，将大语言模型与 bagging、元学习结合，通过多模型或多采样结果汇总并学习最终筛选决策。其价值在于提升医学证据综述中文献纳入与排除判断的稳健性、准确性和可复现性，降低人工筛选成本，并展示传统集成方法增强 LLM 可靠性的应用路径。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469294+00:00"
+}

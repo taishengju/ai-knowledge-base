@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-042",
+  "title": "Preference Elicitation through Natural Language Interaction over Multi-Objective Combinatorial Optimization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42078",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044983+00:00",
+  "collected_at": "2026-12-29T16:21:02.044983+00:00",
+  "summary": "该工作关注在多目标组合优化场景中，通过自然语言交互逐步获取用户偏好，帮助确定不同目标之间的权衡并缩小候选解空间。其价值在于把对话式 AI 与复杂优化决策结合起来，降低非专家表达偏好的门槛，并提升决策结果的个性化与可解释性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469361+00:00"
+}

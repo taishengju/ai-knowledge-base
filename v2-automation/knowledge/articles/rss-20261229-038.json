@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261229-038",
+  "title": "Hidden Markov model-based fault detection and diagnosis",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41998",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044970+00:00",
+  "collected_at": "2026-12-29T16:21:02.044970+00:00",
+  "summary": "该内容聚焦使用隐马尔可夫模型对系统观测序列建模，通过推断隐藏状态及状态转移来完成故障检测与诊断。其价值在于以概率序列建模处理时序信号中的不确定性，为工业设备或复杂系统的异常识别、故障定位和可解释诊断提供经典而实用的技术框架。",
+  "score": 6,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469354+00:00"
+}

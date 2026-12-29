@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261229-086",
+  "title": "SciEnv-Paper: Scaling Verifiable Scientific Environments from 10K+ Top-Tier Papers with Paired Code and Data",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43247",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045135+00:00",
+  "collected_at": "2026-12-29T16:21:02.045135+00:00",
+  "summary": "该工作提出 SciEnv-Paper，从 10K+ 顶级科研论文及其配对代码与数据中规模化构建可验证的科学实验环境，将论文中的方法、代码和数据转化为可执行、可复现的任务与评测场景。其价值在于为 LLM/agent 的科研推理、代码生成、工具使用和实验复现能力提供大规模、可自动验证的基准，降低科学 AI 评测环境构建成本并提升结果可信度。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use",
+    "code-generation",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469449+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-053",
+  "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42483",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045015+00:00",
+  "collected_at": "2026-12-29T16:21:02.045015+00:00",
+  "summary": "该内容围绕面向多用户协作的 Team Agents，关注多个用户与智能体团队之间的协调机制、角色分工和治理规则。其价值在于为复杂协作场景中的任务分配、决策一致性和权限/责任边界提供框架，有助于提升多智能体系统在实际组织环境中的可控性与可落地性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "llm",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469381+00:00"
+}

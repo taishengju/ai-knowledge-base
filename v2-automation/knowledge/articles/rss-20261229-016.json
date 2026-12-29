@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-016",
+  "title": "AfterSWE: What Coding Agents Leave Behind",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41689",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044904+00:00",
+  "collected_at": "2026-12-29T16:21:02.044904+00:00",
+  "summary": "该 arXiv 工作围绕编码代理在软件工程任务完成后留下的代码变更、测试与维护负担等“遗留物”展开分析，可能提出 AfterSWE 作为新的评估视角或基准。其价值在于不只看 SWE 任务是否通过，而是审视代理补丁对代码库质量、可维护性和后续开发成本的影响，为更可靠的 coding agent 评估与部署提供依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "code-generation",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469312+00:00"
+}

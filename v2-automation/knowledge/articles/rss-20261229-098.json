@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261229-098",
+  "title": "AlgoEng: Can LLM Agents Speed Up Published Algorithm Implementations?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43668",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045172+00:00",
+  "collected_at": "2026-12-29T16:21:02.045172+00:00",
+  "summary": "AlgoEng 围绕 LLM Agents 能否加速已发表算法的代码实现展开，重点考察从论文算法描述到可运行、可验证实现的自动化流程。其价值在于为 agent 的代码生成、推理与工具使用能力提供贴近科研复现和算法工程场景的评估，并揭示效率提升与可靠性瓶颈。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "code-generation",
+    "evaluation",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469475+00:00"
+}

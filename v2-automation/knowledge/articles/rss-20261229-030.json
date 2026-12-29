@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-030",
+  "title": "A$^3$-Nav: Hierarchical Active Perception for Training-Free Aerial Object-Goal Navigation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41923",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044947+00:00",
+  "collected_at": "2026-12-29T16:21:02.044947+00:00",
+  "summary": "A^3-Nav 提出一种面向空中 Object-Goal Navigation 的无训练分层主动感知框架，通过层级化决策把目标/区域推理、视角或动作选择与导航规划结合起来，主动获取信息以定位目标物体。其价值在于避免任务特定训练，降低无人机具身导航的训练成本，并提升对未知环境和目标搜索任务的泛化与效率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469339+00:00"
+}

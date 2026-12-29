@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-096",
+  "title": "DRAFTER: Text-Guided Diffusion for Architectural Form Generation with Performance-Driven Refinement via LLM Reparameterization and Evolved Surrogate Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43595",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045165+00:00",
+  "collected_at": "2026-12-29T16:21:02.045165+00:00",
+  "summary": "DRAFTER 提出一种文本引导扩散模型，用于生成建筑形态，并通过性能驱动细化提升方案在结构、环境或设计指标上的可用性。其核心价值在于结合 LLM 重参数化与演化代理模型，将自然语言意图、设计参数空间和性能评估/优化连接起来，降低高成本仿真迭代负担并增强生成结果的可控性。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "vision",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469469+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-025",
+  "title": "Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41867",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044932+00:00",
+  "collected_at": "2026-12-29T16:21:02.044932+00:00",
+  "summary": "该工作围绕 harness learning，将其表述为基于专家反馈持续精炼世界模型的过程，目标是让智能体在复杂任务中形成更准确的环境与约束理解。其价值在于把反馈、评估/执行框架与模型改进联系起来，为构建可迭代、可纠错的 agent 系统提供方法论。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469329+00:00"
+}

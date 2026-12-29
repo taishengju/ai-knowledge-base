@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-033",
+  "title": "CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41954",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044955+00:00",
+  "collected_at": "2026-12-29T16:21:02.044955+00:00",
+  "summary": "CacheWhisper 提出一种面向多 LLM 协作的潜在通信机制，通过共享推理缓存（如 KV cache）的压缩草图/摘要，让模型间传递上下文状态而非完整文本或全量缓存。其价值在于降低跨模型通信带宽、延迟和重复预填充成本，同时为多智能体/多模型协同提供更高效的上下文对齐方式。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "multi-agent",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469344+00:00"
+}

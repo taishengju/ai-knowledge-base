@@ -1,0 +1,15 @@
+{
+  "id": "rss-20261229-079",
+  "title": "A variable-length Gray encoding of unbounded integers with a tuned base for evolutionary algorithms",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42913",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045113+00:00",
+  "collected_at": "2026-12-29T16:21:02.045113+00:00",
+  "summary": "该研究提出一种面向进化算法的可变长度 Gray 编码，用于表示无界整数，并通过调优进制基数平衡编码长度、邻域连续性与变异搜索行为。其价值在于避免固定位宽或预设上界对整数搜索空间的限制，同时利用 Gray 编码降低相邻取值间的汉明距离，旨在提升整数参数优化的可扩展性和局部搜索效率。",
+  "score": 7,
+  "tags": [],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469435+00:00"
+}

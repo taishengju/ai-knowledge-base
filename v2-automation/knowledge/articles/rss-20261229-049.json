@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261229-049",
+  "title": "Agentic AI for Wireless Communications Research: Current State, Domain Challenges, and Future Horizons",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42315",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045004+00:00",
+  "collected_at": "2026-12-29T16:21:02.045004+00:00",
+  "summary": "该内容围绕 Agentic AI 在无线通信研究中的应用，梳理当前研究状态、领域特有挑战与未来发展路线，覆盖 LLM 驱动智能体、工具调用、仿真/优化流程自动化以及评测与部署等议题。其价值在于为 AI 与无线通信交叉研究提供路线图和方法论参考，帮助识别从科研自动化到实际网络系统落地的关键瓶颈。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469374+00:00"
+}

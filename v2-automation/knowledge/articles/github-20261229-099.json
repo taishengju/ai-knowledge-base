@@ -1,0 +1,20 @@
+{
+  "id": "github-20261229-099",
+  "title": "agentscope-ai/agentscope-java",
+  "source": "github",
+  "source_url": "https://github.com/agentscope-ai/agentscope-java",
+  "author": "agentscope-ai",
+  "published_at": "2026-12-29T08:24:36Z",
+  "collected_at": "2026-12-29T16:21:00.786917+00:00",
+  "summary": "该项目是 AgentScope 的 Java 实现/生态，面向构建分布式、生产级、可长时间运行的 AI agents。其价值在于为 Java 技术栈提供智能体编排、分布式运行与生产化部署能力，降低将 LLM 应用从原型推进到可靠生产系统的工程复杂度。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "multi-agent",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469255+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-083",
+  "title": "Adaptive Diversity-Based Allocation for Reasoning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43063",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045126+00:00",
+  "collected_at": "2026-12-29T16:21:02.045126+00:00",
+  "summary": "该论文主题围绕复杂推理中的自适应资源分配，可能通过衡量候选推理路径或答案的多样性来动态分配采样/计算预算，而非采用固定或均匀分配策略。其价值在于提升推理覆盖率与计算效率，减少冗余探索，并为 LLM 测试时计算调度提供可复用的方法；但当前描述为空，具体算法与实验结论仍需结合原文确认。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469443+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-039",
+  "title": "V2X-NeSy: Learning What Not to Transmit in Cooperative 3D Perception",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42001",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044974+00:00",
+  "collected_at": "2026-12-29T16:21:02.044974+00:00",
+  "summary": "V2X-NeSy 面向车联网协同 3D 感知中的通信瓶颈，核心是学习“哪些信息不该传输”，以减少车辆与路侧单元之间的冗余感知数据交换。其价值在于将神经符号式或结构化决策引入带宽约束下的多智能体感知，在保持 3D 检测/感知性能的同时提升通信效率与实际部署可行性。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "multi-agent",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469356+00:00"
+}

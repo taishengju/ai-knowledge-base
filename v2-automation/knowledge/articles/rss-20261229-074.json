@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261229-074",
+  "title": "Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42782",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045098+00:00",
+  "collected_at": "2026-12-29T16:21:02.045098+00:00",
+  "summary": "该工作提出 Cyrene，针对 LLM 智能体在长任务中进行上下文压缩或裁剪时容易丢失策略规则、导致合规失效的问题，将规则从提示上下文中外置，并在执行链路中进行强制校验与约束。其价值在于把策略合规从依赖模型记忆和 prompt 的软约束，转为可审计、可执行的系统级机制，提升长上下文 agent 在部署场景下的安全性与可靠性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "security",
+    "deployment",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469424+00:00"
+}

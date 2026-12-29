@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-069",
+  "title": "Can We Remember What We Have Only Inferred? Language, Memory, and Conversational AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42722",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045082+00:00",
+  "collected_at": "2026-12-29T16:21:02.045082+00:00",
+  "summary": "该内容围绕对话式 AI 中“推断所得信息能否被记住”的问题展开，重点讨论语言、记忆与推理之间的边界，以及模型如何区分直接输入、上下文推断和可复用知识。其价值在于为长期一致性、记忆可靠性和幻觉控制提供概念框架，对设计具备持续记忆与推理能力的 LLM 对话系统有参考意义。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469412+00:00"
+}

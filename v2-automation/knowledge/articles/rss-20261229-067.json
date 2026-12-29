@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-067",
+  "title": "From Treatment Effect Estimation to Actionable Policies: A Framework for Real-World Observational Data",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42624",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045058+00:00",
+  "collected_at": "2026-12-29T16:21:02.045058+00:00",
+  "summary": "该论文提出一个面向真实世界观察数据的框架，将处理效应/因果效应估计进一步转化为可执行决策策略。其价值在于弥合离线因果评估与策略部署之间的鸿沟，帮助在医疗、公共政策或业务干预等场景中基于观察数据制定更可靠的行动方案。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469408+00:00"
+}

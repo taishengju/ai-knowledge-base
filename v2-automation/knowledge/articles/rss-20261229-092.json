@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261229-092",
+  "title": "PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43456",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045154+00:00",
+  "collected_at": "2026-12-29T16:21:02.045154+00:00",
+  "summary": "PCBA-Bench 是一个面向语言模型代理的电路板设计评测基准，关注代理能否在真实工程约束下产出可工作的 PCBA/电路板方案，而非仅生成看似合理的文本或代码。其价值在于把 LLM agent 评估扩展到硬件 EDA 与物理可验证任务，检验工具使用、长程推理、约束满足和迭代验证能力，并揭示当前代理在复杂工程闭环中的局限。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469461+00:00"
+}

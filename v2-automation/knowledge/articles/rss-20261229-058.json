@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261229-058",
+  "title": "Limits of peer review: Persistent misalignment with later scientific attention and methodological gaps",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42500",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045031+00:00",
+  "collected_at": "2026-12-29T16:21:02.045031+00:00",
+  "summary": "该内容围绕同行评审的局限性展开，指出评审判断与论文后续获得的科学关注之间存在持续错配，并关注相关研究方法上的缺口。其价值在于为重新审视科研评价机制、改进论文筛选与质量评估提供分析视角，尤其对 AI/计算机科学领域的元研究和评估实践有参考意义。",
+  "score": 6,
+  "tags": [
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469393+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-010",
+  "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41603",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044884+00:00",
+  "collected_at": "2026-12-29T16:21:02.044884+00:00",
+  "summary": "该内容聚焦在无 GPU 的 CPU/端侧环境中实现语音与语言处理流水线，面向工程实践介绍推理部署、性能优化与资源受限条件下的设计取舍。其价值在于为需要本地化、低延迟或成本敏感部署的开发者提供可落地的 CPU 推理路线，而非提出全新的模型架构或算法突破。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469299+00:00"
+}

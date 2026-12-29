@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-040",
+  "title": "Evidence Exposure and Gap Licensing in Source-Grounded Respondent Simulation: Controlled Trade-offs in Sufficiency, Judgment, and Cost",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42024",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044977+00:00",
+  "collected_at": "2026-12-29T16:21:02.044977+00:00",
+  "summary": "该内容探讨基于来源证据的受访者模拟中，证据暴露程度与“缺口许可”机制如何影响回答充分性、判断质量和成本。其价值在于提供可控的权衡框架，帮助设计 RAG/LLM 模拟系统中何时提供证据、何时允许承认信息不足，并评估不同配置的效果。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469357+00:00"
+}

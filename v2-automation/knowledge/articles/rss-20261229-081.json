@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-081",
+  "title": "Natural Speech Encodes Early Markers of Cognitive Decline: Evidence from Clinical Conversations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42978",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045119+00:00",
+  "collected_at": "2026-12-29T16:21:02.045119+00:00",
+  "summary": "该研究分析临床对话中的自然语音，探索语言与声学特征是否能作为认知衰退的早期数字标记。其价值在于把真实临床交互转化为可量化的筛查信号，为低成本、非侵入式认知健康评估和 AI 辅助诊断提供证据。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469439+00:00"
+}

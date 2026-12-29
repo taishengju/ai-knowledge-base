@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-076",
+  "title": "When Thought Takes Hold: Persistent Reasoning Memory for Long-Horizon LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42852",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045104+00:00",
+  "collected_at": "2026-12-29T16:21:02.045104+00:00",
+  "summary": "该论文面向长时程 LLM 智能体，研究如何将推理过程中的中间结论、计划或思维状态以持久记忆形式保存和调用，使智能体在多阶段任务中保持连贯推理。其核心价值在于缓解上下文遗忘、重复推理和策略漂移，为复杂规划与自主决策提供更稳定的记忆基础。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469429+00:00"
+}

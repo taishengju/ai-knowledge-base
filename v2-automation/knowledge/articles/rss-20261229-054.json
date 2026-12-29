@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-054",
+  "title": "How Much Review Is Left for the Teacher? Checkable Rules for Small Offline Models That Adapt Reading and Math Materials",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42486",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045018+00:00",
+  "collected_at": "2026-12-29T16:21:02.045018+00:00",
+  "summary": "该内容关注使用小型离线模型配合可检查规则，对阅读与数学教材进行自动适配，并估计适配后仍需教师审核的工作量。其价值在于把材料调整过程约束为可验证规则，支持隐私敏感、低资源或离线部署场景，同时帮助教师把复核精力集中在剩余风险内容上。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469383+00:00"
+}

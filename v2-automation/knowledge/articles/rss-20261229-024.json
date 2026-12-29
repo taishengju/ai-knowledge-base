@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-024",
+  "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41847",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044930+00:00",
+  "collected_at": "2026-12-29T16:21:02.044930+00:00",
+  "summary": "该研究围绕基于评分量表（rubric）的强化学习展开，重新审视其奖励设计中对中间过程监督不足的问题，强调为推理或决策步骤提供更细粒度的反馈信号。其价值在于把训练反馈从最终结果评价扩展到过程级约束，有望提升复杂推理任务中的奖励信号质量、训练稳定性与泛化表现。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469327+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-082",
+  "title": "CORNER: Sample-Efficient Assignment of Language Models in Agentic Workflows",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43049",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045123+00:00",
+  "collected_at": "2026-12-29T16:21:02.045123+00:00",
+  "summary": "该工作提出 CORNER，用于在 agentic workflow 中以样本高效方式为不同步骤或角色分配合适的语言模型。核心目标是在有限评估采样下估计模型与任务节点的匹配关系，从而优化整体效果、推理成本或资源使用。其价值在于为多模型驱动的智能体系统提供更低成本的模型选型与部署策略。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469441+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-071",
+  "title": "AAR-WaveMamba: An Efficient and Lightweight Animal Activity Recognition Model Based on Wavelet Packet Decomposition and Mamba",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42757",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045089+00:00",
+  "collected_at": "2026-12-29T16:21:02.045089+00:00",
+  "summary": "该工作提出 AAR-WaveMamba，一种面向动物活动识别的高效轻量模型，将小波包分解用于多尺度时频特征提取，并结合 Mamba 状态空间模型进行序列建模。其价值在于以较低计算开销捕获活动信号中的时序与频域模式，适合资源受限或边缘部署场景下的行为识别。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469415+00:00"
+}

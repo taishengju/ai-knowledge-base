@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-037",
+  "title": "From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41997",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044967+00:00",
+  "collected_at": "2026-12-29T16:21:02.044967+00:00",
+  "summary": "该工作关注真实机器人 Vision-Language-Action（VLA）基准中的统计有效性，指出单纯报告 trial counts 会因试验相关性、任务/场景聚类等因素高估独立证据。通过引入 effective sample sizes 和配套报告标准，帮助研究者更可靠地估计不确定性、比较模型性能并提升评测可复现性，对具身智能/VLA 评测规范化具有实用价值。",
+  "score": 8,
+  "tags": [
+    "evaluation",
+    "vision",
+    "agent",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469352+00:00"
+}

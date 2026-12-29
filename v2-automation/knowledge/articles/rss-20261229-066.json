@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-066",
+  "title": "AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42621",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045054+00:00",
+  "collected_at": "2026-12-29T16:21:02.045054+00:00",
+  "summary": "AgentMe 提出一个支持 owner-in-the-loop 的 agent-to-agent 匹配与协商平台，让智能体在所有者可监督、可介入的约束下发现合作对象并达成协作或交易安排。其价值在于把多智能体协作从单纯自动执行扩展到可控协商与治理，为构建可信、可审计的代理生态提供系统框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469406+00:00"
+}

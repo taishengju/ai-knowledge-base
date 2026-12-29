@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-050",
+  "title": "A Lyapunov-Based World Model Approach for Tracking-Aware Sensing-Assisted Vehicular Communication Under Random Traffic",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42367",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045007+00:00",
+  "collected_at": "2026-12-29T16:21:02.045007+00:00",
+  "summary": "该研究提出一种结合李雅普诺夫方法与世界模型的框架，用于随机交通条件下跟踪感知的感知辅助车联网通信，重点处理动态车辆环境中感知、跟踪与通信资源的耦合决策问题。其价值在于为不稳定交通状态和通信/感知协同控制提供稳定性约束下的建模与优化思路，有望提升复杂车联网场景中的可靠性与适应性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469376+00:00"
+}

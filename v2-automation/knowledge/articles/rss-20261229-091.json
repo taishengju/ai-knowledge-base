@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-091",
+  "title": "MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43443",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045152+00:00",
+  "collected_at": "2026-12-29T16:21:02.045152+00:00",
+  "summary": "该内容围绕 MolDiscoveryBench，关注 AI agents 能否基于真实实验数据做出药物发现决策，核心是评测智能体在科学发现场景中的证据理解、推理和决策能力。其价值在于为药物研发中的 agent 能力提供贴近真实实验流程的基准，帮助检验从数据到候选决策的可靠性与可复现性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469459+00:00"
+}

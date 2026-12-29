@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-047",
+  "title": "Lookup Is Not All You Need",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42224",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044998+00:00",
+  "collected_at": "2026-12-29T16:21:02.044998+00:00",
+  "summary": "该论文以“Lookup Is Not All You Need”为题，指向对仅依赖检索、查表或知识库查找来增强 AI 系统这一范式的反思，强调复杂任务仍需要推理、组合泛化与上下文理解等能力。其技术价值在于帮助研究者和工程实践者认识 RAG/查找式增强的能力边界，并为评估和设计更可靠的 LLM 推理与知识利用流程提供参考。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469370+00:00"
+}

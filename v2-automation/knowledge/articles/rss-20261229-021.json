@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-021",
+  "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41775",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044920+00:00",
+  "collected_at": "2026-12-29T16:21:02.044920+00:00",
+  "summary": "GeoExperts 提出以区域感知的 LoRA 专家扩展全球地理编码，将不同国家/地区的地址格式、语言与地名知识分配给轻量专家模块，以降低全量微调成本并提升本地化适配能力。其价值在于用参数高效微调和专家化机制应对全球地理编码的长尾区域差异，为大规模部署更准确、可扩展的地址到坐标映射提供方案。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469321+00:00"
+}

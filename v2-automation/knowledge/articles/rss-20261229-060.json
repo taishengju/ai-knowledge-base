@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-060",
+  "title": "Learning to Accelerate the Weighted Sum Method for Multi-Objective Combinatorial Optimization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42538",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045037+00:00",
+  "collected_at": "2026-12-29T16:21:02.045037+00:00",
+  "summary": "该研究关注用学习方法加速多目标组合优化中的加权和方法，通过降低不同权重下单目标组合优化问题的求解成本来更快逼近 Pareto 前沿。其价值在于将学习式启发或预测能力与传统优化求解结合，提升多目标决策场景的计算效率和可扩展性。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469396+00:00"
+}

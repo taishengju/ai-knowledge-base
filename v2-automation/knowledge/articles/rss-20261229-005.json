@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-005",
+  "title": "Penelope Chess: Two Paths to Victory",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41516",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044864+00:00",
+  "collected_at": "2026-12-29T16:21:02.044864+00:00",
+  "summary": "从标题与 arXiv cs.AI 来源看，该内容围绕 Penelope Chess 这一棋类/博弈任务中的“两条胜利路径”展开，重点可能在策略搜索、规则约束下的规划与胜负路径发现。其价值在于提供一个结果可验证的推理与决策场景，用于比较 AI 方法在多步推演、路径选择和评估上的能力；但描述信息为空，具体算法与实验贡献需以原文为准。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469286+00:00"
+}

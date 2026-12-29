@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-056",
+  "title": "Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42494",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045025+00:00",
+  "collected_at": "2026-12-29T16:21:02.045025+00:00",
+  "summary": "该工作提出一种曲率感知的联邦边缘微调框架，利用 Fisher 信息估计参数重要性与损失景观曲率，并据此自适应选择稀疏更新，面向无线具身智能体的带宽、算力和数据异构约束。其核心价值在于减少边缘设备与联邦聚合之间的通信/计算开销，同时尽量保留对任务适应最关键的参数变化，提升分布式具身模型微调的效率和可部署性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "fine-tuning",
+    "deployment",
+    "multi-agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469389+00:00"
+}

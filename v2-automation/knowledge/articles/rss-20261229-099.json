@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261229-099",
+  "title": "SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43735",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045174+00:00",
+  "collected_at": "2026-12-29T16:21:02.045174+00:00",
+  "summary": "该论文围绕 SHED 方法，尝试将大语言模型中的参数化知识与智能体能力（如规划、推理、工具调用和行动决策）解耦，以区分模型“知道什么”和“能做什么”。其价值在于为评估、训练或迁移 agentic capabilities 提供更清晰的框架，减少知识记忆能力对智能体能力判断的混淆，并指导更模块化、可控的 LLM Agent 设计。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469477+00:00"
+}

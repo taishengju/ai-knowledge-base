@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-085",
+  "title": "VMathCube: A Structured Benchmark of Vietnamese Mathematics across Curricular and Cognitive Dimensions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43147",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045132+00:00",
+  "collected_at": "2026-12-29T16:21:02.045132+00:00",
+  "summary": "VMathCube 是一个面向越南数学的结构化基准，按课程维度和认知维度组织评测，旨在细粒度衡量模型在越南数学教育语境下的数学解题与推理能力。其价值在于将评测从整体正确率扩展到知识点、课程阶段和认知层级的诊断，便于比较模型能力短板并支持非英语教育场景下的 LLM 评估。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469447+00:00"
+}

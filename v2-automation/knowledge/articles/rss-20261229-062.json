@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-062",
+  "title": "The Grand Challenge of NeuroAI: Human Understanding of the Brain, the Mind, and Thinking Machines",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42547",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045043+00:00",
+  "collected_at": "2026-12-29T16:21:02.045043+00:00",
+  "summary": "该内容围绕 NeuroAI 的“大挑战”展开，探讨如何借助人类对大脑、心智与认知机制的理解来启发和评价“会思考的机器”，并推动神经科学、认知科学与 AI 的交叉融合。其价值在于提出跨学科研究议程，为构建具备更强推理、泛化和类人理解能力的智能系统提供理论方向。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469400+00:00"
+}

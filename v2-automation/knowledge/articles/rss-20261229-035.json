@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261229-035",
+  "title": "DyCoPart: Dynamic Body-Part Coordination for Text-to-Motion Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41969",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044961+00:00",
+  "collected_at": "2026-12-29T16:21:02.044961+00:00",
+  "summary": "DyCoPart 面向文本到人体动作生成，核心是动态建模不同身体部位之间的协同关系，使局部肢体运动与整体动作语义在时序上更一致。其价值在于提升复杂文本指令下动作的自然性、连贯性和文本对齐，减少局部动作冲突或不协调。",
+  "score": 7,
+  "tags": [
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469347+00:00"
+}

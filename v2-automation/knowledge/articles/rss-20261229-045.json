@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-045",
+  "title": "FieldForge-2: Conditional Crystal Flows Are Multi-Task Materials Designers",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42133",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044992+00:00",
+  "collected_at": "2026-12-29T16:21:02.044992+00:00",
+  "summary": "从标题看，FieldForge-2 提出以条件晶体流（Conditional Crystal Flows）为核心的生成式材料设计框架，将晶体结构生成、条件约束与多任务材料设计统一到同一模型中。其价值在于用可控生成方式支持多个材料发现/优化任务，为 AI for Materials 提供比单任务模型更通用的自动化设计路线。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469366+00:00"
+}

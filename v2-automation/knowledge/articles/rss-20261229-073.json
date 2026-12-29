@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-073",
+  "title": "Explainable AI 2016 to 2026 a tutorial and research outlook",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42763",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045095+00:00",
+  "collected_at": "2026-12-29T16:21:02.045095+00:00",
+  "summary": "该内容围绕 2016 至 2026 年可解释 AI 的发展，以教程和研究展望的形式梳理 XAI 的技术脉络、方法演进与未来研究方向。其价值在于为研究者和实践者提供十年视角的技术地图，帮助理解可解释性、模型评估与可信推理之间的关系，并定位后续研究问题。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469418+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-029",
+  "title": "Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41922",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.044944+00:00",
+  "collected_at": "2026-12-29T16:21:02.044944+00:00",
+  "summary": "该论文提出一种面向新型晶体材料发现的多属性优化框架，结合流驱动生成/优化方法与偏好条件化超网络，以按不同目标偏好调控材料属性之间的权衡。其核心价值在于提升逆向材料设计的可控性和效率，使模型能够针对稳定性、性能等多重属性约束生成更有潜力的候选晶体结构。",
+  "score": 8,
+  "tags": [
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469337+00:00"
+}

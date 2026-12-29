@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-088",
+  "title": "AgentOS Governance: Approval, Scope, and Kill-Switch Architecture for Autonomous AI Agents in Regulated Finance",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43320",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045143+00:00",
+  "collected_at": "2026-12-29T16:21:02.045143+00:00",
+  "summary": "该内容围绕受监管金融场景中的 AgentOS 治理架构，重点讨论自主 AI 代理的审批流、权限/作用域约束以及 kill-switch 熔断机制。其价值在于将 agent 的可执行能力纳入可授权、可审计、可紧急中止的生产级控制框架，降低合规、安全和操作风险，并提升高风险行业中的部署可行性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469453+00:00"
+}

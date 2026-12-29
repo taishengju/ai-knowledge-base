@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-094",
+  "title": "The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.43528",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045160+00:00",
+  "collected_at": "2026-12-29T16:21:02.045160+00:00",
+  "summary": "该研究关注语言模型作为人形机器人动作规划器时，是否能根据不同国家和文化场景调整礼仪行为，并围绕这种文化礼仪适配性进行测量与评估。其价值在于检验 LLM/agent 规划器是否倾向于在不同文化中生成相同动作，为具身智能和机器人在真实社会场景中的文化对齐、安全部署与评测提供依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469465+00:00"
+}

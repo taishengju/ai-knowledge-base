@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-055",
+  "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.42491",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:21:02.045022+00:00",
+  "collected_at": "2026-12-29T16:21:02.045022+00:00",
+  "summary": "MiniDots 介绍了一个面向主动式、个性化 Agent 的极简 harness，旨在用尽量少的框架开销组织代理运行、上下文/状态管理与主动触发流程。该工作为评估和迭代 LLM 驱动的长期个人助理类智能体提供轻量实验基座，价值在于降低系统复杂度并提升可复现性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T17:53:36.469387+00:00"
+}
