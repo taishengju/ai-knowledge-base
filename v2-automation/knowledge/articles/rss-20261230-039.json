@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-039",
+  "title": "Neural-to-Symbolic Web Content Extraction at Billion Scale",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46084",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332782+00:00",
+  "collected_at": "2026-12-30T16:29:19.332782+00:00",
+  "summary": "该研究围绕十亿级网页内容抽取，探索将神经模型学到的抽取能力转化为符号化规则或程序，以兼顾神经方法的泛化能力与符号方法的可解释、可执行和低成本。其核心价值在于为大规模网页解析、数据清洗以及 RAG/知识语料构建提供更可扩展、可维护的工程化路径。",
+  "score": 8,
+  "tags": [
+    "deployment",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344259+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261230-028",
+  "title": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45942",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332733+00:00",
+  "collected_at": "2026-12-30T16:29:19.332733+00:00",
+  "summary": "该研究关注 LLM 护栏在决策链后段反而推翻正确判断的问题，重点诊断 late-layer errors 在后层决策或后处理阶段如何产生，并探索相应修复方法。其价值在于把安全护栏从单纯规则/拒答机制转化为可评估、可调试的可靠性组件，有助于降低误拒与误判，并改进模型评估、部署和安全治理。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "evaluation",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344226+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-030",
+  "title": "BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45996",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332742+00:00",
+  "collected_at": "2026-12-30T16:29:19.332742+00:00",
+  "summary": "该工作聚焦 BenchAudit，对应用生成类基准中的构念效度与 oracle 可靠性进行系统审计，检查基准是否真正测量了应用生成能力，以及自动判定器、测试套件或评分标准是否稳定可信。其价值在于揭示基准分数可能被任务设计、测试覆盖或判定器误判扭曲，为 LLM、代码生成与应用生成评测提供更可靠的方法论依据。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "code-generation",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344232+00:00"
+}

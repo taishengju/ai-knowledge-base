@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-058",
+  "title": "When Mismatches Overlap: Concurrent Verification for Speculative Decoding",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46503",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332866+00:00",
+  "collected_at": "2026-12-30T16:29:19.332866+00:00",
+  "summary": "这篇 arXiv 论文关注推测解码中 draft 模型与 target 模型出现 token 不匹配时的重叠问题，围绕并发验证机制来同时处理多个验证路径或 mismatch 事件。其核心价值在于减少串行验证和回滚带来的等待与算力浪费，提升 LLM 推理吞吐和部署效率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344313+00:00"
+}

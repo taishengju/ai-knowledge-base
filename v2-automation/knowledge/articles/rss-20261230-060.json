@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-060",
+  "title": "DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46573",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332875+00:00",
+  "collected_at": "2026-12-30T16:29:19.332875+00:00",
+  "summary": "DrugArc 提出面向药物研发场景的 AI Agent 评测框架，覆盖从科学问题调查、证据整合到药物开发决策的端到端任务链。其价值在于以更接近真实科研与高风险决策流程的方式衡量 agent 的推理、工具使用和决策可靠性，弥补单步问答或文本生成评测的不足。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344318+00:00"
+}

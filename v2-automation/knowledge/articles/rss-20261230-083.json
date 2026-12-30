@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-083",
+  "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45398",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332990+00:00",
+  "collected_at": "2026-12-30T16:29:19.332990+00:00",
+  "summary": "该 arXiv 研究关注自我改进系统中的“热启动”与发现能力，探讨更强的初始发现或探索是否以及如何转化为后续迭代性能提升。其核心价值在于厘清 discovery 与 self-improvement 之间的条件关系，为设计更有效的智能体或 LLM 迭代改进与评估流程提供依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344385+00:00"
+}

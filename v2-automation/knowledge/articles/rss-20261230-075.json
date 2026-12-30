@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-075",
+  "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46915",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332942+00:00",
+  "collected_at": "2026-12-30T16:29:19.332942+00:00",
+  "summary": "该内容关注推理模型在具备长链思考能力后，仍然会受到输入规模带来的计算、延迟和上下文处理成本影响，输入长度也可能改变推理质量与效率。其价值在于提醒长上下文应用、上下文裁剪和部署成本优化不能只依赖模型“多想”，还需要评估输入规模与推理收益之间的权衡。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344362+00:00"
+}

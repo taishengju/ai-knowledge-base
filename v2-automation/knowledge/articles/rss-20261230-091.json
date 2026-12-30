@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-091",
+  "title": "Can Large Language Models Directly Construct Neural Robot Policies?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45610",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333026+00:00",
+  "collected_at": "2026-12-30T16:29:19.333026+00:00",
+  "summary": "该研究围绕大型语言模型能否直接构造用于机器人控制的神经策略展开，重点评估 LLM 将任务意图转化为可执行控制策略的能力、边界与失败模式。其价值在于为语言模型、具身智能和策略学习的结合提供实证视角，帮助判断直接策略生成相对传统强化学习或模仿学习路线的潜力与局限。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344408+00:00"
+}

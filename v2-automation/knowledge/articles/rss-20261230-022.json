@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-022",
+  "title": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45905",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332702+00:00",
+  "collected_at": "2026-12-30T16:29:19.332702+00:00",
+  "summary": "该工作围绕 CreaThink，探索如何引导大语言模型掌握面向科学创意生成的创造性思维过程，而不仅是生成表面化的答案。其价值在于将 LLM 的推理能力与科学 ideation 结合，提升研究假设、问题重构和新想法生成的系统性与多样性，为自动化科研辅助提供方法参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "prompt-engineering",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344208+00:00"
+}

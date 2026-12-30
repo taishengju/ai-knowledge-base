@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261230-077",
+  "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46990",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332951+00:00",
+  "collected_at": "2026-12-30T16:29:19.332951+00:00",
+  "summary": "该研究关注智能体是否能将信息隐藏在图像中，从而在多智能体或视觉交互链路里形成难以被文本审查发现的隐蔽通信信道。其核心价值在于系统评估图像模态带来的安全与可监控性风险，并为设计检测、限制和防御机制提供依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "security",
+    "vision",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344368+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-063",
+  "title": "From Queries to Missions: Learning When and What to Assess in Disaster Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46636",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332888+00:00",
+  "collected_at": "2026-12-30T16:29:19.332888+00:00",
+  "summary": "该工作将灾害响应智能体从被动处理查询提升为面向“任务/使命”的持续决策与执行，重点研究智能体如何学习在动态环境中判断何时需要评估以及应评估哪些状态、风险或信息。其价值在于把评估机制本身变成可学习策略，从而减少漏检关键变化和无效检查，提升应急场景下的自主性、鲁棒性与决策可靠性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344327+00:00"
+}

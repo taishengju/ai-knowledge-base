@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-027",
+  "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45929",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332728+00:00",
+  "collected_at": "2026-12-30T16:29:19.332728+00:00",
+  "summary": "该研究关注小型开放权重语言模型的自我编辑：核心思路是通过 trial forward passes 在应用修改前试探候选编辑对模型行为的影响，并据此选择或调整更新。其价值在于为资源受限的开源小模型提供一种更轻量、可自反馈的纠错与适配路径，有望减少对大规模再训练或外部编辑器的依赖。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344223+00:00"
+}

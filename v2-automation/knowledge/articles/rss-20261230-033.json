@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-033",
+  "title": "Physically Aware Post-Training for Diffusion-Based Protein Dynamics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46024",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332755+00:00",
+  "collected_at": "2026-12-30T16:29:19.332755+00:00",
+  "summary": "该工作围绕基于扩散模型的蛋白质动力学建模，研究物理感知的后训练方法，将物理约束或物理一致性信号引入生成模型微调阶段，以改善构象轨迹的合理性。其价值在于缓解纯数据驱动扩散模型可能产生的不合理构象或不稳定动态，提高蛋白构象变化模拟的可信度，对结构生物学、分子模拟和药物发现相关应用具有参考意义。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344241+00:00"
+}

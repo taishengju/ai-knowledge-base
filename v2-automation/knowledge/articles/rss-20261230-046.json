@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-046",
+  "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46243",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332814+00:00",
+  "collected_at": "2026-12-30T16:29:19.332814+00:00",
+  "summary": "AlterVLA 提出一种面向自动驾驶的视觉-语言-动作模型，核心是通过潜在时序变化预测来建模驾驶场景中的动态演化与未来状态变化。该方法将多模态感知、语言语义理解与动作生成结合起来，旨在提升驾驶决策对时序变化的敏感性和规划鲁棒性。其价值在于为 VLA 模型在自动驾驶等具身决策任务中的应用提供新的时序建模思路。",
+  "score": 8,
+  "tags": [
+    "vision",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344280+00:00"
+}

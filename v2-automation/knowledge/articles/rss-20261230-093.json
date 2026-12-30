@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-093",
+  "title": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45628",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333035+00:00",
+  "collected_at": "2026-12-30T16:29:19.333035+00:00",
+  "summary": "该研究通过预注册实验系统测试语言模型作为“新颖性评审”时的可靠性，重点考察论文或想法的呈现方式是否会扭曲判断，并区分真正新颖与表面晦涩。结果显示展示形式会显著影响 LLM 评审，而晦涩表达并不等于新颖，这对自动化论文评审、LLM-as-a-judge 和科研辅助评估中的偏差控制具有重要参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344414+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261230-094",
+  "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45632",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333040+00:00",
+  "collected_at": "2026-12-30T16:29:19.333040+00:00",
+  "summary": "GhostRepo 提出面向编码代理会话的基准，评估模型或系统能否从代理交互轨迹、工具调用和编辑记录中重建目标代码仓库。该工作把仓库状态恢复、上下文压缩/记忆与代理可追溯性转化为可量化任务，有助于比较不同 coding agents 的会话信息保留和代码生成能力，并可能揭示会话日志带来的隐私/安全风险。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "code-generation",
+    "tool-use",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344417+00:00"
+}

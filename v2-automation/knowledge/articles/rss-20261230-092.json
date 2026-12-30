@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261230-092",
+  "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45616",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333031+00:00",
+  "collected_at": "2026-12-30T16:29:19.333031+00:00",
+  "summary": "该内容讨论离线评估在选择 in-context agent 时可能失效的问题：离线指标或静态基准未必能反映真实交互环境中的行为，因而可能系统性挑错智能体。其价值在于提醒研究者和工程团队重新审视 LLM agent 的评估与部署流程，关注在线/交互式验证、分布偏移和上下文设计对最终表现的影响。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "prompt-engineering",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344411+00:00"
+}

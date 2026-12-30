@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-008",
+  "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45601",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332638+00:00",
+  "collected_at": "2026-12-30T16:29:19.332638+00:00",
+  "summary": "该工作围绕有限异构资源上的多租户 MoE 部署，刻画能效导向的部署决策空间，分析部署配置、资源分配与租户负载对能耗和推理性能权衡的影响。其价值在于为大规模 LLM/MoE 服务在能耗、成本和服务质量之间做系统选型与优化提供实证依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344154+00:00"
+}

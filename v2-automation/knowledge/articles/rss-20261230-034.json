@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261230-034",
+  "title": "vNeuro: Foundation for EEG Vision Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46051",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332760+00:00",
+  "collected_at": "2026-12-30T16:29:19.332760+00:00",
+  "summary": "vNeuro 面向 EEG 与视觉建模的交叉方向，旨在为从脑电信号学习或解码视觉表征建立基础模型或基础框架。其核心价值在于把神经信号与视觉表征学习连接起来，为脑机接口、视觉解码和多模态 AI 研究提供可复用的技术底座。",
+  "score": 7,
+  "tags": [
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344244+00:00"
+}

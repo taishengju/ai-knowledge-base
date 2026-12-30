@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-029",
+  "title": "Agentic Control of Post-Drift Evolutionary Adaptation for Streaming Data-Driven Optimization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45967",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332737+00:00",
+  "collected_at": "2026-12-30T16:29:19.332737+00:00",
+  "summary": "该论文关注流式数据驱动优化中的漂移后适应问题，研究用智能体式控制来调节进化适应过程，使优化策略在数据分布或目标变化后能够更快恢复并继续搜索。其价值在于将动态环境下的在线自适应与 agentic 决策结合，提升优化系统在概念漂移后的鲁棒性和持续适应能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344229+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-043",
+  "title": "BFPS: A Bidirectional Folded Prefix Scan Context Parallelism for Linear Attention",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46190",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332800+00:00",
+  "collected_at": "2026-12-30T16:29:19.332800+00:00",
+  "summary": "该论文提出 BFPS（Bidirectional Folded Prefix Scan）上下文并行方法，面向线性注意力中的前缀状态与扫描计算，通过双向折叠式前缀扫描组织序列分片间的并行计算与状态传递。其核心价值在于提升长上下文线性注意力模型的并行扩展性，旨在减少跨设备依赖和通信瓶颈，提高训练或推理时的硬件利用率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344271+00:00"
+}

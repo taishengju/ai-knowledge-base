@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-038",
+  "title": "LLMs' Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46075",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332777+00:00",
+  "collected_at": "2026-12-30T16:29:19.332777+00:00",
+  "summary": "该研究考察大语言模型在科学误解判断任务中产生的中间思考 token 是否能预测人类完成判断时的认知努力。结果显示这些推理痕迹只是弱预测因子，说明模型显式推理过程与人类认知负荷或任务难度并不充分对齐。其价值在于为 LLM 推理可解释性、认知建模和评测设计提供负结果证据，提醒不要简单用 thinking tokens 作为人类认知过程的代理。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344255+00:00"
+}

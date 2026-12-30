@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261230-055",
+  "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46468",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332853+00:00",
+  "collected_at": "2026-12-30T16:29:19.332853+00:00",
+  "summary": "该内容围绕 Agentic IoT 的基准测试，聚焦小模型与大模型协作在端到端任务链路中的评测方法。其技术价值在于将智能体决策、模型分工和 IoT 部署约束放到统一评估框架中，为比较协作策略的准确性、效率与可落地性提供依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "llm",
+    "deployment",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344305+00:00"
+}

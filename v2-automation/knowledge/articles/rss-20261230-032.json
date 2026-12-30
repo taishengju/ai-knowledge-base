@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261230-032",
+  "title": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46021",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332751+00:00",
+  "collected_at": "2026-12-30T16:29:19.332751+00:00",
+  "summary": "PATH 提出面向音频/口语问答的智能体式 RAG 方法，用策略学习决定何时以及如何调用检索或外部工具，并使工具使用受音频证据约束。其 hop-aware 设计显式考虑多跳检索与推理需求，价值在于把音频落地、动态工具调用和多跳证据整合统一到可学习的问答决策框架中，旨在提升复杂 spoken QA 的准确性与效率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "tool-use",
+    "audio",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344238+00:00"
+}

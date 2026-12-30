@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261230-035",
+  "title": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46053",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332764+00:00",
+  "collected_at": "2026-12-30T16:29:19.332764+00:00",
+  "summary": "该论文提出 Cadence 框架，用“双节奏”结构组织语言模型智能体的递归自我改进：较快节奏完成任务与反馈收集，较慢节奏进行有界评估和更新。核心价值是把自我修改限制在可控边界内，降低无界递归带来的失控、退化或资源膨胀风险，并为持续提升 agent 能力提供可分析、可约束的设计范式。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "evaluation",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344247+00:00"
+}

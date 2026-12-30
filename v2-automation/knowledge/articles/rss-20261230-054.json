@@ -1,0 +1,15 @@
+{
+  "id": "rss-20261230-054",
+  "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46453",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332849+00:00",
+  "collected_at": "2026-12-30T16:29:19.332849+00:00",
+  "summary": "该内容聚焦于障碍物形状优化，核心是使用可微分 Voronoi 网格生成器把几何离散/网格生成过程纳入梯度可回传的优化框架。其价值在于让依赖网格离散的仿真或设计目标能够对障碍物形状进行端到端优化，降低传统无梯度或黑箱搜索成本，适用于计算设计、物理仿真与几何优化场景。",
+  "score": 7,
+  "tags": [],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344302+00:00"
+}

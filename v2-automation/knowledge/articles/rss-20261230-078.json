@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-078",
+  "title": "Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46991",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332967+00:00",
+  "collected_at": "2026-12-30T16:29:19.332967+00:00",
+  "summary": "该研究提出一种面向神经退行性疾病药物推荐的知识引导逐步优化方法，将领域医学知识约束融入分步决策与优化流程，以提升推荐结果的准确性、可解释性和临床一致性。其价值在于缓解复杂用药场景中数据稀疏、知识依赖强和黑箱推荐风险，为知识增强的临床决策支持提供可复用思路。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344371+00:00"
+}

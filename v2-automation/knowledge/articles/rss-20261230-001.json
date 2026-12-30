@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-001",
+  "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45468",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332558+00:00",
+  "collected_at": "2026-12-30T16:29:19.332558+00:00",
+  "summary": "该研究提出不预先固定偏好诱导或多准则决策方法，而是用先验数据拟合网络（PFN）从观测偏好中摊销推断合适的方法类别及其参数。其核心贡献是把模型选择与参数估计统一成数据驱动的推断问题，避免依赖人工指定的单一决策规则。该思路有望提升偏好建模的灵活性和样本效率，对决策支持、推荐和智能体偏好对齐有价值。",
+  "score": 8,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344131+00:00"
+}

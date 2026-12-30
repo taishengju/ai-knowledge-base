@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-053",
+  "title": "Continual Self-Improvement for Personal Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46397",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332844+00:00",
+  "collected_at": "2026-12-30T16:29:19.332844+00:00",
+  "summary": "该内容围绕个人智能体的持续自我改进，关注如何让 agent 在长期交互、反馈和任务经验中不断调整策略、记忆与行为，而非依赖一次性训练或静态配置。其核心价值在于提升个性化适配、长期任务表现和自主演化能力，为构建更可靠的个人助理/代理系统提供研究方向。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344299+00:00"
+}

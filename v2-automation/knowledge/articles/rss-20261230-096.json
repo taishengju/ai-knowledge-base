@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-096",
+  "title": "More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45653",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333049+00:00",
+  "collected_at": "2026-12-30T16:29:19.333049+00:00",
+  "summary": "该研究指出，在 IoT 设备识别中，网络数据包本身存在歧义或特征重叠，导致不同设备在某些包级观测下不可区分，单纯增加训练数据或采集规模无法突破这一识别上限。其价值在于为基于机器学习或流量指纹的设备识别建立边界，提醒安全监测与资产识别系统需要引入更丰富上下文或更合理的不确定性建模，而不是盲目堆数据。",
+  "score": 7,
+  "tags": [
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344423+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261230-023",
+  "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45906",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332707+00:00",
+  "collected_at": "2026-12-30T16:29:19.332707+00:00",
+  "summary": "HistBound 面向持久化 LLM Agent，围绕‘授权历史范围’提供检查与强制执行机制，确保代理在长期运行中对历史记忆、上下文和工具调用记录的使用不超出当前授权边界。其价值在于把跨会话状态与访问控制结合起来，降低历史状态继承导致的数据泄漏、权限提升和越权工具调用风险。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "security",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344211+00:00"
+}

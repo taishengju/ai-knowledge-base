@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-097",
+  "title": "For Whom the Skill Tolls: Disability and the Unaided Baseline in Artificial Intelligence Deskilling Research",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45664",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333053+00:00",
+  "collected_at": "2026-12-30T16:29:19.333053+00:00",
+  "summary": "该研究批判 AI 去技能化（deskilling）研究中常用的无辅助基线，指出将未使用 AI 的人类表现作为中立参照，可能忽视残障者、辅助技术与技能形成之间的复杂关系。其价值在于把残障研究视角引入 AI 评估与人机协作实验设计，提醒研究者重新审视基线设定、工具依赖、技能损失和公平性定义。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344425+00:00"
+}

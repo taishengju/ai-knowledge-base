@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-042",
+  "title": "From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46180",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332796+00:00",
+  "collected_at": "2026-12-30T16:29:19.332796+00:00",
+  "summary": "该研究将循环 Transformer 中的权重共享进一步推进到电路复用，通过反复调用同一内部计算电路来实现隐式的多步串行计算。其价值在于无需显式思维链或大量额外参数即可提升模型的推理深度与参数效率，为 LLM 架构设计和内部推理机制研究提供了新方向。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344268+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-056",
+  "title": "When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46477",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332857+00:00",
+  "collected_at": "2026-12-30T16:29:19.332857+00:00",
+  "summary": "该工作围绕视觉-语言-动作模型中的门控机制无法有效约束记忆/历史信息注入的问题，提出以归一化方向进行有界记忆注入的方法，以控制注入强度和方向。其价值在于揭示 VLA 在上下文融合与动作决策中的脆弱性，并为提升模型稳定性、鲁棒性与安全性提供可分析、可约束的干预手段。",
+  "score": 8,
+  "tags": [
+    "vision",
+    "agent",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344308+00:00"
+}

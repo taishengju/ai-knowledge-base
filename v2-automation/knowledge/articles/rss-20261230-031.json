@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-031",
+  "title": "Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45999",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332746+00:00",
+  "collected_at": "2026-12-30T16:29:19.332746+00:00",
+  "summary": "该研究聚焦 LLM 自回归推理中 KV Cache 的显存与带宽瓶颈，提出在 2-bit 量化场景下为不同模型以及 Key、Value 分别选择适配的码本。其核心价值是提供更细粒度的模型特定低比特压缩策略，以降低缓存开销并尽量保持生成质量。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344235+00:00"
+}

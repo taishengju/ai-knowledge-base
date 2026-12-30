@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-081",
+  "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47147",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332981+00:00",
+  "collected_at": "2026-12-30T16:29:19.332981+00:00",
+  "summary": "从标题看，该工作围绕物理一致的视频生成，探索以“像素编程”对生成过程施加细粒度、结构化的像素级控制，以减少运动、交互和场景变化中的物理不一致。其价值在于将可控视频生成与物理世界建模连接起来，为更可靠的视觉生成、世界模型或具身场景模拟提供方向。",
+  "score": 8,
+  "tags": [
+    "vision",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344379+00:00"
+}

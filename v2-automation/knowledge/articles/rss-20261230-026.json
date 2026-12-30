@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-026",
+  "title": "Evaluating Fluency and Knowledge Transfer in LLM Weight Editing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45923",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332724+00:00",
+  "collected_at": "2026-12-30T16:29:19.332724+00:00",
+  "summary": "该工作围绕大语言模型权重编辑方法，评估局部参数修改后模型生成是否保持流畅，以及新注入或更新的知识能否迁移到不同问题形式与语境中。其价值在于把模型编辑的评价从单纯的事实命中率扩展到语言质量与知识泛化，帮助识别编辑带来的退化、过拟合或迁移失败，对可靠的事实修正和持续更新具有参考意义。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344220+00:00"
+}

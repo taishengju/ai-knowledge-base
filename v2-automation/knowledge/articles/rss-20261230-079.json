@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-079",
+  "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47006",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332972+00:00",
+  "collected_at": "2026-12-30T16:29:19.332972+00:00",
+  "summary": "该研究关注演化式智能体记忆中的风险传播问题，核心是量化风险在记忆持续演化与复用过程中的残留和扩散。其价值在于为长期运行 Agent 的记忆安全、鲁棒性评估和风险监控提供可测量的评测视角，弥补仅看单次输出或任务成功率的不足。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344373+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-050",
+  "title": "Towards Green JPEG AI Decoding via Dual-Stage Mixed-Norm Clipping",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46319",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332831+00:00",
+  "collected_at": "2026-12-30T16:29:19.332831+00:00",
+  "summary": "该工作面向 JPEG AI 神经图像压缩的解码端能效优化，提出双阶段混合范数裁剪方法，旨在约束解码过程中的数值范围以降低计算与能耗，同时尽量保持图像重建质量。其价值在于为学习型图像编解码器的绿色部署提供轻量化策略，适合边缘设备和高并发图像解码场景。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344291+00:00"
+}

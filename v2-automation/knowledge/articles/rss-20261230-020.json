@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-020",
+  "title": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45890",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332692+00:00",
+  "collected_at": "2026-12-30T16:29:19.332692+00:00",
+  "summary": "SQUID 提出一种融合分子结构信息与量子场/量子化学先验的逆向分子设计框架，面向给定目标性质生成或优化候选分子。其核心价值在于将物理场约束引入 AI 分子设计过程，有望提升生成结果的可控性、物理一致性以及在药物发现和材料设计中的实用性。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344202+00:00"
+}

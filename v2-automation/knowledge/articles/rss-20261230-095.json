@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-095",
+  "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45641",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333044+00:00",
+  "collected_at": "2026-12-30T16:29:19.333044+00:00",
+  "summary": "该内容关注 AI agent 回归测试中的单次运行误判问题：由于 agent 执行链路和外部环境具有非确定性，一次运行通过或失败往往不能可靠判断某项改动是否破坏了系统。其价值在于量化 single-run testing 的错误率，并强调采用多次运行和统计化评估协议来降低误报/漏报，提升 agent 迭代与发布决策的可靠性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344420+00:00"
+}

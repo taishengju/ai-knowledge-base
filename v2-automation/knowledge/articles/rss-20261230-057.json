@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-057",
+  "title": "CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46493",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332862+00:00",
+  "collected_at": "2026-12-30T16:29:19.332862+00:00",
+  "summary": "CASS 面向循环语言模型中的自推测解码，提出关键路径感知的调度方法，识别解码过程中决定端到端延迟的依赖链并优化推测生成与验证相关计算的执行顺序。其价值在于减少关键路径等待和并行开销，提升推理吞吐或降低生成延迟，为循环结构 LLM 的高效部署提供系统级优化思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344310+00:00"
+}

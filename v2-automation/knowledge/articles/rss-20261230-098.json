@@ -1,0 +1,15 @@
+{
+  "id": "rss-20261230-098",
+  "title": "Same Weights, Different Dynamics: From an Ergodic Model with Descending Neurons to Its Spiking Realization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45668",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333058+00:00",
+  "collected_at": "2026-12-30T16:29:19.333058+00:00",
+  "summary": "论文探讨在保持同一组连接权重时，带下降神经元的遍历模型与其脉冲神经元实现之间为何会呈现不同动力学，并给出从前者到后者的实现或对应关系。其价值在于强调权重并非决定网络行为的唯一因素，为脉冲神经网络建模、神经形态实现和动力学可解释性提供理论桥梁。",
+  "score": 7,
+  "tags": [],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344428+00:00"
+}

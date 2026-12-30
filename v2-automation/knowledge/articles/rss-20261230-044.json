@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-044",
+  "title": "Structure-Aware Retrieval of UML Sequence Diagrams via Family-Based Contrastive Fine-Tuning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46216",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332805+00:00",
+  "collected_at": "2026-12-30T16:29:19.332805+00:00",
+  "summary": "该论文面向 UML 序列图检索，提出结构感知的表示学习方法，并通过 family-based contrastive fine-tuning 优化模型对图结构语义的区分能力。其核心思路是利用“家族”关系构造对比学习信号，使检索更关注消息顺序、交互关系等结构特征，而非仅依赖表层文本相似性。该工作对软件模型复用、相似设计检索以及检索式 AI 与软件工程交叉方向具有参考价值。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "rag"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344274+00:00"
+}

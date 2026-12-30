@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261230-073",
+  "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46899",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332933+00:00",
+  "collected_at": "2026-12-30T16:29:19.332933+00:00",
+  "summary": "该工作关注智能体系统中声明的安全约束与实际执行行为之间的落差，提出用于量化 stated-to-enacted safety gap 的评估视角与方法。其价值在于把安全评测从语言回答层面推进到行动、工具调用和环境交互层面，帮助发现只在文字上合规、执行中违规的风险，并为 agent 部署前的安全审计提供依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "security",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344356+00:00"
+}

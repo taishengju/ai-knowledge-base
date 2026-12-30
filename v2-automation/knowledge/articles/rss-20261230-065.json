@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-065",
+  "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46670",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332897+00:00",
+  "collected_at": "2026-12-30T16:29:19.332897+00:00",
+  "summary": "该工作提出一种结构-内容解耦的图神经网络，用于 Web Agent 的世界建模，将网页或交互状态中的拓扑结构与文本、语义内容分别编码。通过降低结构变化与内容变化之间的耦合，该方法有望提升状态表示、动作预测和网页环境泛化的效率，为浏览器代理的规划与决策提供更轻量、可扩展的世界模型。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344333+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-061",
+  "title": "Derivation-SQL: A Cost-Effective Graph-Based Framework for Text-to-SQL",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46600",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332879+00:00",
+  "collected_at": "2026-12-30T16:29:19.332879+00:00",
+  "summary": "该论文提出 Derivation-SQL，一个面向 Text-to-SQL 的低成本图结构框架，围绕图化建模与推导过程来提升自然语言到 SQL 查询的转换效率与可控性。其价值在于尝试降低大模型推理或调用成本，同时改善复杂数据库模式下的 SQL 生成与推理能力，对构建高性价比 NL2SQL 系统具有参考意义。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344321+00:00"
+}

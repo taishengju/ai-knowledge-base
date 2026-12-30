@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261230-048",
+  "title": "Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46279",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332823+00:00",
+  "collected_at": "2026-12-30T16:29:19.332823+00:00",
+  "summary": "该研究揭示 LLM 代理在电动汽车充电调度中会诱发“共启动”和需求集中，且这种集中并不只出现在低价充电机会窗口。论文通过实证证据分析该同步外部性带来的负载与系统风险，并提出缓解策略，为真实场景中 agent 调度、评估与安全部署提供设计依据。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "multi-agent",
+    "tool-use",
+    "evaluation",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344285+00:00"
+}

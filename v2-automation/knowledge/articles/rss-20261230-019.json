@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-019",
+  "title": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45872",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332688+00:00",
+  "collected_at": "2026-12-30T16:29:19.332688+00:00",
+  "summary": "CoEMA 提出一种自进化在线数据代理，面向持续模型适配场景，通过在线数据获取、筛选/反馈与代理策略迭代来构建闭环的数据-模型更新流程。其核心价值是降低人工数据维护成本并缓解分布漂移，使模型能在动态环境中持续保持效果。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "fine-tuning",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344199+00:00"
+}

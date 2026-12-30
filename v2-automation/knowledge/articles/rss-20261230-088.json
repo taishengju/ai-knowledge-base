@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-088",
+  "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45524",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333013+00:00",
+  "collected_at": "2026-12-30T16:29:19.333013+00:00",
+  "summary": "该工作研究将 Looped Prior-Fitted Networks 用于图节点分类，通过循环式上下文更新把图结构、节点特征与标注信息纳入先验拟合/上下文推理框架。其价值在于探索一种旨在减少传统梯度训练或任务特定微调依赖的图学习范式，并提升对新图、新任务或少样本节点分类的泛化能力。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344400+00:00"
+}

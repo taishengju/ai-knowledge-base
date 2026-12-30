@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-052",
+  "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46393",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332840+00:00",
+  "collected_at": "2026-12-30T16:29:19.332840+00:00",
+  "summary": "该内容围绕递归自我改进在芯片设计中的应用，勾勒从 AI 辅助 EDA 到“计算飞轮”的演进路径：AI 提升芯片设计效率，更强算力又反过来加速下一代 AI 系统。其核心价值在于提供一套把设计自动化、验证反馈与算力增长联系起来的闭环视角，帮助评估 AI 自我加速对半导体研发和 AI 基础设施的长期影响。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344296+00:00"
+}

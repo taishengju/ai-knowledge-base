@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-045",
+  "title": "DCA$^{2}$: $\\underline{D}$irection-$\\underline{C}$orrected $\\underline{A}$daptive $\\underline{Ca}$che Reuse for Efficient Multimodal Diffusion Inference",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46222",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332809+00:00",
+  "collected_at": "2026-12-30T16:29:19.332809+00:00",
+  "summary": "DCA^2 提出一种面向多模态扩散模型推理的方向校正自适应缓存复用机制，针对直接复用中间特征或缓存可能引入的更新方向偏差，通过校正与自适应决策减少冗余去噪计算。其价值在于旨在保持生成质量与多模态一致性的同时降低推理开销、提升高效部署能力。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344277+00:00"
+}

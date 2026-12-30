@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-047",
+  "title": "Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46268",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332818+00:00",
+  "collected_at": "2026-12-30T16:29:19.332818+00:00",
+  "summary": "该内容围绕大语言模型中的 token 高效推理，系统梳理其问题定义、主要方法路径与评估维度，重点关注如何在减少推理 token 消耗的同时保持答案质量和推理能力。其价值在于为降低模型推理成本、延迟和资源占用提供方法论参考，并为不同优化策略的比较与评测建立框架。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344283+00:00"
+}

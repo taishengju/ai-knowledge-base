@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261230-082",
+  "title": "Sign Language Recognition using Bidirectional Reservoir Computing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2512.00777",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332986+00:00",
+  "collected_at": "2026-12-30T16:29:19.332986+00:00",
+  "summary": "该研究探索将双向 Reservoir Computing 应用于手语识别，利用储备池网络对视觉动作序列中的时序动态进行高效建模，并通过双向结构捕捉前后文依赖。其价值在于为手势/动作序列识别提供相对轻量的建模方案，可能降低训练成本并适合资源受限场景。",
+  "score": 7,
+  "tags": [
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344382+00:00"
+}

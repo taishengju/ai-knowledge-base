@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-067",
+  "title": "MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46738",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332907+00:00",
+  "collected_at": "2026-12-30T16:29:19.332907+00:00",
+  "summary": "该工作提出 MAS-World 基准，面向共享游戏世界中的长时程多智能体系统评测，重点考察多个 agent 在持续交互环境下的规划、协作、协调与任务完成能力。其价值在于为复杂多智能体行为提供可复现的评测场景，弥补短时程或单智能体基准难以反映长期依赖和共享环境动态的问题。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "evaluation",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344338+00:00"
+}

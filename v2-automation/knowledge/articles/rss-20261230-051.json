@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-051",
+  "title": "What Models Leave Behind: Building Richer CoT Traces from Answers and Actions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46337",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332836+00:00",
+  "collected_at": "2026-12-30T16:29:19.332836+00:00",
+  "summary": "该内容围绕从模型最终答案与动作记录中构建更丰富的 CoT 轨迹，补足仅凭答案或稀疏动作日志难以观察的中间推理过程。其价值在于为 LLM/agent 的推理数据构建、训练监督和可解释性分析提供更密集的过程信号，并可能降低人工标注思维链的成本。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "llm",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344294+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-099",
+  "title": "When Is It Worth Recognizing an Image Again? Balanced Circular Returns for Visual Screening",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45674",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333062+00:00",
+  "collected_at": "2026-12-30T16:29:19.333062+00:00",
+  "summary": "该研究关注视觉筛查中是否值得对同一图像进行再次识别的问题，提出以“平衡循环收益”（Balanced Circular Returns）衡量重复识别带来的增益与成本。其价值在于为图像识别/筛查系统提供何时重新调用视觉模型的决策依据，从而优化准确率、资源利用和部署效率。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344431+00:00"
+}

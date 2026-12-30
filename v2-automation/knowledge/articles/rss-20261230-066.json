@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-066",
+  "title": "The Canonical Subspace Hypothesis: A Persistent Low-Rank Geometry for LLM Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46713",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332902+00:00",
+  "collected_at": "2026-12-30T16:29:19.332902+00:00",
+  "summary": "该研究提出规范子空间假设，认为 LLM 在生成过程中会持续表现出低秩几何结构，即隐藏状态或生成轨迹可能集中在稳定的低维子空间中。其价值在于为理解大模型生成机制、表示稳定性和可控干预提供统一的几何视角，并可能启发压缩、评估与生成控制方法。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344336+00:00"
+}

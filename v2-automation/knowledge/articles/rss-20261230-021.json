@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-021",
+  "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45895",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332698+00:00",
+  "collected_at": "2026-12-30T16:29:19.332698+00:00",
+  "summary": "ClaimPilot 面向医疗理赔异常调查构建可审计的智能体系统，重点是把异常核查、证据追踪和调查流程组织成可复核的工作流。其价值在于将 agent/LLM 的推理与工具使用能力用于高风险理赔审核场景，兼顾调查自动化、人工复核和合规审计需求。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344205+00:00"
+}

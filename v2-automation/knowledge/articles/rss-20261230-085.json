@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-085",
+  "title": "Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45476",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333000+00:00",
+  "collected_at": "2026-12-30T16:29:19.333000+00:00",
+  "summary": "Zeta 提出面向 AI Agents 的数据库家族，以“单一日志、多个消费者”为核心抽象，把共享事件流作为多个 agent 或派生服务读取与构建视图的统一事实源。其价值在于为 agent 系统提供一致、可追溯、可重放的数据基础设施，从而改善状态同步、审计、恢复和扩展能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344391+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-087",
+  "title": "Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45514",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333009+00:00",
+  "collected_at": "2026-12-30T16:29:19.333009+00:00",
+  "summary": "该工作围绕音频-视觉场景图生成，构建评测基准以衡量模型能否将画面中的对象、关系与声音事件或声源对应起来，形成结构化的跨模态场景表示。其价值在于为视听联合理解、关系推理和多模态模型评估提供统一任务定义与基线，揭示现有方法在连接视觉与听觉语义上的不足。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "audio",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344397+00:00"
+}

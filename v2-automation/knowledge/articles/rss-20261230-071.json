@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-071",
+  "title": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46789",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332925+00:00",
+  "collected_at": "2026-12-30T16:29:19.332925+00:00",
+  "summary": "该工作提出 AoG，利用不确定性信号引导知识图谱上的自适应推理，在推理过程中动态决定何时扩展、切换或停止，而非采用固定流程。其价值在于提升多跳知识推理/问答的鲁棒性与效率，减少无效搜索和幻觉风险，并为知识增强推理系统提供更可解释的控制机制。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "rag",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344350+00:00"
+}

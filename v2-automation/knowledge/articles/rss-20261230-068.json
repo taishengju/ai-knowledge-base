@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-068",
+  "title": "A Deep Dive into Privileged Critics for Agentic RL",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46772",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332911+00:00",
+  "collected_at": "2026-12-30T16:29:19.332911+00:00",
+  "summary": "该内容围绕 Agentic RL 中的 privileged critics 展开，分析如何在训练阶段让 critic 访问策略部署时不可得的特权信息或更强反馈，以改善长程决策、信用分配和智能体行为学习。其价值在于梳理训练-部署信息不对称机制对复杂推理任务、评估信号设计和智能体泛化能力的影响，为构建更可靠的自主智能体提供方法参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344341+00:00"
+}

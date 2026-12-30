@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-064",
+  "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46643",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332893+00:00",
+  "collected_at": "2026-12-30T16:29:19.332893+00:00",
+  "summary": "VividWorld 关注通过 agentic 生成范式自动构建可探索且动态变化的 3D 世界，将智能体的规划/生成能力与 3D 场景、交互和世界模拟结合起来。其价值在于为具身智能、游戏/仿真环境和世界模型研究提供更丰富、可扩展的场景生成与动态交互基础。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344330+00:00"
+}

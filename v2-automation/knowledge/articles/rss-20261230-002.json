@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261230-002",
+  "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45484",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332598+00:00",
+  "collected_at": "2026-12-30T16:29:19.332598+00:00",
+  "summary": "该内容研究在生产级多智能体系统中，LLM 作为路由器能够有效覆盖和调度多少 agent，并系统评估路由规模对准确率、延迟和成本的影响。其价值在于把多智能体编排从概念验证推进到可部署性分析，为 agent 数量、路由策略与 SLA/预算约束之间的工程权衡提供依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "multi-agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344135+00:00"
+}

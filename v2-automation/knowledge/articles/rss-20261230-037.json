@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-037",
+  "title": "Gongwen's Last Exam: When Should a Chinese Administrative Draft Change?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46061",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332773+00:00",
+  "collected_at": "2026-12-30T16:29:19.332773+00:00",
+  "summary": "该 arXiv cs.AI 工作围绕中文行政公文草稿的修改决策，构建面向 LLM 的评测问题，考察模型判断“何时应当变更草稿”的能力。其价值在于将政务文书中的规范遵循、语境理解与决策边界转化为可量化任务，弥补通用模型评测在中文行政写作场景下的不足。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344253+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-074",
+  "title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46910",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332938+00:00",
+  "collected_at": "2026-12-30T16:29:19.332938+00:00",
+  "summary": "该工作围绕机器人操作智能体的端到端训练，核心是 RoboX 这一脚手架式训练框架，用于组织训练阶段、任务结构或辅助监督，降低从感知到动作直接学习的难度。其价值在于为复杂操作策略提供更可伸缩、稳定的学习路径，并有望改善样本效率与泛化；由于描述为空，当前判断主要基于标题和 arXiv cs.AI 来源，缺少实验细节支撑。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344359+00:00"
+}

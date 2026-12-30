@@ -1,0 +1,19 @@
+{
+  "id": "github-20261230-098",
+  "title": "mnfst/manifest",
+  "source": "github",
+  "source_url": "https://github.com/mnfst/manifest",
+  "author": "mnfst",
+  "published_at": "2026-12-30T15:13:10Z",
+  "collected_at": "2026-12-30T16:29:19.096757+00:00",
+  "summary": "Manifest 是一个面向 AI agents 与应用的开源 LLM gateway，用于统一接入、路由和管理不同大模型服务。其价值在于把模型供应商差异、调用治理和部署运维复杂度从业务代码中抽离，提升多模型应用的可维护性与可靠性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344120+00:00"
+}

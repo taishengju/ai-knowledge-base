@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-072",
+  "title": "TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46826",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332929+00:00",
+  "collected_at": "2026-12-30T16:29:19.332929+00:00",
+  "summary": "该工作提出 TopoBound，将密集地图中的视觉语言推理从依赖像素级邻近关系，转向利用路径连通性、边界和拓扑结构来刻画空间关系。其核心价值在于为复杂地图中的可达性、区域归属和路径关系推理提供更结构化的表示与约束，有望提升多模态模型在密集视觉场景中的空间推理鲁棒性。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344353+00:00"
+}

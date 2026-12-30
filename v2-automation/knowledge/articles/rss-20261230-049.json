@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261230-049",
+  "title": "ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46307",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332827+00:00",
+  "collected_at": "2026-12-30T16:29:19.332827+00:00",
+  "summary": "该研究提出 ST-BiT，一种时空二分 Transformer 网络，用于基于 EEG 的痴呆亚型分类，重点通过保留空间脑区/电极与时间动态之间的交互信息来提升表征能力。其价值在于将结构化交互建模引入神经生理信号分析，为痴呆亚型的自动识别和临床辅助评估提供更细粒度的方法。",
+  "score": 7,
+  "tags": [
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344288+00:00"
+}

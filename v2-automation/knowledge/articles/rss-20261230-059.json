@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261230-059",
+  "title": "Merging Optical Networking Specialist and Data-Driven Knowledge via Neuro-Symbolic AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46532",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332870+00:00",
+  "collected_at": "2026-12-30T16:29:19.332870+00:00",
+  "summary": "内容围绕通过神经符号 AI 融合光网络专家知识与数据驱动知识，将领域规则/约束与学习模型的模式识别能力结合。其价值在于提升网络规划、故障诊断或资源优化等任务中的可解释性、数据效率与决策可靠性，弥补纯数据驱动方法在高可靠通信场景中的不足。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344315+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-036",
+  "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46057",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332768+00:00",
+  "collected_at": "2026-12-30T16:29:19.332768+00:00",
+  "summary": "从标题看，该工作聚焦从视觉像素到音频声音的原生全模态理解，探索在统一模型中对图像/视频与声音等信号进行联合表征和对齐。其技术价值在于减少对割裂式模态适配或后处理管线的依赖，推动跨模态语义理解与推理能力向更通用的基础模型演进。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "audio",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344250+00:00"
+}

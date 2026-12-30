@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-069",
+  "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46785",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332916+00:00",
+  "collected_at": "2026-12-30T16:29:19.332916+00:00",
+  "summary": "该工作提出 REDKNOT-MLA，面向 DeepSeek-V4.1-Flash 上的多智能体系统，通过跨前缀复用深层状态或注意力缓存来减少共享上下文的重复计算。核心价值是优化长前缀、多 agent 协作场景下的推理延迟、显存占用和吞吐，属于推理系统与多智能体基础设施优化方向。由于描述为空，具体算法细节、实验增益和适用范围仍需论文正文验证。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344344+00:00"
+}

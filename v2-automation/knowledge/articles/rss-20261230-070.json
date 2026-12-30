@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261230-070",
+  "title": "Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46786",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332921+00:00",
+  "collected_at": "2026-12-30T16:29:19.332921+00:00",
+  "summary": "该工作提出 Step-Opt++，面向基于 LLM 的优化建模，通过进化式数据合成生成和扩展多样化建模样本，并引入求解器验证学习，用外部求解器对生成模型的可执行性、可行性和解质量提供反馈。其价值在于缓解优化建模训练数据稀缺与 LLM 生成结果不可靠的问题，提升自动将自然语言问题转化为可求解优化模型的正确性与泛化能力。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "reasoning",
+    "code-generation",
+    "tool-use",
+    "evaluation",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344347+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-024",
+  "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45911",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332711+00:00",
+  "collected_at": "2026-12-30T16:29:19.332711+00:00",
+  "summary": "该论文分析金融 LLM 智能体中的 Experience Mirage 现象：即使交易或决策产生真实收益，智能体从历史轨迹、反馈或反思中总结出的经验也可能包含虚假因果和误导性教训。其价值在于揭示以收益为核心的智能体评估会掩盖市场噪声、过拟合与推理偏差，提醒需要更严格的反事实/因果评估和记忆反思机制设计。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344214+00:00"
+}

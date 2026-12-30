@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-041",
+  "title": "Diffusion Language Models Can Align as Well with Less Faithful Replay: Evidence from Preference Gradients and Policy Returns",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46174",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332791+00:00",
+  "collected_at": "2026-12-30T16:29:19.332791+00:00",
+  "summary": "该研究关注扩散语言模型在偏好对齐中的 replay 保真度需求，通过偏好梯度与策略回报两类证据表明，较低保真度的 replay 也能取得与更忠实 replay 相当的对齐效果。其价值在于为扩散式 LLM 的偏好优化提供更低成本、更宽松的训练视角，并给出梯度与回报层面的实证分析依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344264+00:00"
+}

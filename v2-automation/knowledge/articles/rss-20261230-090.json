@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-090",
+  "title": "CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45583",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333022+00:00",
+  "collected_at": "2026-12-30T16:29:19.333022+00:00",
+  "summary": "CacheSplice 面向长上下文 LLM 推理，提出一种将 KV cache 切分/拼接与自推测解码结合的系统，利用模型自身生成候选 token 并复用缓存来减少重复计算和解码等待。其价值在于无需独立 draft 模型即可降低长上下文解码延迟、提升吞吐与缓存/带宽利用率，为长上下文服务部署提供系统级加速方案。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344405+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261230-084",
+  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45409",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332995+00:00",
+  "collected_at": "2026-12-30T16:29:19.332995+00:00",
+  "summary": "YiMu 提出一种面向虚拟化身的实时驱动框架，允许用户通过多样化控制信号直接指挥 avatar 的动作、表情或表现状态。其核心价值在于把数字人生成/动画控制与低延迟交互结合起来，提升虚拟直播、在线会议、游戏和人机交互中的可控性与自然度。",
+  "score": 7,
+  "tags": [
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344388+00:00"
+}

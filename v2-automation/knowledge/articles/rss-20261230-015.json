@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-015",
+  "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45789",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332669+00:00",
+  "collected_at": "2026-12-30T16:29:19.332669+00:00",
+  "summary": "该工作指出 LLM 智能体在陈旧状态交接场景下，仅以“零错误动作”衡量鲁棒性会掩盖隐藏失败模式，并围绕多目标搜索方法系统性发现这类交接缺陷。其价值在于把评估从单一错误率扩展到状态一致性、任务完成与失败覆盖等多维目标，为提升 agent 交接、工具调用和长程任务执行的可靠性提供测试与诊断思路。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344187+00:00"
+}

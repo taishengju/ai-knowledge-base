@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-086",
+  "title": "Machine Learning-Based Radon Monitoring System",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45478",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333004+00:00",
+  "collected_at": "2026-12-30T16:29:19.333004+00:00",
+  "summary": "该内容围绕基于机器学习的氡监测系统，推测利用传感器或环境数据建模，用于氡浓度预测、异常检测或风险预警。其价值在于将 AI 方法应用到环境健康与辐射安全场景，提升监测自动化和预警能力；但描述信息有限，具体算法、数据管线和评估结果尚不明确。",
+  "score": 6,
+  "tags": [
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344394+00:00"
+}

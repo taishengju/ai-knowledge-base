@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-080",
+  "title": "Russian and Brazilian draughts are solved",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47009",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332977+00:00",
+  "collected_at": "2026-12-30T16:29:19.332977+00:00",
+  "summary": "该论文报告俄罗斯跳棋与巴西跳棋被求解，即在双方最优对弈下确定初始局面的博弈论结果，并给出可验证的最优策略或证明。其价值在于把大规模状态空间搜索、残局分析或证明树等方法推进到新的确定性博弈变体，为 AI 推理、规划和组合博弈求解提供重要基准与工程验证。",
+  "score": 8,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344376+00:00"
+}

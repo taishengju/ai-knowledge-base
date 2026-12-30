@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-089",
+  "title": "Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45533",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333018+00:00",
+  "collected_at": "2026-12-30T16:29:19.333018+00:00",
+  "summary": "该论文质疑将“行为侵蚀”作为 LLM 继承或蒸馏证据的做法，重点区分模型模仿带来的表面相似性与安全对齐中的拒答行为。其价值在于为模型来源识别、模仿检测和拒绝行为评估提供更严谨的判据，减少把通用安全策略或数据偏置误判为继承证据的风险。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344403+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-062",
+  "title": "PhotonBench: One LLM Call Is Worth a Thousand Simulations in Photonic Design",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.46612",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.332884+00:00",
+  "collected_at": "2026-12-30T16:29:19.332884+00:00",
+  "summary": "PhotonBench 提出面向光子设计任务的 LLM 评测基准，考察模型能否利用物理与设计先验直接给出高质量结构或参数，从而减少传统数值仿真和迭代优化的次数。其核心价值是用一次模型推理/生成替代大量昂贵仿真搜索，并量化 LLM 在科学工程设计场景中的准确性、效率与泛化能力。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344324+00:00"
+}

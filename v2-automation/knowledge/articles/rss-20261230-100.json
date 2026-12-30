@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-100",
+  "title": "TitleBridge: Recovering Missing Documents for Two-Hop Retrieval with Title Mentions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45681",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T16:29:19.333066+00:00",
+  "collected_at": "2026-12-30T16:29:19.333066+00:00",
+  "summary": "TitleBridge 针对两跳检索中关键桥接或证据文档未被召回的问题，利用已检索文本中的标题提及来识别并恢复缺失文档。该方法把标题线索作为连接第一跳与第二跳证据的桥梁，提升多跳 RAG 的召回完整性和后续推理可靠性，对需要证据链补全的问答与检索系统有实用价值。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T17:56:43.344433+00:00"
+}
